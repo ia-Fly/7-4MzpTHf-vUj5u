@@ -1,0 +1,305 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Fun fact 06 — le faux conseiller bancaire</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .frame { background: #0F1013; }
+  .band { position: absolute; left: 0; right: 0; top: 430px; height: 1000px;
+    background:
+      repeating-linear-gradient(0deg, rgba(232,229,219,0.045) 0 2px, transparent 2px 96px),
+      repeating-linear-gradient(90deg, rgba(232,229,219,0.045) 0 2px, transparent 2px 96px),
+      linear-gradient(180deg, rgba(35,36,40,0) 0%, #25262A 14%, #232428 78%, rgba(35,36,40,0) 100%);
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 80%, transparent 100%); }
+  .vig { position: absolute; inset: 0; background: radial-gradient(ellipse 760px 1100px at 50% 46%, transparent 55%, rgba(0,0,0,0.62) 100%); pointer-events: none; }
+  .mini { position: absolute; left: 76px; right: 76px; top: 192px; display: flex; justify-content: space-between; align-items: center; font-size: 24px; }
+  .mini .l { color: var(--graphite); display: flex; align-items: center; gap: 12px; }
+  .mini .rt { color: var(--papier); font-weight: 700; }
+  .filet2 { position: absolute; left: 76px; right: 76px; top: 244px; height: 1.5px; background: rgba(232,229,219,0.14); }
+  #hud2 { position: absolute; left: 76px; right: 76px; top: 266px; display: flex; justify-content: space-between; align-items: center;
+    font-family: 'JB Mono'; text-transform: uppercase; letter-spacing: 0.16em; font-size: 21px; color: var(--graphite); }
+  #hud2 .gauge { display: flex; align-items: center; gap: 7px; }
+  #hud2 .gauge .lab { margin-right: 12px; }
+  #hud2 .sg { width: 44px; height: 14px; border-radius: 2px; background: rgba(232,229,219,0.13); }
+  #hud2 .sg.on { background: #E8E5DB; }
+  #hud2 .sg.hot { background: #FF4B2B; box-shadow: 0 0 12px rgba(255,75,43,0.65); }
+  #hud2 .sg.mint { background: #5EF5B4; box-shadow: 0 0 12px rgba(94,245,180,0.55); }
+  #hud2 #state { font-weight: 700; color: var(--papier); }
+  svg.full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #fadeT { position: absolute; left: 0; right: 0; top: 0; height: 350px; background: linear-gradient(180deg, #0F1013 0px, #0F1013 300px, rgba(15,16,19,0) 350px); pointer-events: none; }
+  #fadeB { position: absolute; left: 0; right: 0; top: 1300px; height: 620px; background: linear-gradient(180deg, rgba(15,16,19,0) 0px, #0F1013 120px, #0F1013 620px); pointer-events: none; }
+  #cap { position: absolute; left: 40px; right: 40px; top: 1330px; text-align: center; font-family: 'Barlow C'; font-weight: 800; font-size: 112px; line-height: 1;
+    color: var(--papier); text-transform: uppercase; letter-spacing: 0.01em; white-space: nowrap;
+    text-shadow: 0 5px 0 rgba(0,0,0,0.55), 0 0 28px rgba(0,0,0,0.75); transform-origin: 50% 60%; }
+  #cap .r { color: #FF4B2B; } #cap .g { color: #5EF5B4; }
+  #cap span.w { display: inline-block; }
+  .card { position: absolute; left: 90px; right: 90px; opacity: 0; transform-origin: 50% 50%; }
+  .sc { top: 380px; border: 2px solid rgba(232,229,219,0.5); background: #0F1013; }
+  .sc .hd { display: flex; justify-content: space-between; font-family: 'JB Mono'; font-weight: 700; font-size: 26px; letter-spacing: 0.16em; color: var(--graphite); padding: 16px 24px 10px; border-bottom: 1.5px solid rgba(232,229,219,0.18); }
+  .sc .hd b { color: var(--papier); }
+  .sc svg { display: block; width: 100%; height: 520px; }
+  .chip { top: 400px; display: flex; justify-content: center; }
+  .chip .in { background: rgba(15,17,20,0.92); border: 3px solid rgba(94,245,180,0.85); color: #5EF5B4; padding: 16px 30px 14px; font-family: 'JB Mono'; font-weight: 700; font-size: 40px; letter-spacing: 0.14em; white-space: nowrap; }
+  .chip .in b { color: #E8E5DB; }
+  .chip.red .in { border-color: rgba(255,75,43,0.9); color: #FF4B2B; }
+  #sub { top: 470px; left: 150px; right: 150px; border: 2px solid rgba(232,229,219,0.5); background: #0F1013; padding: 46px 40px 50px; text-align: center; }
+  #sub .av { width: 150px; height: 150px; margin: 0 auto; border-radius: 50%; border: 5px solid #E8E5DB; background: #1A1B1F; display: flex; align-items: center; justify-content: center; }
+  #sub .nm { font-family: 'JB Mono'; font-weight: 700; font-size: 36px; letter-spacing: 0.04em; color: #E8E5DB; margin-top: 26px; text-transform: none; }
+  #sub .ds { font-family: 'JB Mono'; font-size: 22px; letter-spacing: 0.16em; color: var(--graphite); margin-top: 10px; }
+  #btn { margin: 36px auto 0; width: 520px; height: 112px; border-radius: 56px; background: #FF4B2B; color: #fff; font-family: 'Barlow C'; font-weight: 800; font-size: 62px; letter-spacing: 0.04em;
+    display: flex; align-items: center; justify-content: center; transform-origin: 50% 50%; }
+  #btn.done { background: transparent; border: 5px solid #5EF5B4; color: #5EF5B4; }
+  #cursor { position: absolute; left: 0; top: 0; opacity: 0; }
+</style></head>
+<body>
+<div class="frame">
+  <div class="band"></div>
+  <svg class="full" viewBox="0 0 1080 1920">
+    <defs><clipPath id="scr"><rect x="-166" y="-330" width="332" height="640" rx="26"/></clipPath></defs>
+    <g id="cam">
+      <line x1="-700" y1="1240" x2="1800" y2="1240" stroke="#E8E5DB" stroke-opacity="0.18" stroke-width="3"/>
+      <!-- silhouette encapuchonnée derrière le téléphone (l'escroc) -->
+      <g id="hood" opacity="0">
+        <path d="M-210 300 C-210 120, -160 -10, -100 -60 C-150 -110, -150 -230, -60 -270 C 0 -300, 60 -290, 100 -250 C 160 -190, 150 -100, 100 -60 C 160 -10, 210 120, 210 300 Z"
+          fill="#17181C" stroke="#FF4B2B" stroke-width="7" stroke-linejoin="round"/>
+        <ellipse cx="0" cy="-170" rx="62" ry="76" fill="#0B0C0E" stroke="#FF4B2B" stroke-opacity="0.6" stroke-width="4"/>
+        <circle cx="-22" cy="-176" r="8" fill="#FF4B2B"/><circle cx="22" cy="-176" r="8" fill="#FF4B2B"/>
+      </g>
+      <!-- ondes de sonnerie -->
+      <g id="rings" fill="none" stroke="#E8E5DB" stroke-width="6" stroke-linecap="round"></g>
+      <ellipse cx="540" cy="1236" rx="190" ry="14" fill="#000" opacity="0.35"/>
+      <!-- le téléphone -->
+      <g id="phone" transform="translate(540 880)">
+        <rect x="-186" y="-350" width="372" height="680" rx="44" fill="#2E3035" stroke="#E8E5DB" stroke-width="7"/>
+        <rect x="-166" y="-330" width="332" height="640" rx="26" fill="#121316"/>
+        <rect x="-40" y="-322" width="80" height="16" rx="8" fill="#2E3035"/>
+        <g clip-path="url(#scr)">
+          <!-- écran : appel entrant -->
+          <g id="sCall">
+            <text x="0" y="-230" text-anchor="middle" font-family="JB Mono" font-weight="700" font-size="22" letter-spacing="4" fill="#94959A">APPEL ENTRANT</text>
+            <circle cx="0" cy="-110" r="74" fill="#1A1B1F" stroke="#E8E5DB" stroke-width="6"/>
+            <!-- picto banque -->
+            <g stroke="#E8E5DB" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none">
+              <path d="M-46 -132 L0 -158 L46 -132 Z"/><line x1="-36" y1="-124" x2="-36" y2="-84"/><line x1="-12" y1="-124" x2="-12" y2="-84"/>
+              <line x1="12" y1="-124" x2="12" y2="-84"/><line x1="36" y1="-124" x2="36" y2="-84"/><line x1="-50" y1="-76" x2="50" y2="-76"/>
+            </g>
+            <text x="0" y="20" text-anchor="middle" font-family="Barlow C" font-weight="800" font-size="56" fill="#E8E5DB">MA BANQUE</text>
+            <text id="num" x="0" y="64" text-anchor="middle" font-family="JB Mono" font-weight="700" font-size="24" letter-spacing="2" fill="#94959A">01 ·· ·· ·· ··</text>
+            <g id="fakeTag" opacity="0"><rect x="-128" y="84" width="256" height="44" fill="none" stroke="#FF4B2B" stroke-width="4"/>
+              <text x="0" y="114" text-anchor="middle" font-family="JB Mono" font-weight="700" font-size="22" letter-spacing="3" fill="#FF4B2B">NUMÉRO USURPÉ</text></g>
+            <circle cx="-90" cy="220" r="40" fill="#FF4B2B"/><path d="M-112 222 Q-90 204 -68 222" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/>
+            <circle id="okBtn" cx="90" cy="220" r="40" fill="#5EF5B4"/><path d="M68 214 Q90 232 112 214" stroke="#0F1013" stroke-width="8" fill="none" stroke-linecap="round"/>
+          </g>
+          <!-- écran : SMS code -->
+          <g id="sSms" opacity="0">
+            <text x="0" y="-250" text-anchor="middle" font-family="JB Mono" font-weight="700" font-size="22" letter-spacing="4" fill="#94959A">MESSAGES</text>
+            <g id="bub"><rect x="-140" y="-200" width="280" height="150" rx="22" fill="#26282D" stroke="#E8E5DB" stroke-opacity="0.5" stroke-width="3"/>
+              <text x="-116" y="-156" font-family="JB Mono" font-size="20" fill="#94959A">CODE DE SÉCURITÉ</text>
+              <text id="code" x="-116" y="-90" font-family="JB Mono" font-weight="700" font-size="48" letter-spacing="6" fill="#E8E5DB">482 917</text></g>
+            <g id="valid" opacity="0"><rect x="-140" y="20" width="280" height="190" rx="22" fill="#26282D" stroke="#E8E5DB" stroke-opacity="0.5" stroke-width="3"/>
+              <text x="0" y="68" text-anchor="middle" font-family="JB Mono" font-size="20" fill="#94959A">APPLI BANCAIRE</text>
+              <text x="0" y="104" text-anchor="middle" font-family="JB Mono" font-size="20" fill="#E8E5DB">OPÉRATION EN ATTENTE</text>
+              <rect id="vBtn" x="-100" y="130" width="200" height="56" rx="28" fill="#FF4B2B"/>
+              <text x="0" y="168" text-anchor="middle" font-family="Barlow C" font-weight="800" font-size="34" fill="#fff">VALIDER</text></g>
+            <g id="lock" opacity="0" transform="translate(0 110)">
+              <rect x="-50" y="-20" width="100" height="80" rx="12" fill="#10201A" stroke="#5EF5B4" stroke-width="7"/>
+              <path d="M-30 -20 L-30 -46 Q-30 -76 0 -76 Q30 -76 30 -46 L30 -20" fill="none" stroke="#5EF5B4" stroke-width="7"/>
+              <circle cx="0" cy="18" r="9" fill="#5EF5B4"/></g>
+          </g>
+        </g>
+      </g>
+      <!-- doigt qui approche du bouton VALIDER -->
+      <g id="finger" opacity="0">
+        <path d="M30 0 Q44 0 44 14 L44 62 L52 60 Q64 58 66 70 L74 68 Q86 66 88 78 L94 77 Q108 76 108 92 L108 118 Q108 150 76 150 L50 150 Q30 150 20 132 L2 98 Q-4 86 8 82 Q18 78 26 90 L16 76 L16 14 Q16 0 30 0 Z" fill="#2E3035" stroke="#E8E5DB" stroke-width="6" stroke-linejoin="round"/>
+      </g>
+      <g id="sparks"></g>
+    </g>
+  </svg>
+  <div id="fadeT"></div><div id="fadeB"></div><div class="vig"></div>
+  <div class="mini mono"><div class="l"><span class="dot"></span>LE SAVIEZ-VOUS ?</div><div class="rt">ARGENT · N°06</div></div>
+  <div class="filet2"></div>
+  <div id="hud2"><div class="gauge"><span class="lab">RISQUE</span><span class="sg" id="g1"></span><span class="sg" id="g2"></span><span class="sg" id="g3"></span><span class="sg" id="g4"></span><span class="sg" id="g5"></span></div><div id="state">APPEL</div></div>
+  <div id="study" class="card sc">
+    <div class="hd"><span><b>BANQUE DE FRANCE</b> · OSMP</span><span>2025</span></div>
+    <svg viewBox="0 0 900 520">
+      <text x="450" y="90" text-anchor="middle" font-family="JB Mono" font-weight="700" font-size="26" letter-spacing="3" fill="#94959A">FRAUDE PAR MANIPULATION</text>
+      <text id="big" x="450" y="290" text-anchor="middle" font-family="Anton" font-size="200" fill="#FF4B2B">0 M€</text>
+      <text x="450" y="370" text-anchor="middle" font-family="JB Mono" font-weight="700" font-size="28" letter-spacing="3" fill="#E8E5DB">DÉTOURNÉS EN UN AN</text>
+      <g id="bar" transform="translate(150 430)">
+        <rect width="600" height="26" fill="rgba(232,229,219,0.12)"/>
+        <rect id="barIn" width="0" height="26" fill="#FF4B2B"/>
+        <text x="0" y="66" font-family="JB Mono" font-size="22" letter-spacing="2" fill="#94959A">41,6 % DE LA FRAUDE AUX PAIEMENTS</text>
+      </g>
+    </svg>
+  </div>
+  <div id="no1" class="card chip red"><div class="in">N°1 → <b>FAUX CONSEILLER</b></div></div>
+  <div id="never" class="card sc">
+    <div class="hd"><span><b>TA VRAIE BANQUE</b></span><span>BESOIN ?</span></div>
+    <svg viewBox="0 0 900 520">
+      <g transform="translate(450 230)">
+        <circle r="170" fill="#10201A" stroke="#5EF5B4" stroke-width="8"/>
+        <g stroke="#5EF5B4" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" fill="none">
+          <path d="M-100 -50 L0 -110 L100 -50 Z"/><line x1="-76" y1="-34" x2="-76" y2="56"/><line x1="-26" y1="-34" x2="-26" y2="56"/>
+          <line x1="26" y1="-34" x2="26" y2="56"/><line x1="76" y1="-34" x2="76" y2="56"/><line x1="-110" y1="80" x2="110" y2="80"/>
+        </g>
+      </g>
+      <text x="450" y="480" text-anchor="middle" font-family="JB Mono" font-weight="700" font-size="34" letter-spacing="3" fill="#5EF5B4">CODE · VALIDATION : JAMAIS</text>
+    </svg>
+  </div>
+  <div id="sub" class="card">
+    <div class="av"><svg width="96" height="96" viewBox="-110 -110 220 220"><rect x="-55" y="-95" width="110" height="190" rx="18" fill="none" stroke="#E8E5DB" stroke-width="10"/><line x1="-18" y1="70" x2="18" y2="70" stroke="#E8E5DB" stroke-width="10" stroke-linecap="round"/></svg></div>
+    <div class="nm">@situation.douteuse</div>
+    <div class="ds">1 TIP UTILE · TOUS LES 2 JOURS</div>
+    <div id="btn">S'ABONNER</div>
+  </div>
+  <svg id="cursor" width="140" height="170" viewBox="-10 -10 140 170">
+    <path d="M30 0 Q44 0 44 14 L44 62 L52 60 Q64 58 66 70 L74 68 Q86 66 88 78 L94 77 Q108 76 108 92 L108 118 Q108 150 76 150 L50 150 Q30 150 20 132 L2 98 Q-4 86 8 82 Q18 78 26 90 L16 76 L16 14 Q16 0 30 0 Z" fill="#2E3035" stroke="#E8E5DB" stroke-width="6" stroke-linejoin="round"/>
+  </svg>
+  <div id="cap"></div>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const eOut = x => 1 - Math.pow(1 - x, 3), eIO = x => x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const spring = x => x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.exp(-6 * x) * Math.cos(10 * x);
+const lerp = (a, b, x) => a + (b - a) * x;
+const win = (t, a, b, fi = 0.1, fo = 0.1) => clamp(seg(t, a, a + fi)) * (1 - seg(t, b - fo, b));
+const pop = (t, a, d = 0.12) => 0.84 + 0.16 * spring(seg(t, a, a + d * 3));
+const DUR = 29.0;
+const S = [
+ [0.09, 1.70, "ta banque t'appelle|pour bloquer|une *fraude* ?"],
+ [2.42, 3.86, "c'est souvent *ça*,|la fraude."],
+ [4.43, 5.66, "selon la|banque de france :"],
+ [5.83, 7.67, "*516 millions*|d'euros"],
+ [7.69, 9.00, "détournés|par manipulation"],
+ [9.03, 9.97, "en 2025."],
+ [10.76, 12.96, "forme n°1 :|le *faux conseiller*."],
+ [13.68, 15.45, "il peut afficher|le *numéro*|de ta banque."],
+ [15.77, 18.93, "il veut|un *code* reçu par sms,|ou une *validation*|sur ton appli."],
+ [20.22, 21.92, "ta banque|n'en a _jamais besoin_."],
+ [22.20, 23.48, "_ne donne_|_aucun code_."],
+ [24.26, 25.58, "abonne-toi|pour plus de tips."],
+ [26.12, 28.66, "et la prochaine fois|que ton téléphone sonne,|souviens-toi :"]];
+const CAPS = [];
+for (const [a, b, txt] of S) {
+  const parts = txt.split('|'), tot = parts.reduce((s, p) => s + p.length, 0); let acc = 0;
+  for (const p of parts) { CAPS.push({ t: Math.max(0, a + (b - a) * acc / tot - 0.04), txt: p }); acc += p.length; }
+}
+const EV = { reveal: 2.42, study: [4.43, 10.2], no1: [10.76, 13.2], spoof: 13.68, sms: [15.77, 20.0], valid: 17.6, never: [20.22, 22.05],
+  lock: 22.20, sub: [24.26, 26.05], click: 25.1, back: 26.12 };
+const SH = [
+ [0, 540, 900, 1.0, 540, 890, 1.03],
+ [2.3, 540, 860, 1.12, 540, 850, 1.16],
+ [4.3, 540, 960, 0.86, 540, 960, 0.88],
+ [10.6, 540, 820, 1.05, 540, 810, 1.1],
+ [13.5, 560, 860, 1.1, 560, 860, 1.13],
+ [15.6, 560, 860, 1.1, 560, 860, 1.14],
+ [20.1, 540, 960, 0.86, 540, 960, 0.88],
+ [22.1, 540, 880, 1.12, 540, 880, 1.14],
+ [24.1, 540, 960, 0.86, 540, 960, 0.86],
+ [26.0, 540, 960, 0.86, 540, 900, 1.0]];
+function camAt(t) {
+  let si = 0; for (let i = 0; i < SH.length; i++) if (t >= SH[i][0]) si = i;
+  const s0 = SH[si], s1t = si + 1 < SH.length ? SH[si + 1][0] : DUR - 0.3;
+  const last = si === SH.length - 1, dur = last ? 1.6 : (s1t - s0[0]);
+  if (!last && si > 0) { // transition douce depuis le plan précédent
+    const p = SH[si - 1], k = eIO(seg(t, s0[0], s0[0] + 0.5));
+    const x = seg(t, s0[0], s0[0] + dur), u = x;
+    const tx = lerp(s0[1], s0[4], u), ty = lerp(s0[2], s0[5], u), ts = lerp(s0[3], s0[6], u);
+    return [lerp(p[4], tx, k), lerp(p[5], ty, k), lerp(p[6], ts, k)];
+  }
+  if (last) { const p = SH[si - 1], k = eIO(seg(t, s0[0], s0[0] + dur)); return [lerp(p[4], s0[4], k), lerp(p[5], s0[5], k), lerp(p[6], s0[6], k)]; }
+  const x = seg(t, s0[0], s0[0] + dur); return [lerp(s0[1], s0[4], x), lerp(s0[2], s0[5], x), lerp(s0[3], s0[6], x)];
+}
+function shake(t) {
+  let x = 0, y = 0;
+  for (const [ti, amp] of [[EV.reveal, 8], [EV.valid + 0.9, 6], [EV.click, 4]]) {
+    if (t >= ti && t < ti + 0.5) { const k = Math.exp(-(t - ti) * 9) * amp; x += k * Math.sin((t - ti) * 71); y += k * Math.cos((t - ti) * 57); }
+  }
+  return [x, y];
+}
+// le téléphone sonne au début et à la fin (même phase : boucle parfaite)
+function ringAmt(t) { return t < EV.reveal ? 1 : t >= EV.back ? eIO(seg(t, EV.back, EV.back + 0.6)) : 0; }
+let curCap = -1;
+function render(t) {
+  const [fx, fy, s] = camAt(t), [kx, ky] = shake(t);
+  $('cam').setAttribute('transform', `translate(${(540 + kx).toFixed(2)} ${(900 + ky).toFixed(2)}) scale(${s.toFixed(4)}) translate(${(-fx).toFixed(2)} ${(-fy).toFixed(2)})`);
+  const R = ringAmt(t), ph = t * 2 * Math.PI * 29 / DUR;
+  const buzz = R * (Math.sin(ph * 6) * 5) * (Math.sin(ph) > 0 ? 1 : 0.15);
+  const rot = R * Math.sin(ph * 6) * 1.6 * (Math.sin(ph) > 0 ? 1 : 0.15);
+  $('phone').setAttribute('transform', `translate(${(540 + buzz).toFixed(2)} 880) rotate(${rot.toFixed(2)})`);
+  let rg = '';
+  if (R > 0.01) for (let i = 0; i < 3; i++) {
+    const k = ((t * 29 / DUR) + i / 3) % 1, r = 230 + 140 * k, o = R * (1 - k) * 0.5;
+    rg += `<path d="M${(540 - r * 0.9).toFixed(1)} ${(880 - r * 0.6).toFixed(1)} A ${r} ${r} 0 0 0 ${(540 - r * 0.9).toFixed(1)} ${(880 + r * 0.6).toFixed(1)}" opacity="${o.toFixed(3)}"/>`;
+    rg += `<path d="M${(540 + r * 0.9).toFixed(1)} ${(880 - r * 0.6).toFixed(1)} A ${r} ${r} 0 0 1 ${(540 + r * 0.9).toFixed(1)} ${(880 + r * 0.6).toFixed(1)}" opacity="${o.toFixed(3)}"/>`;
+  }
+  $('rings').innerHTML = rg;
+  // l'escroc apparaît derrière le téléphone (révélation, puis usurpation), disparaît au verrou
+  const hO = Math.max(win(t, EV.reveal, EV.study[0] + 0.3, 0.25, 0.3), win(t, EV.no1[0], EV.never[0], 0.3, 0.3));
+  const hRise = eOut(seg(t, EV.reveal, EV.reveal + 0.5));
+  $('hood').setAttribute('opacity', hO.toFixed(3));
+  $('hood').setAttribute('transform', `translate(${(540 + 215).toFixed(1)} ${(lerp(900, 700, t < EV.no1[0] ? hRise : eOut(seg(t, EV.no1[0], EV.no1[0] + 0.5)))).toFixed(1)}) scale(0.82)`);
+  // écrans
+  const smsOn = t >= EV.sms[0] && t < EV.back;
+  $('sCall').setAttribute('opacity', smsOn ? 0 : 1);
+  $('sSms').setAttribute('opacity', smsOn ? 1 : 0);
+  $('fakeTag').setAttribute('opacity', (t >= EV.spoof + 0.6 && t < EV.sms[0] ? eOut(seg(t, EV.spoof + 0.6, EV.spoof + 0.8)) : 0).toFixed(2));
+  $('fakeTag').setAttribute('transform', `scale(${(t >= EV.spoof + 0.6 ? pop(t, EV.spoof + 0.6) : 1).toFixed(3)})`);
+  $('num').setAttribute('fill', t >= EV.spoof && t < EV.sms[0] ? '#FF4B2B' : '#94959A');
+  $('bub').setAttribute('transform', `scale(${pop(t, EV.sms[0]).toFixed(3)})`);
+  const masked = t >= EV.lock;
+  $('code').textContent = masked ? '··· ···' : '482 917';
+  $('code').setAttribute('fill', masked ? '#5EF5B4' : '#E8E5DB');
+  $('valid').setAttribute('opacity', (t >= EV.valid && t < EV.never[0] ? eOut(seg(t, EV.valid, EV.valid + 0.2)) : 0).toFixed(2));
+  $('valid').setAttribute('transform', `scale(${pop(t, EV.valid).toFixed(3)})`);
+  $('lock').setAttribute('opacity', (t >= EV.lock ? eOut(seg(t, EV.lock, EV.lock + 0.2)) : 0).toFixed(2));
+  $('lock').setAttribute('transform', `translate(0 110) scale(${pop(t, EV.lock).toFixed(3)})`);
+  // doigt qui hésite au-dessus de VALIDER
+  const fO = win(t, EV.valid + 0.2, EV.never[0] - 0.1, 0.2, 0.25), fk = eOut(seg(t, EV.valid + 0.2, EV.valid + 0.9));
+  $('finger').setAttribute('opacity', fO.toFixed(3));
+  $('finger').setAttribute('transform', `translate(${lerp(760, 560, fk).toFixed(1)} ${(lerp(1300, 1060, fk) + Math.sin(t * 9) * 6).toFixed(1)})`);
+  // étincelles menthe au verrou
+  let spk = '';
+  for (const [t0, cx, cy] of [[EV.lock, 540, 990]]) if (t > t0 && t < t0 + 1.2) for (let i = 0; i < 10; i++) {
+    const k = clamp((t - t0) / 1.2), a = i / 10 * Math.PI * 2 + 0.3, r = 90 + 150 * eOut(k);
+    spk += `<circle cx="${(cx + Math.cos(a) * r).toFixed(1)}" cy="${(cy + Math.sin(a) * r * 0.8 - 30 * k).toFixed(1)}" r="${(8 * (1 - k)).toFixed(2)}" fill="#5EF5B4"/>`;
+  }
+  $('sparks').innerHTML = spk;
+  // cartes (une seule à la fois)
+  const card = (id, a, b, fi = 0.08, fo = 0.15) => { $(id).style.opacity = win(t, a, b, fi, fo).toFixed(3); $(id).style.transform = `scale(${pop(t, a).toFixed(3)})`; };
+  card('study', EV.study[0], EV.study[1]);
+  const cnt = Math.round(516 * eIO(seg(t, 5.83, 7.3)));
+  $('big').textContent = cnt + ' M€';
+  $('barIn').setAttribute('width', (600 * 0.416 * eIO(seg(t, 7.7, 8.8))).toFixed(1));
+  card('no1', EV.no1[0], EV.no1[1]);
+  card('never', EV.never[0], EV.never[1]);
+  card('sub', EV.sub[0], EV.sub[1], 0.1, 0.25);
+  const done = t >= EV.click + 0.08;
+  $('btn').className = done ? 'done' : ''; $('btn').textContent = done ? 'ABONNÉ ✓' : "S'ABONNER";
+  const press = t >= EV.click && t < EV.click + 0.08 ? 0.92 : (done ? pop(t, EV.click + 0.08, 0.1) : 1);
+  $('btn').style.transform = `scale(${press.toFixed(3)})`;
+  const cuO = win(t, EV.sub[0] + 0.2, EV.sub[1] - 0.05, 0.15, 0.25), ck2 = eOut(seg(t, EV.sub[0] + 0.2, EV.click - 0.05));
+  const tap = t >= EV.click - 0.05 && t < EV.click + 0.15 ? 10 : 0;
+  $('cursor').style.opacity = cuO.toFixed(3);
+  $('cursor').style.transform = `translate(${lerp(980, 520, ck2).toFixed(1)}px, ${(lerp(1300, 875, ck2) + tap).toFixed(1)}px) scale(${tap ? 0.94 : 1})`;
+  // HUD : risque (2 au début et à la fin, monte avec l'arnaque, tombe au verrou)
+  let gv = 2, st = 'APPEL', col = '#E8E5DB';
+  if (t >= EV.reveal && t < EV.lock) { gv = t < EV.no1[0] ? 4 : 5; st = 'ARNAQUE'; col = '#FF4B2B'; }
+  if (t >= EV.never[0] && t < EV.lock) { gv = 3; st = '…'; col = '#E8E5DB'; }
+  if (t >= EV.lock && t < EV.back) { gv = 1; st = 'PROTÉGÉ'; col = '#5EF5B4'; }
+  for (let i = 1; i <= 5; i++) { const el = $('g' + i); el.className = 'sg' + (i <= gv ? (st === 'PROTÉGÉ' ? ' mint' : gv >= 4 ? ' hot' : ' on') : ''); el.style.opacity = gv >= 5 && i <= gv ? (0.55 + 0.45 * Math.abs(Math.sin(t * 6))).toFixed(2) : 1; }
+  $('state').textContent = st; $('state').style.color = col;
+  let ci = 0; for (let i = 0; i < CAPS.length; i++) if (t >= CAPS[i].t) ci = i;
+  const cap = $('cap');
+  if (ci !== curCap) {
+    curCap = ci;
+    cap.innerHTML = '<span class="w" id="capIn">' + CAPS[ci].txt.replace(/\*([^*]+)\*/g, '<span class="r">$1</span>').replace(/_([^_]+)_/g, '<span class="g">$1</span>') + '</span>';
+    const w = $('capIn').offsetWidth; cap.dataset.fit = Math.min(1, 900 / Math.max(1, w)).toFixed(4);
+  }
+  const c = CAPS[ci], t0 = Math.max(0, c.t);
+  cap.style.opacity = 1; cap.style.transform = `scale(${(pop(t, t0, 0.08) * parseFloat(cap.dataset.fit || 1)).toFixed(4)})`;
+}
+window.render = render;
+document.fonts.ready.then(() => { render(0); window.__ready = true; });
+</script>
+</body></html>
