@@ -10,3 +10,11 @@
 - Voix étirée à 29,0 s (CUTS). Musique -30 dBFS RMS avant ducking 80 %, -13,95 LUFS. Carte d'abonnement 24,26-26,05 s (clic 25,1 s).
   Boucle : le téléphone sonne (même phase) au début et à la fin, HUD RISQUE 2/5 « APPEL » au début et à la fin.
 - ASR Whisper base : 0,88 voix seule / 0,89 mp4 (le modèle base entend « froide » pour « fraude » et « 56 » pour « 516 » ; la transcription par segments donne bien « 516 millions »).
+
+## v2 (30/11, demande de Matis : montage plus rapide, voix plus rapide, plus de détails) — remplace la v1 dans Metricool (même uuid, nouvel id 447723321), toujours 19:06
+- Script 638 caractères (script.txt) : scénario détaillé (numéro affiché, « paiement suspect », code SMS / validation = tu valides sa fraude), 516 M€ + « +34 % en un an »,
+  « ta banque ne te demandera jamais un code », « raccroche », « déjà piégé ? alerte ta banque, fais opposition, change ton code » (INC-Conso/Cybermalveillance).
+- Voix : flow taLxOU86SZk3BxeJed42, gen c6lKO8uFNvj9oySxiWjQ (34,6 s brut, 638 crédits) → pauses ramenées à ≤ 0,13 s (voice_tight.py) → atempo ×1,1 → 29,0 s. Vidéo 29,4 s.
+- Montage plus nerveux : passages de plan en 0,22 s, coup de zoom à chaque sous-titre, flash rouge + euros qui filent à l'appui sur VALIDER, cartes en 0,06 s,
+  écrans du téléphone (appel → alerte → SMS/appli → raccroché/verrou), checklist « tout de suite » cochée au rythme de la voix.
+- -13,8 LUFS ; ASR base 0,85 voix seule / 0,86 mp4. Reste ElevenLabs : 10 000 − 9 313 = 687 caractères (remise à zéro le 15/12).

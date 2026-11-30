@@ -1,11 +1,12 @@
 import numpy as np, librosa, soundfile as sf
 from scipy.signal import butter, sosfiltfilt
-SR=48000; D=29.0; N=int(D*SR)
+SR=48000; D=29.4; N=int(D*SR)
 L=lambda p: librosa.load(p,sr=SR,mono=True)[0]
 A='/home/claude/ff6/audio/'
-v=L(A+'voice.mp3'); v=v/np.max(np.abs(v))*0.89
+# v2 (demande de Matis) : voix déjà resserrée (pauses ≤ 0,13 s) puis accélérée ×1,1 (ffmpeg atempo) -> v2/voice_fast.wav
+v=L('/home/claude/ff6/v2/voice_fast.wav'); v=v/np.max(np.abs(v))*0.89
 # silences ajoutés aux pauses détectées (coupe au milieu du silence) : (instant dans la voix brute, durée ajoutée)
-CUTS=[(1.93,0.25),(3.8,0.2),(9.75,0.3),(12.45,0.2),(18.45,0.3),(22.45,0.3),(24.2,0.2)]
+CUTS=[]
 parts=[];prev=0
 for c,g in CUTS:
     i=int(c*SR); parts+=[v[prev:i],np.zeros(int(g*SR))]; prev=i
@@ -49,19 +50,24 @@ def ring(t,d,g):                    # sonnerie de téléphone (double bip 2 tons
     n=int(d*SR); tt=np.arange(n)/SR; x=(np.sin(2*np.pi*1400*tt)+np.sin(2*np.pi*1750*tt))*0.5
     gate=((tt%0.5)<0.18)|(((tt%0.5)>0.24)&((tt%0.5)<0.42)); envv=np.minimum(1,np.minimum(tt/0.02,(d-tt)/0.05))
     put(t,x*gate*envv,g)
-ring(0.0,1.9,0.022)                 # sonnerie (début)
-thump(2.42,0.13,80)                 # révélation : l'escroc
-synth_pop(4.30,0.07,800)            # carte Banque de France
-for j in range(6): synth_tick(5.9+j*0.22,0.045)   # compteur 516 M€
-synth_pop(10.65,0.08,700)           # N°1 faux conseiller
-thump(14.30,0.10,110)               # NUMÉRO USURPÉ
-blop(15.70,0.09)                    # SMS reçu
-synth_pop(17.55,0.06,900)           # appli : VALIDER
-synth_pop(20.12,0.08,1200)          # vraie banque
-chime(22.20,0.05)                   # verrou
-synth_pop(24.15,0.07,800)           # carte abonnement
-synth_tick(25.10,0.10); synth_pop(25.18,0.09,1400)   # clic + ABONNÉ
-ring(26.75,2.25,0.022)              # sonnerie (fin, reboucle sur le début)
+ring(0.0,1.6,0.02)                  # sonnerie (début)
+thump(1.62,0.13,80)                 # révélation : l'escroc
+synth_pop(2.90,0.07,700)            # FAUX CONSEILLER
+thump(4.35,0.09,110)                # NUMÉRO USURPÉ
+synth_pop(5.40,0.08,600); synth_pop(5.55,0.06,600)   # alerte paiement suspect
+blop(6.76,0.09)                     # SMS reçu
+synth_pop(8.58,0.06,900)            # appli : VALIDER
+synth_tick(11.40,0.10); thump(11.42,0.13,70)          # appui : fraude envoyée
+synth_pop(12.45,0.07,800)           # carte Banque de France
+for j in range(6): synth_tick(13.75+j*0.2,0.045)      # compteur 516 M€
+thump(17.38,0.10,120)               # +34 %
+synth_pop(19.10,0.08,1200)          # vraie banque
+synth_tick(21.20,0.10); chime(21.65,0.045)            # raccroché
+synth_pop(21.92,0.07,700)           # déjà piégé ?
+for c in (22.75,23.75,24.55): synth_pop(c,0.06,1300)  # cases cochées
+synth_pop(25.40,0.07,800)           # carte abonnement
+synth_tick(26.10,0.10); synth_pop(26.18,0.09,1400)   # clic + ABONNÉ
+ring(27.3,2.1,0.02)                 # sonnerie (fin, reboucle sur le début)
 mus_d=(mus-mid*0.6*env)*duck
 mix=voice+mus_d+out
 import pyloudnorm as pyln
@@ -70,7 +76,7 @@ mix=mix*10**((-12.6-lu)/20)
 mix=np.tanh(mix*1.2)/1.2
 mix=mix/max(1,np.max(np.abs(mix))/0.89)
 print('LUFS final',round(meter.integrated_loudness(mix),2))
-sf.write('/home/claude/ff6/out/mix.wav',mix,SR)
-sf.write('/home/claude/ff6/out/voice_only.wav',voice/np.max(np.abs(voice))*0.89,SR)
+sf.write('/home/claude/ff6/v2/out/mix.wav',mix,SR)
+sf.write('/home/claude/ff6/v2/out/voice_only.wav',voice/np.max(np.abs(voice))*0.89,SR)
 db=lambda x:20*np.log10(np.sqrt(np.mean(x**2))+1e-9)
 print('voix',round(db(voice),1),'musique',round(db(mus_d),1),'avant ducking',round(db(mus),1),'fx',round(db(out),1))
