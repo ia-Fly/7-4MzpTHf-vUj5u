@@ -1,0 +1,266 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Fun fact 07 — as-tu cligné des yeux ?</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .frame { background: #0F1013; }
+  .band { position: absolute; left: 0; right: 0; top: 330px; height: 1160px;
+    background:
+      repeating-linear-gradient(0deg, rgba(232,229,219,0.045) 0 2px, transparent 2px 96px),
+      repeating-linear-gradient(90deg, rgba(232,229,219,0.045) 0 2px, transparent 2px 96px),
+      linear-gradient(180deg, rgba(35,36,40,0) 0%, #25262A 14%, #232428 78%, rgba(35,36,40,0) 100%);
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 80%, transparent 100%); }
+  .vig { position: absolute; inset: 0; background: radial-gradient(ellipse 760px 1100px at 50% 46%, transparent 55%, rgba(0,0,0,0.62) 100%); pointer-events: none; }
+  .mini { position: absolute; left: 76px; right: 76px; top: 192px; display: flex; justify-content: space-between; align-items: center; font-size: 24px; }
+  .mini .l { color: var(--graphite); display: flex; align-items: center; gap: 12px; }
+  .mini .rt { color: var(--papier); font-weight: 700; }
+  .filet2 { position: absolute; left: 76px; right: 76px; top: 244px; height: 1.5px; background: rgba(232,229,219,0.14); }
+  #hud2 { position: absolute; left: 76px; right: 76px; top: 266px; display: flex; justify-content: space-between; align-items: center;
+    font-family: 'JB Mono'; text-transform: uppercase; letter-spacing: 0.16em; font-size: 21px; color: var(--graphite); }
+  #hud2 .gauge { display: flex; align-items: center; gap: 7px; }
+  #hud2 .gauge .lab { margin-right: 12px; }
+  #hud2 .sg { width: 44px; height: 14px; border-radius: 2px; background: rgba(232,229,219,0.13); }
+  #hud2 .sg.on { background: #E8E5DB; }
+  #hud2 .sg.hot { background: #FF4B2B; box-shadow: 0 0 12px rgba(255,75,43,0.65); }
+  #hud2 .sg.mint { background: #5EF5B4; box-shadow: 0 0 12px rgba(94,245,180,0.55); }
+  #hud2 #state { font-weight: 700; color: var(--papier); }
+  #timer2 { position: absolute; left: 76px; right: 76px; top: 300px; font-family: 'JB Mono'; font-size: 21px; letter-spacing: 0.16em; color: var(--graphite); text-align: right; }
+  #timer2 b { color: var(--papier); }
+  svg.full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #fadeT { position: absolute; left: 0; right: 0; top: 0; height: 350px; background: linear-gradient(180deg, #0F1013 0px, #0F1013 330px, rgba(15,16,19,0) 350px); pointer-events: none; }
+  #fadeB { position: absolute; left: 0; right: 0; top: 1270px; height: 650px; background: linear-gradient(180deg, rgba(15,16,19,0) 0px, #0F1013 110px, #0F1013 650px); pointer-events: none; }
+  #cap { position: absolute; left: 40px; right: 40px; top: 1330px; text-align: center; font-family: 'Barlow C'; font-weight: 800; font-size: 104px; line-height: 1.0;
+    color: var(--papier); text-transform: uppercase; letter-spacing: 0.01em; white-space: nowrap;
+    text-shadow: 0 5px 0 rgba(0,0,0,0.55), 0 0 28px rgba(0,0,0,0.75); transform-origin: 50% 30%; }
+  #cap .r { color: #FF4B2B; } #cap .g { color: #5EF5B4; }
+  #cap span.w { display: inline-block; }
+  .card { position: absolute; left: 90px; right: 90px; opacity: 0; transform-origin: 50% 50%; }
+  .sc { top: 380px; border: 2px solid rgba(232,229,219,0.5); background: #0F1013; }
+  .sc .hd { display: flex; justify-content: space-between; font-family: 'JB Mono'; font-weight: 700; font-size: 26px; letter-spacing: 0.16em; color: var(--graphite); padding: 16px 24px 10px; border-bottom: 1.5px solid rgba(232,229,219,0.18); }
+  .sc .hd b { color: var(--papier); }
+  .sc svg { display: block; width: 100%; height: 330px; }
+  .chip { top: 400px; display: flex; justify-content: center; }
+  .chip .in { background: rgba(15,17,20,0.92); border: 3px solid rgba(94,245,180,0.85); color: #5EF5B4; padding: 16px 30px 14px; font-family: 'JB Mono'; font-weight: 700; font-size: 40px; letter-spacing: 0.14em; white-space: nowrap; }
+  .chip .in b { color: #E8E5DB; }
+  #sub { top: 470px; left: 150px; right: 150px; border: 2px solid rgba(232,229,219,0.5); background: #0F1013; padding: 46px 40px 50px; text-align: center; }
+  #sub .av { width: 150px; height: 150px; margin: 0 auto; border-radius: 50%; border: 5px solid #E8E5DB; background: #1A1B1F; display: flex; align-items: center; justify-content: center; }
+  #sub .nm { font-family: 'JB Mono'; font-weight: 700; font-size: 36px; letter-spacing: 0.04em; color: #E8E5DB; margin-top: 26px; text-transform: none; }
+  #sub .ds { font-family: 'JB Mono'; font-size: 22px; letter-spacing: 0.16em; color: var(--graphite); margin-top: 10px; }
+  #btn { margin: 36px auto 0; width: 520px; height: 112px; border-radius: 56px; background: #FF4B2B; color: #fff; font-family: 'Barlow C'; font-weight: 800; font-size: 62px; letter-spacing: 0.04em;
+    display: flex; align-items: center; justify-content: center; transform-origin: 50% 50%; }
+  #btn.done { background: transparent; border: 5px solid #5EF5B4; color: #5EF5B4; }
+  #cursor { position: absolute; left: 0; top: 0; opacity: 0; }
+</style></head>
+<body>
+<div class="frame">
+  <div class="band"></div>
+  <svg class="full" viewBox="0 0 1080 1920">
+    <defs>
+      <clipPath id="eyeClip"><path id="eyeClipPath" d=""/></clipPath>
+    </defs>
+    <g id="cam">
+      <g id="rings"></g>
+      <g id="spokes" opacity="0.5"></g>
+      <g id="eye">
+        <path id="eyeFill" d="" fill="#16171A"/>
+        <g clip-path="url(#eyeClip)">
+          <g id="iris">
+            <circle r="150" fill="#1E2024" stroke="#E8E5DB" stroke-width="7"/>
+            <g id="spiral"></g>
+            <circle id="pupil" r="60" fill="#06080A" stroke="#E8E5DB" stroke-width="5"/>
+            <circle cx="-40" cy="-48" r="16" fill="#E8E5DB" opacity="0.9"/>
+          </g>
+          <g id="veins"></g>
+        </g>
+        <path id="lidTop" d="" fill="#2E3035" stroke="#E8E5DB" stroke-width="8" stroke-linejoin="round"/>
+        <path id="eyeLine" d="" fill="none" stroke="#E8E5DB" stroke-width="9" stroke-linejoin="round"/>
+        <g id="lashes" stroke="#E8E5DB" stroke-width="7" stroke-linecap="round"></g>
+      </g>
+      <g id="drops"></g>
+      <g id="sparks"></g>
+    </g>
+  </svg>
+  <div id="fadeT"></div><div id="fadeB"></div><div class="vig"></div>
+  <div class="mini mono"><div class="l"><span class="dot"></span>LE SAVIEZ-VOUS ?</div><div class="rt">YEUX · N°07</div></div>
+  <div class="filet2"></div>
+  <div id="hud2"><div class="gauge"><span class="lab">HYDRATATION</span><span class="sg" id="g1"></span><span class="sg" id="g2"></span><span class="sg" id="g3"></span><span class="sg" id="g4"></span><span class="sg" id="g5"></span></div><div id="state">OK</div></div>
+  <div id="study" class="card sc">
+    <div class="hd"><span><b>AAO</b> · OPHTALMOLOGIE</span><span>ÉTATS-UNIS</span></div>
+    <svg viewBox="0 0 900 330">
+      <text x="60" y="78" font-family="JB Mono" font-weight="700" font-size="26" letter-spacing="3" fill="#94959A">CLIGNEMENTS / MINUTE</text>
+      <text x="60" y="150" font-family="JB Mono" font-weight="700" font-size="30" letter-spacing="2" fill="#E8E5DB">SANS ÉCRAN</text>
+      <rect x="330" y="118" width="500" height="44" fill="#E8E5DB" opacity="0.9"/>
+      <text x="60" y="240" font-family="JB Mono" font-weight="700" font-size="30" letter-spacing="2" fill="#FF4B2B">ÉCRAN</text>
+      <rect id="barS" x="330" y="208" width="500" height="44" fill="#FF4B2B"/>
+      <rect id="barS2" x="330" y="208" width="0" height="44" fill="none" stroke="#FF4B2B" stroke-width="3" stroke-dasharray="10 8" opacity="0.7"/>
+      <text id="barT" x="830" y="300" text-anchor="end" font-family="JB Mono" font-weight="700" font-size="28" letter-spacing="2" fill="#FF4B2B">−⅓ À −½</text>
+    </svg>
+  </div>
+  <div id="rule" class="card chip"><div class="in">20 MIN <b>·</b> 6 M <b>·</b> 20 S</div></div>
+  <div id="sub" class="card">
+    <div class="av"><svg width="100" height="100" viewBox="-120 -120 240 240"><path d="M -100 0 Q 0 -80 100 0 Q 0 80 -100 0 Z" fill="none" stroke="#E8E5DB" stroke-width="10" stroke-linejoin="round"/><circle r="34" fill="none" stroke="#E8E5DB" stroke-width="10"/><circle r="12" fill="#E8E5DB"/></svg></div>
+    <div class="nm">@situation.douteuse</div>
+    <div class="ds">1 TIP UTILE · TOUS LES 2 JOURS</div>
+    <div id="btn">S'ABONNER</div>
+  </div>
+  <svg id="cursor" width="140" height="170" viewBox="-10 -10 140 170">
+    <path d="M30 0 Q44 0 44 14 L44 62 L52 60 Q64 58 66 70 L74 68 Q86 66 88 78 L94 77 Q108 76 108 92 L108 118 Q108 150 76 150 L50 150 Q30 150 20 132 L2 98 Q-4 86 8 82 Q18 78 26 90 L16 76 L16 14 Q16 0 30 0 Z" fill="#2E3035" stroke="#E8E5DB" stroke-width="6" stroke-linejoin="round"/>
+  </svg>
+  <div id="cap"></div>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const eOut = x => 1 - Math.pow(1 - x, 3), eIO = x => x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const spring = x => x <= 0 ? 0 : x >= 1 ? 1 : 1 - Math.exp(-6 * x) * Math.cos(10 * x);
+const lerp = (a, b, x) => a + (b - a) * x;
+const win = (t, a, b, fi = 0.1, fo = 0.1) => clamp(seg(t, a, a + fi)) * (1 - seg(t, b - fo, b));
+const pop = (t, a, d = 0.12) => 0.84 + 0.16 * spring(seg(t, a, a + d * 3));
+const DUR = 26.0;
+// sous-titres (sans voix) : temps de lecture fixés à la main ; | = retour à la ligne
+const CAPS = [
+ [0.00, "regarde|le *centre*."],
+ [2.20, "ne détourne pas|les yeux."],
+ [4.40, "depuis le début,|as-tu *cligné*|des yeux ?"],
+ [7.30, "devant un écran,|on cligne|*beaucoup moins*."],
+ [9.90, "d'un *tiers*|à la *moitié*|en moins."],
+ [12.70, "résultat :|yeux *secs*,|yeux *fatigués*."],
+ [15.00, "l'antidote :|la règle|_20-20-20_."],
+ [17.10, "toutes les _20 minutes_,|regarde à _6 mètres_,|pendant _20 secondes_."],
+ [19.90, "et cligne.|_maintenant_."],
+ [21.60, "abonne-toi|pour plus de tips."],
+ [23.70, "alors…|tu as *cligné* ?"]];
+const EV = { study: [9.9, 12.6], rule: [17.1, 19.8], blink: 20.45, sub: [21.6, 23.6], click: 22.55 };
+const W = 300, H = 165; // demi-largeur, demi-hauteur de l'œil ouvert
+function eyePaths(open) { // open : 1 ouvert, 0 fermé
+  const h = H * open, hb = H;
+  const top = `M ${-W} 0 Q 0 ${(-2 * h).toFixed(1)} ${W} 0`;
+  const bot = `Q 0 ${(2 * hb * 0.9).toFixed(1)} ${-W} 0 Z`;
+  return { full: top + ' ' + bot, top, lid: `M ${-W} 0 Q 0 ${(-2 * H - 30).toFixed(1)} ${W} 0 Q 0 ${(-2 * h).toFixed(1)} ${-W} 0 Z` };
+}
+// ouverture de l'œil : clignement unique sur « maintenant » (le reste du temps, il te fixe)
+function openAt(t) {
+  const b = EV.blink; if (t < b || t > b + 0.42) return 1;
+  const x = (t - b) / 0.42; return x < 0.4 ? 1 - eIO(x / 0.4) : eIO((x - 0.4) / 0.6);
+}
+// hydratation : 5 au début, se vide, remonte après le clignement, 5 à la fin (boucle)
+function hyd(t) {
+  if (t < 4.4) return 1;
+  if (t < EV.blink + 0.2) return lerp(1, 0.12, eIO(seg(t, 4.4, 18.5)));
+  return lerp(0.12, 1, eOut(seg(t, EV.blink + 0.2, EV.blink + 1.2)));
+}
+// caméra : lent zoom hypnotique qui revient exactement à l'état initial
+function camAt(t) {
+  const ph = 2 * Math.PI * t / DUR;
+  let s = 1.0 + 0.06 * (1 - Math.cos(ph)) / 2;
+  let y = 860;
+  // pousse dans l'œil sur la question, recul pour les cartes
+  s += 0.10 * win(t, 4.4, 7.2, 0.5, 0.5) * eIO(seg(t, 4.4, 6.6));
+  const dn = win(t, EV.study[0] - 0.1, EV.study[1] + 0.1, 0.3, 0.3) + win(t, EV.rule[0] - 0.1, EV.rule[1] + 0.1, 0.3, 0.3) + win(t, EV.sub[0] - 0.1, EV.sub[1] + 0.15, 0.3, 0.35);
+  y += 150 * dn; s -= 0.22 * dn;
+  return [y, s];
+}
+function shake(t) {
+  let x = 0, y = 0;
+  for (const [ti, amp] of [[EV.blink, 7], [EV.click, 4], [9.9, 4]]) {
+    if (t >= ti && t < ti + 0.5) { const k = Math.exp(-(t - ti) * 9) * amp; x += k * Math.sin((t - ti) * 71); y += k * Math.cos((t - ti) * 57); }
+  }
+  return [x, y];
+}
+// spirale d'iris (statique, on la fait tourner)
+let sp = '';
+for (let a = 0; a < 3; a++) {
+  let d = '';
+  for (let i = 0; i <= 80; i++) { const u = i / 80, ang = a * 2 * Math.PI / 3 + u * Math.PI * 3.2, r = 64 + u * 82; d += (i ? ' L ' : 'M ') + (Math.cos(ang) * r).toFixed(1) + ' ' + (Math.sin(ang) * r).toFixed(1); }
+  sp += `<path d="${d}" fill="none" stroke="#E8E5DB" stroke-opacity="0.55" stroke-width="5" stroke-linecap="round"/>`;
+}
+$('spiral').innerHTML = sp;
+let sk = ''; for (let i = 0; i < 24; i++) { const a = i / 24 * 2 * Math.PI; sk += `<line x1="${(Math.cos(a) * 380).toFixed(1)}" y1="${(Math.sin(a) * 380).toFixed(1)}" x2="${(Math.cos(a) * 760).toFixed(1)}" y2="${(Math.sin(a) * 760).toFixed(1)}" stroke="#E8E5DB" stroke-opacity="0.07" stroke-width="3" stroke-dasharray="6 22"/>`; }
+$('spokes').innerHTML = sk;
+let ls = ''; for (let i = 0; i < 7; i++) { const u = (i + 1) / 8, x = lerp(-W, W, u); ls += `<line id="ls${i}" x1="0" y1="0" x2="0" y2="0"/>`; } $('lashes').innerHTML = ls;
+let curCap = -1;
+function render(t) {
+  const [cy, s] = camAt(t), [kx, ky] = shake(t);
+  $('cam').setAttribute('transform', `translate(${(540 + kx).toFixed(2)} ${(cy + ky).toFixed(2)}) scale(${s.toFixed(4)})`);
+  // anneaux qui partent du centre (8 par boucle, sans couture)
+  const NR = 6, PER = DUR / 13; let rg = '';
+  for (let i = 0; i < NR; i++) {
+    const ph = ((t / PER) + i / NR) % 1, r = 330 + ph * 520, o = Math.sin(Math.PI * ph) * 0.42;
+    const hot = hyd(t) < 0.45;
+    rg += `<circle r="${r.toFixed(1)}" fill="none" stroke="${hot ? '#FF4B2B' : '#E8E5DB'}" stroke-opacity="${(o * (hot ? 0.8 : 0.6)).toFixed(3)}" stroke-width="${(3 + 4 * (1 - ph)).toFixed(1)}"/>`;
+  }
+  $('rings').innerHTML = rg;
+  $('spokes').setAttribute('transform', `rotate(${(-360 * t / DUR).toFixed(2)})`);
+  // œil
+  const op = openAt(t), P = eyePaths(op), Pf = eyePaths(1);
+  $('eyeFill').setAttribute('d', Pf.full); $('eyeClipPath').setAttribute('d', Pf.full);
+  $('eyeLine').setAttribute('d', Pf.full);
+  $('lidTop').setAttribute('d', P.lid); $('lidTop').setAttribute('opacity', op < 0.999 ? 1 : 0);
+  // cils sur la paupière supérieure
+  for (let i = 0; i < 7; i++) {
+    const u = (i + 1) / 8, x = lerp(-W, W, u), h = H * op, y = -2 * h * 2 * u * (1 - u) ;
+    const ang = lerp(-0.9, 0.9, u) - Math.PI / 2, L = 46 + 10 * Math.sin(Math.PI * u);
+    const el = $('ls' + i); el.setAttribute('x1', x.toFixed(1)); el.setAttribute('y1', y.toFixed(1));
+    el.setAttribute('x2', (x + Math.cos(ang) * L).toFixed(1)); el.setAttribute('y2', (y + Math.sin(ang) * L * (op > 0.3 ? 1 : -0.6)).toFixed(1));
+  }
+  // iris qui tourne, pupille qui respire, regard qui suit un petit 8 (revient au centre)
+  const ph = 2 * Math.PI * t / DUR;
+  const gx = 18 * Math.sin(2 * ph), gy = 8 * Math.sin(4 * ph);
+  const pr = 58 + 10 * Math.sin(6 * ph) - 18 * win(t, 4.4, 7.2, 0.4, 0.5);
+  $('iris').setAttribute('transform', `translate(${gx.toFixed(1)} ${gy.toFixed(1)})`);
+  $('spiral').setAttribute('transform', `rotate(${(720 * t / DUR).toFixed(2)})`);
+  $('pupil').setAttribute('r', pr.toFixed(1));
+  // veinules rouges quand l'œil sèche
+  const dry = clamp((0.6 - hyd(t)) / 0.5);
+  let vn = '';
+  if (dry > 0.01) for (let i = 0; i < 8; i++) {
+    const side = i < 4 ? -1 : 1, j = i % 4, x0 = side * (W - 10), y0 = (j - 1.5) * 26;
+    const x1 = side * (W - 60 - 70 * dry), y1 = y0 + (j % 2 ? 18 : -14);
+    vn += `<path d="M ${x0} ${y0} Q ${(x0 + x1) / 2} ${y0 + (j % 2 ? -14 : 12)} ${x1.toFixed(1)} ${y1}" fill="none" stroke="#FF4B2B" stroke-width="4" stroke-linecap="round" opacity="${(0.85 * dry).toFixed(2)}"/>`;
+  }
+  $('veins').innerHTML = vn;
+  // gouttes menthe après le clignement
+  let dr = '';
+  const b = EV.blink + 0.25;
+  if (t > b && t < b + 1.6) for (let i = 0; i < 10; i++) {
+    const k = clamp((t - b) / 1.6), a = i / 10 * Math.PI * 2 + 0.3, r = 300 + 200 * eOut(k);
+    dr += `<circle cx="${(Math.cos(a) * r).toFixed(1)}" cy="${(Math.sin(a) * r * 0.75).toFixed(1)}" r="${(10 * (1 - k)).toFixed(2)}" fill="#5EF5B4"/>`;
+  }
+  $('drops').innerHTML = dr;
+  // cartes (une seule à la fois)
+  const card = (id, a, bb, fi = 0.08, fo = 0.15) => { $(id).style.opacity = win(t, a, bb, fi, fo).toFixed(3); $(id).style.transform = `scale(${pop(t, a).toFixed(3)})`; };
+  card('study', EV.study[0], EV.study[1]);
+  const sh = eIO(seg(t, EV.study[0] + 0.5, EV.study[0] + 1.6));
+  $('barS').setAttribute('width', lerp(500, 250, sh).toFixed(1));   // jusqu'à la moitié
+  $('barS2').setAttribute('x', lerp(830, 580, sh).toFixed(1)); $('barS2').setAttribute('width', lerp(0, 250, sh).toFixed(1));
+  $('barT').setAttribute('opacity', sh.toFixed(2));
+  card('rule', EV.rule[0], EV.rule[1]);
+  card('sub', EV.sub[0], EV.sub[1], 0.1, 0.25);
+  const done = t >= EV.click + 0.08;
+  $('btn').className = done ? 'done' : ''; $('btn').textContent = done ? 'ABONNÉ ✓' : "S'ABONNER";
+  const press = t >= EV.click && t < EV.click + 0.08 ? 0.92 : (done ? pop(t, EV.click + 0.08, 0.1) : 1);
+  $('btn').style.transform = `scale(${press.toFixed(3)})`;
+  const cuO = win(t, EV.sub[0] + 0.2, EV.sub[1] - 0.05, 0.15, 0.25), ck2 = eOut(seg(t, EV.sub[0] + 0.2, EV.click - 0.05));
+  const tap = t >= EV.click - 0.05 && t < EV.click + 0.15 ? 10 : 0;
+  $('cursor').style.opacity = cuO.toFixed(3);
+  $('cursor').style.transform = `translate(${lerp(980, 520, ck2).toFixed(1)}px, ${(lerp(1300, 875, ck2) + tap).toFixed(1)}px) scale(${tap ? 0.94 : 1})`;
+  // HUD
+  const gv = Math.max(1, Math.round(hyd(t) * 5));
+  for (let i = 1; i <= 5; i++) { const el = $('g' + i); el.className = 'sg' + (i <= gv ? (gv >= 4 ? ' mint' : gv <= 2 ? ' hot' : ' on') : ''); el.style.opacity = gv <= 1 && i <= gv ? (0.55 + 0.45 * Math.abs(Math.sin(t * 6))).toFixed(2) : 1; }
+  $('state').textContent = gv >= 4 ? 'OK' : gv <= 2 ? 'SEC' : '…';
+  $('state').style.color = gv >= 4 ? '#5EF5B4' : gv <= 2 ? '#FF4B2B' : '#E8E5DB';
+  // sous-titres
+  let ci = 0; for (let i = 0; i < CAPS.length; i++) if (t >= CAPS[i][0]) ci = i;
+  const cap = $('cap');
+  if (ci !== curCap) {
+    curCap = ci;
+    cap.innerHTML = '<span class="w" id="capIn">' + CAPS[ci][1].replace(/\*([^*]+)\*/g, '<span class="r">$1</span>').replace(/_([^_]+)_/g, '<span class="g">$1</span>').replace(/\|/g, '<br>') + '</span>';
+    const w = $('capIn').offsetWidth; cap.dataset.fit = Math.min(1, 980 / Math.max(1, w)).toFixed(4);
+  }
+  const t0 = CAPS[ci][0];
+  cap.style.opacity = 1; cap.style.transform = `scale(${((ci === 0 && t < 1 ? 1 : pop(t, t0, 0.08)) * parseFloat(cap.dataset.fit || 1)).toFixed(4)})`;
+}
+window.render = render;
+document.fonts.ready.then(() => { render(0); window.__ready = true; });
+</script>
+</body></html>
