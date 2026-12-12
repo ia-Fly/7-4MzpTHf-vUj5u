@@ -7,3 +7,5 @@
 - Script : script.txt (≤ 480 caractères, boucle sur la 1re phrase, appel à s'abonner compris).
 - Passage du 10/12/2026 : toujours 9 939 / 10 000 caractères (61 restants < 300). Rien généré, rien publié. Branche `media` déjà vide.
   Prochaine remise à zéro : 15/12/2026 vers 9 h 13 (Paris) ; le passage suivant produira ce brouillon s'il tombe après.
+- Passage du 12/12/2026 : toujours 9 939 / 10 000 caractères (61 restants < 300). Rien généré, rien publié. Branche `media` déjà vide.
+  Remise à zéro : 15/12/2026 à 9 h 13 (Paris). Le passage du 16/12 (ou 14/12 → encore bloqué) produira ce brouillon.
