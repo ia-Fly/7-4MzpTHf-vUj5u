@@ -1,0 +1,74 @@
+{
+ "id": "routier-9-heures-max",
+ "categorie": "metiers",
+ "theme": "ROUTIERS",
+ "titre": "Un routier ne conduit pas plus de 9 h par jour",
+ "script": "Un chauffeur routier n'a pas le droit de conduire plus de *neuf heures* par jour. C'est la règle européenne. Deux fois par semaine, il peut monter à dix heures, pas plus. Et c'est *cinquante-six heures* maximum par semaine, quatre-vingt-dix sur deux semaines. Chaque trajet est enregistré par un _tachygraphe_, que les autorités peuvent contrôler à tout moment, sur la route ou dans l'entreprise. Et son _repos_ hebdomadaire ne peut jamais descendre sous vingt-quatre heures. Abonne-toi pour plus de tips. Et la prochaine fois que tu doubles un camion, souviens-toi :",
+ "source_nom": "Your Europe (Union européenne) · temps de conduite",
+ "source_url": "https://europa.eu/youreurope/citizens/work/work-abroad/rules-working-road-transport/index_fr.htm",
+ "preuves": [
+  "9 heures par jour (et deux fois par semaine jusqu'à 10 heures par jour)",
+  "56 heures par semaine (maximum 90 heures sur deux semaines)",
+  "Les autorités peuvent vérifier votre tachygraphe à tout moment"
+ ],
+ "legende": "Un chauffeur routier ne peut pas conduire plus de 9 h par jour 🚛\n10 h deux fois par semaine maximum, 56 h par semaine, 90 h sur deux semaines (règles UE).\nTout est enregistré par le tachygraphe, contrôlable à tout moment.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#métier #routier #camion #transport #lesaviezvous",
+ "hero": {
+  "picto": "horloge"
+ },
+ "hud": {
+  "label": "CONDUITE",
+  "etats": [
+   {
+    "phrase": 0,
+    "niveau": 5,
+    "texte": "9 H MAX",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 5,
+    "quand": "repos",
+    "niveau": 1,
+    "texte": "REPOS",
+    "couleur": "menthe"
+   }
+  ]
+ },
+ "accessoires": [
+  {
+   "phrase": 4,
+   "fin": 4,
+   "picto": "loupe",
+   "cote": "droite"
+  }
+ ],
+ "cartes": [
+  {
+   "type": "chiffre",
+   "phrase": 0,
+   "quand": "neuf heures",
+   "valeur": "9 h",
+   "compteur": true,
+   "titre": "RÈGLE EUROPÉENNE",
+   "texte": "DE CONDUITE PAR JOUR",
+   "couleur": "rouge"
+  },
+  {
+   "type": "chiffre",
+   "phrase": 3,
+   "quand": "cinquante-six",
+   "valeur": "56 h",
+   "compteur": true,
+   "texte": "MAXIMUM PAR SEMAINE",
+   "couleur": "blanc"
+  },
+  {
+   "type": "etude",
+   "phrase": 4,
+   "titre": "TACHYGRAPHE",
+   "coin": "UE",
+   "picto": "horloge",
+   "texte": "CHAQUE TRAJET",
+   "tampon": "CONTRÔLÉ"
+  }
+ ]
+}

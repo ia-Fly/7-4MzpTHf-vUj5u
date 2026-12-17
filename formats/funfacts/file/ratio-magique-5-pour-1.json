@@ -1,0 +1,86 @@
+{
+ "id": "ratio-magique-5-pour-1",
+ "categorie": "famille",
+ "theme": "COUPLE",
+ "titre": "Le ratio magique du couple : 5 pour 1",
+ "script": "Dans un couple qui dure, il faut *cinq* gestes positifs pour effacer *un seul* négatif. C'est le ratio magique mis en évidence par le chercheur John Gottman. Pendant une dispute, les couples stables ont _cinq interactions positives_, ou plus, pour chaque négative. À un pour un, ou moins, le couple est au bord du *divorce*. Même un simple roulement d'yeux pèse lourd dans la balance. Le bon réflexe : pendant un conflit, glisse un _sourire_, une blague, un geste tendre. Abonne-toi pour plus de tips. Et la prochaine fois que vous vous disputez, souviens-toi :",
+ "source_nom": "The Gottman Institute",
+ "source_url": "https://www.gottman.com/blog/the-magic-relationship-ratio-according-science/",
+ "preuves": [
+  "That magic ratio is 5 to 1",
+  "1-to-1 or less",
+  "eye-rolling can be a powerful negative interaction"
+ ],
+ "legende": "Le ratio magique d'un couple qui dure : 5 pour 1 ❤️\nPendant une dispute, les couples stables ont au moins 5 interactions positives pour 1 négative (Gottman).\nÀ 1 pour 1, le couple est au bord de la rupture.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#couple #amour #psychologie #relation #lesaviezvous",
+ "hero": {
+  "picto": "couple"
+ },
+ "hud": {
+  "label": "COUPLE",
+  "etats": [
+   {
+    "phrase": 0,
+    "niveau": 3,
+    "texte": "ÉQUILIBRE",
+    "couleur": "blanc"
+   },
+   {
+    "phrase": 3,
+    "quand": "divorce",
+    "niveau": 1,
+    "texte": "DANGER",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 5,
+    "quand": "sourire",
+    "niveau": 5,
+    "texte": "SOLIDE",
+    "couleur": "menthe"
+   }
+  ]
+ },
+ "accessoires": [
+  {
+   "phrase": 4,
+   "fin": 4,
+   "picto": "oeil",
+   "cote": "droite",
+   "couleur": "rouge"
+  }
+ ],
+ "cartes": [
+  {
+   "type": "etude",
+   "phrase": 1,
+   "titre": "GOTTMAN INSTITUTE",
+   "coin": "USA",
+   "picto": "couple",
+   "texte": "RATIO MAGIQUE",
+   "tampon": "5 POUR 1"
+  },
+  {
+   "type": "comparaison",
+   "phrase": 2,
+   "quand": "cinq",
+   "gauche": {
+    "picto": "coeur",
+    "label": "5 POSITIFS",
+    "couleur": "menthe"
+   },
+   "droite": {
+    "picto": "coeur_brise",
+    "label": "1 NÉGATIF",
+    "couleur": "rouge"
+   }
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "sourire",
+   "picto": "coeur",
+   "texte": "UN SOURIRE, UNE BLAGUE",
+   "couleur": "menthe"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "id": "feu-huile-jamais-eau",
+ "categorie": "quotidien",
+ "theme": "CUISINE",
+ "titre": "Feu d'huile : jamais d'eau, un couvercle",
+ "script": "Si ta casserole d'huile prend feu, surtout *pas d'eau*. Le gouvernement du Québec est clair : l'eau *alimente et propage* le feu. Et ne déplace jamais une casserole en flammes. Le bon geste : pose vite un _couvercle_ de la bonne taille sur le récipient. Le feu s'étouffe, faute d'air. Avant d'en arriver là, ne laisse jamais chauffer une huile qui *fume*. L'huile de tournesol fume dès deux cent dix degrés. Garde toujours _le couvercle_ à portée de main. Abonne-toi pour plus de tips. Et la prochaine fois que tu fais des frites, souviens-toi :",
+ "source_nom": "Gouvernement du Québec · sécurité incendie",
+ "source_url": "https://www.quebec.ca/securite-situations-urgence/securite-incendie/prevenir-incendie/cuisine",
+ "preuves": [
+  "N'essayez jamais d'éteindre un feu d'huile avec de l'eau",
+  "L'eau alimente et propage le feu",
+  "Placez rapidement un couvercle de dimension appropriée"
+ ],
+ "legende": "Feu d'huile dans une casserole : JAMAIS d'eau 🔥\nL'eau alimente et propage le feu. Pose un couvercle de la bonne taille, et ne déplace pas la casserole.\nEt ne laisse jamais chauffer une huile qui fume (tournesol : 210 °C).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#cuisine #sécurité #incendie #lesaviezvous #maison",
+ "hero": {
+  "picto": "alerte"
+ },
+ "hud": {
+  "label": "FEU",
+  "etats": [
+   {
+    "phrase": 0,
+    "niveau": 4,
+    "texte": "DANGER",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 1,
+    "quand": "propage",
+    "niveau": 5,
+    "texte": "PROPAGÉ",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 3,
+    "quand": "couvercle",
+    "niveau": 1,
+    "texte": "ÉTOUFFÉ",
+    "couleur": "menthe"
+   }
+  ]
+ },
+ "accessoires": [
+  {
+   "phrase": 0,
+   "fin": 1,
+   "picto": "goutte",
+   "cote": "gauche",
+   "barre": true
+  }
+ ],
+ "cartes": [
+  {
+   "type": "etude",
+   "phrase": 1,
+   "titre": "GOUV. DU QUÉBEC",
+   "coin": "QC",
+   "picto": "document",
+   "texte": "JAMAIS D'EAU",
+   "tampon": "DANGER"
+  },
+  {
+   "type": "conseil",
+   "phrase": 3,
+   "quand": "couvercle",
+   "picto": "check",
+   "texte": "UN COUVERCLE",
+   "couleur": "menthe"
+  },
+  {
+   "type": "chiffre",
+   "phrase": 6,
+   "valeur": "210 °C",
+   "compteur": true,
+   "texte": "TOURNESOL : IL FUME",
+   "couleur": "rouge"
+  }
+ ]
+}

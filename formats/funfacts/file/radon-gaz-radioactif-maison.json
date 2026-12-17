@@ -1,0 +1,73 @@
+{
+ "id": "radon-gaz-radioactif-maison",
+ "categorie": "probleme",
+ "theme": "RADON",
+ "titre": "Le radon, gaz radioactif qui s'accumule chez toi",
+ "script": "Un gaz *radioactif* peut s'accumuler dans ta maison sans que tu le saches. C'est le radon : inodore, incolore et sans goût. Il sort naturellement des roches et des sols, et entre par les fissures et les passages de tuyaux. Selon l'OMS, il cause de *trois à quatorze pour cent* des cancers du poumon. Et pour un fumeur, le risque est *vingt-cinq fois* plus élevé. Les caves et les sous-sols sont les plus touchés. Le réflexe : _aère_ et _ventile_ ton logement. Abonne-toi pour plus de tips. Et la prochaine fois que tu descends à la cave, souviens-toi :",
+ "source_nom": "OMS (Organisation mondiale de la santé)",
+ "source_url": "https://www.who.int/fr/news-room/fact-sheets/detail/radon-and-health",
+ "preuves": [
+  "3 à 14 % des cas de cancer du poumon",
+  "25 fois plus élevé",
+  "inodore, incolore et insipide"
+ ],
+ "legende": "Le radon : un gaz radioactif naturel, sans odeur ni couleur, qui s'accumule dans les maisons ☢️\nSelon l'OMS, 3 à 14 % des cancers du poumon. Risque 25 fois plus élevé chez les fumeurs.\nAère et ventile, surtout caves et sous-sols.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#santé #maison #radon #prévention #lesaviezvous",
+ "hero": {
+  "picto": "maison"
+ },
+ "hud": {
+  "label": "RADON",
+  "etats": [
+   {
+    "phrase": 0,
+    "niveau": 4,
+    "texte": "CACHÉ",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 6,
+    "niveau": 1,
+    "texte": "VENTILÉ",
+    "couleur": "menthe"
+   }
+  ]
+ },
+ "accessoires": [
+  {
+   "phrase": 4,
+   "fin": 4,
+   "picto": "cigarette",
+   "cote": "droite",
+   "couleur": "rouge"
+  }
+ ],
+ "cartes": [
+  {
+   "type": "etude",
+   "phrase": 3,
+   "titre": "OMS",
+   "coin": "MONDE",
+   "picto": "document",
+   "texte": "3 À 14 % DES CANCERS",
+   "tampon": "POUMON"
+  },
+  {
+   "type": "chiffre",
+   "phrase": 4,
+   "quand": "vingt-cinq",
+   "valeur": "25",
+   "compteur": true,
+   "titre": "FUMEURS",
+   "texte": "FOIS PLUS DE RISQUE",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 6,
+   "quand": "aère",
+   "picto": "maison",
+   "texte": "AÈRE ET VENTILE",
+   "couleur": "menthe"
+  }
+ ]
+}

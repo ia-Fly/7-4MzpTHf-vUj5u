@@ -1,0 +1,70 @@
+{
+ "id": "somnolence-premiere-cause-autoroute",
+ "categorie": "voiture",
+ "theme": "AUTOROUTE",
+ "titre": "Sur autoroute, le 1er tueur c'est la somnolence",
+ "script": "Sur l'autoroute, le premier tueur n'est *pas* la vitesse. C'est la *somnolence*. Elle pèse *vingt-trois pour cent* des accidents mortels, devant l'alcool et les drogues, selon les sociétés d'autoroutes. Et plus d'un conducteur européen sur quatre s'est déjà *assoupi* quelques secondes au volant. Bonne nouvelle : il y a une aire en moyenne tous les quinze kilomètres. Au premier bâillement, arrête-toi et fais une _sieste_ de vingt minutes. Abonne-toi pour plus de tips. Et la prochaine fois que tu bâilles au volant, souviens-toi :",
+ "source_nom": "VINCI Autoroutes · chiffres ASFA 2019",
+ "source_url": "https://www.vinci-autoroutes.com/fr/conseils-bien-voyager/somnolence-autoroute",
+ "preuves": [
+  "première cause d'accidents mortels sur autoroute",
+  "23% des accidents mortels",
+  "une aire en moyenne tous les 15 km"
+ ],
+ "legende": "Sur autoroute, la 1re cause d'accidents mortels, c'est la somnolence 😴\n23 % des accidents mortels (ASFA), devant l'alcool et les drogues.\nAu 1er bâillement : aire (une tous les 15 km en moyenne) + sieste de 15-20 min.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#voiture #autoroute #sécuritéroutière #lesaviezvous #vacances",
+ "hero": {
+  "picto": "voiture"
+ },
+ "hud": {
+  "label": "VIGILANCE",
+  "etats": [
+   {
+    "phrase": 0,
+    "niveau": 2,
+    "texte": "EN BAISSE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 5,
+    "quand": "sieste",
+    "niveau": 5,
+    "texte": "REPOSÉ",
+    "couleur": "menthe"
+   }
+  ]
+ },
+ "accessoires": [
+  {
+   "phrase": 1,
+   "fin": 3,
+   "picto": "lune",
+   "cote": "droite"
+  }
+ ],
+ "cartes": [
+  {
+   "type": "chiffre",
+   "phrase": 2,
+   "quand": "vingt-trois",
+   "valeur": "23 %",
+   "compteur": true,
+   "titre": "ASFA · 2019",
+   "texte": "DES ACCIDENTS MORTELS",
+   "couleur": "rouge"
+  },
+  {
+   "type": "jauge",
+   "phrase": 3,
+   "valeur": "26 %",
+   "texte": "DÉJÀ ASSOUPIS"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "sieste",
+   "picto": "lit",
+   "texte": "SIESTE 20 MIN",
+   "couleur": "menthe"
+  }
+ ]
+}

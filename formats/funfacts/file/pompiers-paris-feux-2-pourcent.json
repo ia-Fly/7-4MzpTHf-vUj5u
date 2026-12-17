@@ -1,0 +1,56 @@
+{
+ "id": "pompiers-paris-feux-2-pourcent",
+ "categorie": "metiers",
+ "theme": "POMPIERS",
+ "titre": "Chez les pompiers de Paris, le feu c'est moins de 2 %",
+ "script": "Chez les pompiers de Paris, le feu, c'est *moins de deux pour cent* des interventions. En deux mille vingt-quatre, la Brigade est sortie près de quatre cent soixante-quatorze mille fois. Seulement *neuf mille deux cents* feux. L'immense majorité, c'est du _secours à victime_ : plus de trois cent quatre-vingt-dix mille interventions. Et leurs opérateurs ont décroché plus d'un million trois cent mille appels. Le bon réflexe : garde le _dix-huit_ et le _cent douze_ pour les vraies urgences. Abonne-toi pour plus de tips. Et la prochaine fois que tu entends une sirène de pompiers, souviens-toi :",
+ "source_nom": "Brigade de sapeurs-pompiers de Paris · rapport d'activité 2024",
+ "source_url": "https://www.terre.defense.gouv.fr/sites/default/files/pompiers-paris/2025-025%20-%20Rapport%20d%27activit%C3%A9%20BSPP%20-%202024.pdf",
+ "preuves": [
+  "pres de 474 000 interventions",
+  "dont 9 200 feux",
+  "392 309 interventions pour secours a"
+ ],
+ "legende": "Chez les pompiers de Paris, les feux = moins de 2 % des interventions 🚒\n2024 : près de 474 000 interventions, dont 9 200 feux et plus de 392 000 secours à victime (rapport BSPP).\nGarde le 18 et le 112 pour les vraies urgences.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#pompiers #métier #paris #urgence #lesaviezvous",
+ "hero": {
+  "picto": "alerte"
+ },
+ "accessoires": [
+  {
+   "phrase": 3,
+   "fin": 3,
+   "picto": "personne",
+   "cote": "droite",
+   "couleur": "menthe"
+  }
+ ],
+ "cartes": [
+  {
+   "type": "chiffre",
+   "phrase": 2,
+   "quand": "neuf mille",
+   "valeur": "9200",
+   "compteur": true,
+   "titre": "BSPP · 2024",
+   "texte": "FEUX SUR 474 000",
+   "couleur": "rouge"
+  },
+  {
+   "type": "etude",
+   "phrase": 3,
+   "titre": "RAPPORT BSPP 2024",
+   "coin": "PARIS",
+   "picto": "personne",
+   "texte": "SECOURS À VICTIME",
+   "tampon": "N°1"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "dix-huit",
+   "picto": "telephone",
+   "texte": "18 / 112 : URGENCES",
+   "couleur": "menthe"
+  }
+ ]
+}

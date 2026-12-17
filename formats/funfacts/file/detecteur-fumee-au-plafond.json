@@ -1,0 +1,72 @@
+{
+ "id": "detecteur-fumee-au-plafond",
+ "categorie": "objet",
+ "theme": "MAISON",
+ "titre": "Le détecteur de fumée se fixe au plafond",
+ "script": "Ton détecteur de fumée, il ne se met *pas* n'importe où. Il doit être fixé solidement _au plafond_. Son rôle : repérer les fumées dès le début d'un incendie, et sonner assez fort pour *réveiller* quelqu'un qui dort. Il doit porter le marquage _CE_ et la norme européenne des détecteurs. C'est le propriétaire qui l'installe, et l'occupant qui l'entretient. Il en existe des lumineux ou vibrants pour les personnes sourdes. Le réflexe : _teste-le_ régulièrement avec son bouton. Abonne-toi pour plus de tips. Et la prochaine fois que tu lèves les yeux au plafond, souviens-toi :",
+ "source_nom": "Service-public.fr",
+ "source_url": "https://www.service-public.fr/particuliers/vosdroits/F19950",
+ "preuves": [
+  "Le détecteur de fumée doit être fixé solidement au plafond",
+  "suffisamment fort pour réveiller une personne endormie",
+  "Le propriétaire doit installer le détecteur de fumée, tandis que l'occupant s'occupe de son entretien"
+ ],
+ "legende": "Ton détecteur de fumée doit être fixé au plafond 🔔\nIl détecte les fumées dès le début d'un incendie et sonne assez fort pour réveiller quelqu'un qui dort.\nLe propriétaire l'installe, l'occupant l'entretient. Marquage CE obligatoire.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#maison #sécurité #incendie #logement #lesaviezvous",
+ "hero": {
+  "picto": "maison"
+ },
+ "hud": {
+  "label": "ALARME",
+  "etats": [
+   {
+    "phrase": 0,
+    "niveau": 2,
+    "texte": "MAL PLACÉE ?",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 1,
+    "quand": "plafond",
+    "niveau": 5,
+    "texte": "AU PLAFOND",
+    "couleur": "menthe"
+   }
+  ]
+ },
+ "accessoires": [
+  {
+   "phrase": 2,
+   "quand": "réveiller",
+   "fin": 2,
+   "picto": "lit",
+   "cote": "droite"
+  }
+ ],
+ "cartes": [
+  {
+   "type": "etude",
+   "phrase": 1,
+   "titre": "SERVICE-PUBLIC.FR",
+   "coin": "FR",
+   "picto": "maison",
+   "texte": "FIXÉ AU PLAFOND",
+   "tampon": "OBLIGATOIRE"
+  },
+  {
+   "type": "bulle",
+   "phrase": 2,
+   "quand": "réveiller",
+   "picto": "alerte",
+   "texte": "RÉVEILLE UN DORMEUR",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 6,
+   "quand": "teste-le",
+   "picto": "check",
+   "texte": "TESTE-LE",
+   "couleur": "menthe"
+  }
+ ]
+}
