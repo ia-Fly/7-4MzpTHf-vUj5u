@@ -1,0 +1,12 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Connexion TikTok — Situation Studio</title><link rel="stylesheet" href="style.css"></head><body><main>
+<h1>Connexion TikTok</h1>
+<p id="msg">Lecture de la réponse de TikTok…</p>
+<div class="box" id="url" style="display:none"></div>
+<p class="sub" id="aide" style="display:none">Copie l'adresse complète de cette page (barre d'adresse) et colle-la dans le terminal, là où <code>tiktok_auth.py</code> l'attend. Ne la partage avec personne : le code expire en quelques minutes et ne sert qu'une fois.</p>
+<script>
+const q = new URLSearchParams(location.search);
+if (q.get('error')) { document.getElementById('msg').innerHTML = '<span class="r">Refusé ou erreur :</span> ' + (q.get('error_description') || q.get('error')).replace(/</g,'&lt;'); }
+else if (q.get('code')) { document.getElementById('msg').textContent = 'Autorisation reçue ✓'; const u = document.getElementById('url'); u.textContent = location.href; u.style.display = 'block'; document.getElementById('aide').style.display = 'block'; }
+else document.getElementById('msg').textContent = "Cette page reçoit la réponse de TikTok après la connexion. Rien à faire ici directement.";
+</script>
+</main></body></html>
