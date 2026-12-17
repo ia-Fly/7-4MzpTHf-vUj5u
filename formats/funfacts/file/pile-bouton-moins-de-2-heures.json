@@ -1,0 +1,32 @@
+{
+ "id": "pile-bouton-moins-de-2-heures",
+ "categorie": "probleme",
+ "theme": "DANGER",
+ "titre": "Pile bouton avalée : moins de 2 heures",
+ "script": "La pile la plus dangereuse de ta maison tient sur le bout de ton *doigt*. C'est la pile bouton, celle des télécommandes, des montres et des jouets. Avalée par un enfant, elle peut provoquer une *brûlure* de l'œsophage. Selon Santé.fr, les complications graves peuvent survenir en *moins de deux heures*. Et même *déchargée*, elle reste dangereuse. Le bon réflexe : range-les _hors de portée_ des enfants, et au moindre doute, _appelle le quinze_ sans attendre. Abonne-toi pour plus de tips. Et la prochaine fois que tu changes une pile, souviens-toi :",
+ "source_nom": "Santé.fr · piles bouton et jeunes enfants",
+ "source_url": "https://www.sante.fr/node/1184265",
+ "preuves": [
+  "moins de 2 heures",
+  "brûlure et perforation œsophagienne",
+  "une pile bouton même déchargée reste dangereuse"
+ ],
+ "legende": "Une pile bouton avalée par un enfant peut causer des complications graves en moins de 2 heures 🔋\nMême déchargée, elle reste dangereuse (Santé.fr).\nRange-les hors de portée, et au moindre doute : le 15.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#parents #enfants #sécurité #maison #lesaviezvous",
+ "hero": {"picto": "horloge"},
+ "hud": {
+  "label": "URGENCE",
+  "etats": [
+   {"phrase": 0, "niveau": 3, "texte": "CACHÉE", "couleur": "blanc"},
+   {"phrase": 3, "niveau": 5, "texte": "< 2 HEURES", "couleur": "rouge"},
+   {"phrase": 5, "niveau": 1, "texte": "ÉVITÉE", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 1, "quand": "télécommandes", "fin": 1, "picto": "telephone", "cote": "droite"}
+ ],
+ "cartes": [
+  {"type": "chiffre", "phrase": 3, "quand": "moins de deux heures", "valeur": "2 h", "compteur": true, "titre": "SANTÉ.FR", "texte": "DÉLAI DE COMPLICATION", "couleur": "rouge"},
+  {"type": "bulle", "phrase": 4, "quand": "déchargée", "picto": "alerte", "texte": "MÊME DÉCHARGÉE", "couleur": "rouge"},
+  {"type": "conseil", "phrase": 5, "quand": "appelle le quinze", "picto": "telephone", "texte": "APPELLE LE 15", "couleur": "menthe"}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "couple-repondre-aux-petits-appels",
+ "categorie": "famille",
+ "theme": "COUPLE",
+ "titre": "Les couples qui durent répondent aux petits appels",
+ "script": "Le secret des couples qui durent tient dans les *petits riens*. Le chercheur John Gottman appelle ça les _appels à l'attention_ : un sourire, un clin d'œil, une demande de conseil. Six ans après, les couples encore mariés y répondaient *quatre-vingt-six pour cent* du temps. Ceux qui avaient divorcé, seulement *trente-trois pour cent*. Ces appels sont souvent discrets, et faciles à *rater*. Le bon réflexe : quand ton partenaire te montre quelque chose, _lève les yeux_ et réponds. Abonne-toi pour plus de tips. Et la prochaine fois que ton partenaire te parle d'un petit rien, souviens-toi :",
+ "source_nom": "The Gottman Institute",
+ "source_url": "https://www.gottman.com/blog/turn-toward-instead-of-away/",
+ "preuves": [
+  "couples that stayed married turned towards one another 86% of the time",
+  "Couples that divorced averaged only 33% of the time",
+  "a smile or wink"
+ ],
+ "legende": "Le secret des couples qui durent : répondre aux petits appels de l'autre 💬\nAprès 6 ans, les couples encore mariés y répondaient 86 % du temps, contre 33 % pour ceux qui ont divorcé (Gottman).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#couple #amour #relation #psychologie #lesaviezvous",
+ "hero": {"picto": "couple"},
+ "hud": {
+  "label": "LIEN",
+  "etats": [
+   {"phrase": 0, "niveau": 3, "texte": "FRAGILE", "couleur": "blanc"},
+   {"phrase": 3, "quand": "divorcé", "niveau": 1, "texte": "RUPTURE", "couleur": "rouge"},
+   {"phrase": 5, "niveau": 5, "texte": "SOLIDE", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 1, "quand": "sourire", "fin": 1, "picto": "bulle", "cote": "droite"}
+ ],
+ "cartes": [
+  {"type": "comparaison", "phrase": 3, "quand": "divorcé", "gauche": {"picto": "coeur", "label": "MARIÉS : 86 %", "couleur": "menthe"}, "droite": {"picto": "coeur_brise", "label": "DIVORCÉS : 33 %", "couleur": "rouge"}},
+  {"type": "etude", "phrase": 2, "titre": "GOTTMAN", "coin": "6 ANS", "picto": "document", "texte": "RÉPONSE AUX APPELS", "tampon": "86 %"},
+  {"type": "conseil", "phrase": 5, "quand": "lève les yeux", "picto": "oeil", "texte": "LÈVE LES YEUX", "couleur": "menthe"}
+ ]
+}

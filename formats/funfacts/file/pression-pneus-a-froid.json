@@ -1,0 +1,31 @@
+{
+ "id": "pression-pneus-a-froid",
+ "categorie": "voiture",
+ "theme": "VOITURE",
+ "titre": "La pression des pneus se vérifie à froid",
+ "script": "Gonfler tes pneus après une heure de route, c'est une *erreur*. En roulant, les pneus chauffent, et leur pression *augmente*. Michelin recommande donc de vérifier la pression _à froid_, quand la voiture a roulé *moins de deux kilomètres*. Et même sans crevaison, un pneu perd naturellement un peu d'air. Mal gonflé, il accroche moins et ta distance de freinage *s'allonge*. Le bon réflexe : contrôle la pression _une fois par mois_, avec la valeur du constructeur. Abonne-toi pour plus de tips. Et la prochaine fois que tu t'arrêtes pour gonfler tes pneus, souviens-toi :",
+ "source_nom": "Michelin · vérifier la pression des pneus",
+ "source_url": "https://africa.michelin.com/fr/auto/conseil/pression-pneus/verifier-pression-pneus",
+ "preuves": [
+  "lorsque le véhicule a roulé moins de 2 km",
+  "en roulant, les pneus chauffent, ce qui entraîne une augmentation de leur pression",
+  "vérifier la pression de vos pneus une fois par mois"
+ ],
+ "legende": "La pression des pneus se vérifie à froid : moins de 2 km parcourus 🚗\nEn roulant, les pneus chauffent et la pression grimpe, la mesure est faussée.\nContrôle une fois par mois (Michelin).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#voiture #pneus #entretien #astuce #lesaviezvous",
+ "hero": {"picto": "voiture"},
+ "hud": {
+  "label": "MESURE",
+  "etats": [
+   {"phrase": 0, "niveau": 2, "texte": "FAUSSÉE", "couleur": "rouge"},
+   {"phrase": 2, "quand": "froid", "niveau": 5, "texte": "JUSTE", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 1, "quand": "chauffent", "fin": 1, "picto": "thermometre", "cote": "droite"}
+ ],
+ "cartes": [
+  {"type": "chiffre", "phrase": 2, "quand": "moins de deux", "valeur": "2 km", "compteur": true, "titre": "MICHELIN", "texte": "MAXIMUM AVANT MESURE", "couleur": "menthe"},
+  {"type": "bulle", "phrase": 3, "picto": "goutte", "texte": "IL PERD DE L'AIR", "couleur": "rouge"},
+  {"type": "conseil", "phrase": 5, "quand": "une fois par mois", "picto": "calendrier", "texte": "1 FOIS PAR MOIS", "couleur": "menthe"}
+ ]
+}

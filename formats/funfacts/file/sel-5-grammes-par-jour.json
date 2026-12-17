@@ -1,0 +1,32 @@
+{
+ "id": "sel-5-grammes-par-jour",
+ "categorie": "quotidien",
+ "theme": "SANTÉ",
+ "titre": "Le sel, c'est 5 grammes par jour maximum",
+ "script": "Un peu moins d'une cuillère à café de sel, c'est ta *limite* pour toute la journée. L'OMS recommande _moins de cinq grammes_ de sel par jour pour un adulte. Mais en moyenne, les adultes dans le monde en mangent *onze grammes*. Plus du double. Et dans les pays riches, une grande partie vient des *aliments transformés*, pas de ta salière. Le bon réflexe : _goûte avant de saler_, et regarde le sel sur les étiquettes. Abonne-toi pour plus de tips. Et la prochaine fois que tu prends la salière, souviens-toi :",
+ "source_nom": "OMS · réduction de l'apport en sodium",
+ "source_url": "https://www.who.int/fr/news-room/fact-sheets/detail/salt-reduction",
+ "preuves": [
+  "moins de 5 g de sel par jour",
+  "soit 11 g de sel par jour",
+  "un peu moins d'une cuillère à café"
+ ],
+ "legende": "Maximum recommandé par l'OMS : moins de 5 g de sel par jour, soit un peu moins d'une cuillère à café 🧂\nEn moyenne, les adultes dans le monde en consomment 11 g.\nLe sel se cache surtout dans les aliments transformés.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#santé #alimentation #sel #nutrition #lesaviezvous",
+ "hero": {"picto": "assiette"},
+ "hud": {
+  "label": "SEL",
+  "etats": [
+   {"phrase": 0, "niveau": 3, "texte": "LIMITE", "couleur": "blanc"},
+   {"phrase": 2, "quand": "onze", "niveau": 5, "texte": "×2", "couleur": "rouge"},
+   {"phrase": 5, "niveau": 2, "texte": "MAÎTRISÉ", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 4, "quand": "transformés", "fin": 4, "picto": "alerte", "cote": "droite"}
+ ],
+ "cartes": [
+  {"type": "chiffre", "phrase": 1, "quand": "cinq grammes", "valeur": "5 g", "compteur": true, "titre": "OMS", "texte": "MAXIMUM PAR JOUR", "couleur": "menthe"},
+  {"type": "comparaison", "phrase": 2, "quand": "onze", "gauche": {"picto": "check", "label": "OMS : 5 G", "couleur": "menthe"}, "droite": {"picto": "assiette", "label": "RÉEL : 11 G", "couleur": "rouge"}},
+  {"type": "conseil", "phrase": 5, "quand": "goûte", "picto": "loupe", "texte": "GOÛTE AVANT DE SALER", "couleur": "menthe"}
+ ]
+}

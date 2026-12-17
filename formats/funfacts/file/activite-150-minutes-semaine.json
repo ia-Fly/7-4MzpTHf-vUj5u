@@ -1,0 +1,31 @@
+{
+ "id": "activite-150-minutes-semaine",
+ "categorie": "quotidien",
+ "theme": "SANTÉ",
+ "titre": "150 minutes d'activité par semaine, minimum",
+ "script": "Presque un adulte sur trois ne bouge *pas assez*, et c'est peut-être toi. L'OMS recommande au moins _cent cinquante minutes_ d'activité modérée par semaine. Pourtant, *trente et un pour cent* des adultes dans le monde ne les atteignent pas. Ça fait un virgule huit milliard de personnes. Et une activité insuffisante augmente le risque de décès de *vingt à trente pour cent*. Le bon réflexe : vise _trente minutes_ d'activité, cinq jours par semaine. Abonne-toi pour plus de tips. Et la prochaine fois que tu hésites entre l'ascenseur et l'escalier, souviens-toi :",
+ "source_nom": "OMS · activité physique",
+ "source_url": "https://www.who.int/fr/news-room/fact-sheets/detail/physical-activity",
+ "preuves": [
+  "au moins 150 minutes d'activité physique d'intensité modérée par semaine",
+  "près d'un tiers (31 %) de la population adulte mondiale, soit 1,8 milliard d'adultes",
+  "risque de décès majoré de 20 % à 30 %"
+ ],
+ "legende": "L'OMS recommande au moins 150 minutes d'activité modérée par semaine 🏃\n31 % des adultes dans le monde (1,8 milliard) n'y arrivent pas.\nEt le manque d'activité augmente le risque de décès de 20 à 30 %.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#santé #sport #activitéphysique #bienêtre #lesaviezvous",
+ "hero": {"picto": "personne"},
+ "hud": {
+  "label": "ACTIVITÉ",
+  "etats": [
+   {"phrase": 0, "niveau": 1, "texte": "INSUFFISANTE", "couleur": "rouge"},
+   {"phrase": 5, "niveau": 5, "texte": "OBJECTIF", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 4, "quand": "décès", "fin": 4, "picto": "coeur", "cote": "gauche", "couleur": "rouge"}
+ ],
+ "cartes": [
+  {"type": "chiffre", "phrase": 1, "quand": "cent cinquante", "valeur": "150 min", "compteur": true, "titre": "OMS", "texte": "PAR SEMAINE", "couleur": "menthe"},
+  {"type": "jauge", "phrase": 2, "quand": "trente et un", "valeur": "31 %", "texte": "DES ADULTES INACTIFS"},
+  {"type": "conseil", "phrase": 5, "quand": "trente minutes", "picto": "muscle", "texte": "30 MIN × 5 JOURS", "couleur": "menthe"}
+ ]
+}

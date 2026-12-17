@@ -1,0 +1,24 @@
+{
+ "id": "symbole-e-a-cote-du-poids",
+ "categorie": "objet",
+ "theme": "OBJET",
+ "titre": "Le petit e à côté du poids sur tes paquets",
+ "script": "Le petit *e* à côté du poids sur tes paquets, presque personne ne sait ce qu'il veut dire. C'est un symbole officiel européen. Selon l'Union européenne, il montre que la quantité a été _mesurée et contrôlée_ selon les règles de l'UE. Il n'est pas obligatoire, mais s'il est là, il doit faire au moins *trois millimètres* de haut. C'est le fabricant qui l'ajoute lui-même. Le bon réflexe : ce petit e, c'est un _gage de contrôle_ sur la quantité. Abonne-toi pour plus de tips. Et la prochaine fois que tu lis le poids d'un paquet, souviens-toi :",
+ "source_nom": "L'Europe est à vous · symbole ℮ (Union européenne)",
+ "source_url": "https://europa.eu/youreurope/business/product-requirements/labels-markings/emark/index_fr.htm",
+ "preuves": [
+  "Il montre que la quantité a été mesurée et contrôlée conformément aux règles de l'UE",
+  "le symbole doit faire au moins 3 millimètres de haut",
+  "ajouter vous-même le symbole sur votre emballage"
+ ],
+ "legende": "Le petit ℮ à côté du poids sur tes paquets 📦\nIl montre que la quantité a été mesurée et contrôlée selon les règles de l'UE. Il doit faire au moins 3 mm de haut.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#objet #consommation #emballage #astuce #lesaviezvous",
+ "hero": {"picto": "loupe"},
+ "accessoires": [
+  {"phrase": 2, "quand": "mesurée", "fin": 2, "picto": "balance", "cote": "droite"}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 2, "quand": "mesurée", "titre": "UNION EUROPÉENNE", "coin": "UE", "picto": "document", "texte": "QUANTITÉ MESURÉE", "tampon": "CONTRÔLÉE"},
+  {"type": "chiffre", "phrase": 3, "quand": "trois millimètres", "valeur": "3 mm", "compteur": true, "texte": "HAUTEUR MINIMUM", "couleur": "blanc"},
+  {"type": "conseil", "phrase": 5, "quand": "gage", "picto": "check", "texte": "GAGE DE CONTRÔLE", "couleur": "menthe"}
+ ]
+}

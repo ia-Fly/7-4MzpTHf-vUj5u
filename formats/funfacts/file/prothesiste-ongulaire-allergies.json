@@ -1,0 +1,32 @@
+{
+ "id": "prothesiste-ongulaire-allergies",
+ "categorie": "metiers",
+ "theme": "MÉTIER",
+ "titre": "Prothésiste ongulaire : le risque des allergies",
+ "script": "Le métier de prothésiste ongulaire cache un risque que personne n'imagine : l'*allergie*. Résines, colles, dissolvants et vernis contiennent des substances qui peuvent provoquer des réactions *cutanées* ou *respiratoires*. Selon l'INRS, ces allergies sont à l'origine de *soixante-quinze pour cent* des pathologies professionnelles diagnostiquées dans ce secteur. La plus courante, la dermatite de contact, peut mener à l'*arrêt de travail*. Le réflexe des pros : un _captage à la source_ des vapeurs et des poussières, et des _gants_ adaptés. Abonne-toi pour plus de tips. Et la prochaine fois que tu te fais poser des ongles, souviens-toi :",
+ "source_nom": "INRS · communiqué prothésie ongulaire",
+ "source_url": "https://www.inrs.fr/header/presse/cp-prothesie-ongulaire.html",
+ "preuves": [
+  "à l'origine de 75% des pathologies professionnelles diagnostiquées dans ce secteur",
+  "la dermatite allergique de contact",
+  "captage à la source des substances volatiles et des poussières"
+ ],
+ "legende": "Prothésiste ongulaire : les allergies causent 75 % des maladies professionnelles du secteur 💅\nRésines, colles, dissolvants et vernis peuvent provoquer des réactions cutanées ou respiratoires (INRS).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#métier #ongles #beauté #santéautravail #lesaviezvous",
+ "hero": {"picto": "flacon"},
+ "hud": {
+  "label": "EXPOSITION",
+  "etats": [
+   {"phrase": 0, "niveau": 3, "texte": "CACHÉE", "couleur": "blanc"},
+   {"phrase": 2, "niveau": 5, "texte": "FORTE", "couleur": "rouge"},
+   {"phrase": 4, "niveau": 2, "texte": "RÉDUITE", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 1, "quand": "respiratoires", "fin": 1, "picto": "alerte", "cote": "droite", "couleur": "rouge"}
+ ],
+ "cartes": [
+  {"type": "chiffre", "phrase": 2, "quand": "soixante-quinze", "valeur": "75 %", "compteur": true, "titre": "INRS", "texte": "DES MALADIES PRO", "couleur": "rouge"},
+  {"type": "bulle", "phrase": 3, "quand": "dermatite", "picto": "personne", "texte": "DERMATITE DE CONTACT", "couleur": "rouge"},
+  {"type": "conseil", "phrase": 4, "quand": "gants", "picto": "bouclier", "texte": "CAPTAGE + GANTS", "couleur": "menthe"}
+ ]
+}

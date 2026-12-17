@@ -1,0 +1,31 @@
+{
+ "id": "pastille-frigo-4-degres",
+ "categorie": "objet",
+ "theme": "OBJET",
+ "titre": "La pastille cachée dans ton frigo",
+ "script": "Dans ton frigo, il y a sûrement une petite *pastille* que tu n'as jamais regardée. Depuis deux mille deux, les réfrigérateurs en ont une qui indique si la zone la plus froide est bien _sous quatre degrés_. Selon Santé.fr, la bonne température se situe entre zéro et *quatre degrés* au point le plus froid. En dessous de quatre degrés, tu ralentis fortement des bactéries comme *Listeria*. Le bon réflexe : vérifie ta _pastille_, et sur un vieux frigo, ajoute un _thermomètre_. Abonne-toi pour plus de tips. Et la prochaine fois que tu ouvres ton frigo, souviens-toi :",
+ "source_nom": "Santé.fr · hygiène des aliments au réfrigérateur",
+ "source_url": "https://www.sante.fr/comment-garantir-lhygiene-des-aliments-dans-son-refrigerateur",
+ "preuves": [
+  "dotés d'une pastille indiquant si la température est bien inférieure à 4°C au point le plus froid",
+  "entre zéro et + 4°C au point le plus froid",
+  "la bactérie Listeria monocytogenes"
+ ],
+ "legende": "Les frigos vendus depuis 2002 ont une pastille qui indique si la zone la plus froide est bien sous 4 °C ❄️\nLa bonne température : entre 0 et 4 °C au point le plus froid (Santé.fr).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#objet #cuisine #frigo #astuce #lesaviezvous",
+ "hero": {"picto": "thermometre"},
+ "hud": {
+  "label": "FRIGO",
+  "etats": [
+   {"phrase": 0, "niveau": 3, "texte": "INCONNU", "couleur": "blanc"},
+   {"phrase": 4, "niveau": 5, "texte": "SOUS 4 °C", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 3, "quand": "Listeria", "fin": 3, "picto": "alerte", "cote": "droite", "couleur": "rouge"}
+ ],
+ "cartes": [
+  {"type": "bulle", "phrase": 1, "quand": "quatre degrés", "picto": "check", "texte": "PASTILLE : OK < 4 °C", "couleur": "menthe"},
+  {"type": "chiffre", "phrase": 2, "quand": "quatre degrés", "valeur": "4 °C", "compteur": true, "titre": "SANTÉ.FR", "texte": "AU POINT LE PLUS FROID", "couleur": "blanc"},
+  {"type": "conseil", "phrase": 4, "quand": "thermomètre", "picto": "thermometre", "texte": "AJOUTE UN THERMOMÈTRE", "couleur": "menthe"}
+ ]
+}

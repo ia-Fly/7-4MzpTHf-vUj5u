@@ -1,0 +1,32 @@
+{
+ "id": "nid-chenilles-vide-urticant",
+ "categorie": "probleme",
+ "theme": "NATURE",
+ "titre": "Un nid de chenilles vide reste urticant",
+ "script": "Un nid de chenilles *vide* peut encore t'irriter la peau. Les chenilles processionnaires portent des *millions* de poils urticants. Ils se détachent dès que la chenille se sent menacée. Selon l'ARS Île-de-France, ces poils gardent leur pouvoir irritant pendant *plusieurs années*, même dans les nids vides. Chez les chiens, ils peuvent provoquer des atteintes *graves* de la langue. Le bon réflexe : _ne touche jamais_ un nid, et _tiens ton chien_ à distance. Abonne-toi pour plus de tips. Et la prochaine fois que tu vois un nid blanc dans un pin, souviens-toi :",
+ "source_nom": "ARS Île-de-France · chenilles processionnaires",
+ "source_url": "https://www.iledefrance.ars.sante.fr/chenilles-processionnaires-3",
+ "preuves": [
+  "des millions de poils urticants",
+  "conserver leur pouvoir irritant pendant plusieurs années, même dans les nids vides",
+  "Atteintes graves de la langue et des muqueuses"
+ ],
+ "legende": "Un nid de chenilles processionnaires vide reste urticant pendant plusieurs années 🐛\nLeurs millions de poils peuvent causer des atteintes graves de la langue chez les chiens (ARS Île-de-France).\nNe touche jamais un nid.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#nature #chien #prévention #santé #lesaviezvous",
+ "hero": {"picto": "alerte"},
+ "hud": {
+  "label": "DANGER",
+  "etats": [
+   {"phrase": 0, "niveau": 3, "texte": "INVISIBLE", "couleur": "blanc"},
+   {"phrase": 3, "niveau": 5, "texte": "DES ANNÉES", "couleur": "rouge"},
+   {"phrase": 5, "niveau": 1, "texte": "ÉVITÉ", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 4, "quand": "chiens", "fin": 4, "picto": "coeur", "cote": "droite", "couleur": "rouge"}
+ ],
+ "cartes": [
+  {"type": "bulle", "phrase": 1, "quand": "millions", "picto": "loupe", "texte": "DES MILLIONS DE POILS", "couleur": "rouge"},
+  {"type": "etude", "phrase": 3, "titre": "ARS ÎLE-DE-FRANCE", "coin": "FR", "picto": "document", "texte": "NIDS VIDES", "tampon": "PLUSIEURS ANS"},
+  {"type": "conseil", "phrase": 5, "quand": "ne touche jamais", "picto": "croix", "texte": "NE TOUCHE JAMAIS", "couleur": "menthe"}
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "btp-chutes-hauteur-premiere-cause-deces",
+ "categorie": "metiers",
+ "theme": "MÉTIER",
+ "titre": "BTP : la chute de hauteur, 1re cause de décès",
+ "script": "Sur un chantier, le plus grand tueur, ce n'est pas une machine, c'est le *vide*. Dans le BTP, les chutes de hauteur sont la *première cause* de décès au travail. Selon l'INRS, tous secteurs confondus, elles sont la *deuxième cause* d'accidents mortels, juste après la route. Et environ *dix-huit pour cent* des accidents avec arrêt surviennent dans le BTP. Le réflexe des pros : privilégier les _protections collectives_, comme les garde-corps. Abonne-toi pour plus de tips. Et la prochaine fois que tu passes devant un échafaudage, souviens-toi :",
+ "source_nom": "INRS · chutes de hauteur",
+ "source_url": "https://www.inrs.fr/risques/chutes-hauteur/accidents-travail.html",
+ "preuves": [
+  "le premier pour les décès",
+  "seconde cause d'accidents du travail mortels après ceux de la circulation",
+  "Environ 18 % des accidents de travail avec arrêt surviennent dans le BTP"
+ ],
+ "legende": "Dans le BTP, les chutes de hauteur sont la 1re cause de décès au travail 🏗️\nTous secteurs confondus, c'est la 2e cause d'accidents mortels après la route (INRS).\nLa priorité : les protections collectives.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#métier #BTP #chantier #sécuritéautravail #lesaviezvous",
+ "hero": {"picto": "personne"},
+ "hud": {
+  "label": "RISQUE",
+  "etats": [
+   {"phrase": 0, "niveau": 3, "texte": "INVISIBLE", "couleur": "blanc"},
+   {"phrase": 1, "niveau": 5, "texte": "MORTEL", "couleur": "rouge"},
+   {"phrase": 4, "niveau": 2, "texte": "PROTÉGÉ", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 1, "quand": "chutes", "fin": 1, "picto": "graphe_baisse", "cote": "droite", "couleur": "rouge"}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 1, "titre": "BTP", "coin": "INRS", "picto": "document", "texte": "CHUTES DE HAUTEUR", "tampon": "1RE CAUSE"},
+  {"type": "chiffre", "phrase": 3, "quand": "dix-huit", "valeur": "18 %", "compteur": true, "titre": "INRS", "texte": "DES ACCIDENTS", "couleur": "rouge"},
+  {"type": "conseil", "phrase": 4, "quand": "protections collectives", "picto": "bouclier", "texte": "PROTECTION COLLECTIVE", "couleur": "menthe"}
+ ]
+}

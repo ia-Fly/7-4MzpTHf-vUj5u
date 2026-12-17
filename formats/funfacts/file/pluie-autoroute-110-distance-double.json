@@ -1,0 +1,32 @@
+{
+ "id": "pluie-autoroute-110-distance-double",
+ "categorie": "voiture",
+ "theme": "ROUTE",
+ "titre": "Sous la pluie, l'autoroute passe à 110",
+ "script": "Sous la pluie, rouler à cent trente sur l'autoroute, c'est *interdit*. Dès qu'il pleut, la limite descend à _cent dix_. Selon VINCI Autoroutes, sur chaussée mouillée, la distance d'arrêt est *multipliée par deux*. L'eau fait perdre de l'adhérence, et tu risques l'*aquaplaning*. Le bon réflexe : _allonge tes distances_, allume tes feux de croisement, et ne freine pas brusquement. Abonne-toi pour plus de tips. Et la prochaine fois qu'il pleut sur l'autoroute, souviens-toi :",
+ "source_nom": "VINCI Autoroutes · conduite sous la pluie",
+ "source_url": "https://www.vinci-autoroutes.com/fr/conseils-bien-voyager/pluie-meteo-autoroute",
+ "preuves": [
+  "votre vitesse est limitée à 110 km/h",
+  "la distance d'arrêt est multipliée par deux",
+  "allumez vos feux de croisement"
+ ],
+ "legende": "Sous la pluie, sur autoroute, c'est 110 km/h maximum, pas 130 🌧️\nSur chaussée mouillée, la distance d'arrêt est multipliée par deux.\nAllonge tes distances et allume tes feux de croisement.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#voiture #autoroute #pluie #sécuritéroutière #lesaviezvous",
+ "hero": {"picto": "voiture"},
+ "hud": {
+  "label": "ADHÉRENCE",
+  "etats": [
+   {"phrase": 0, "niveau": 2, "texte": "RÉDUITE", "couleur": "rouge"},
+   {"phrase": 3, "quand": "aquaplaning", "niveau": 1, "texte": "AQUAPLANING", "couleur": "rouge"},
+   {"phrase": 4, "niveau": 4, "texte": "MAÎTRISÉE", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 0, "quand": "pluie", "fin": 1, "picto": "goutte", "cote": "droite"}
+ ],
+ "cartes": [
+  {"type": "chiffre", "phrase": 1, "quand": "cent dix", "valeur": "110", "compteur": true, "titre": "LIMITE SOUS LA PLUIE", "texte": "KM/H SUR AUTOROUTE", "couleur": "menthe"},
+  {"type": "comparaison", "phrase": 2, "quand": "multipliée", "gauche": {"picto": "soleil", "label": "SEC : ×1", "couleur": "blanc"}, "droite": {"picto": "goutte", "label": "MOUILLÉ : ×2", "couleur": "rouge"}},
+  {"type": "conseil", "phrase": 4, "quand": "allonge", "picto": "voiture", "texte": "ALLONGE TES DISTANCES", "couleur": "menthe"}
+ ]
+}
