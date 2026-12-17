@@ -1,0 +1,82 @@
+{
+ "num": 9,
+ "theme": "OBJET",
+ "titre": "Le trou du capuchon de stylo",
+ "script": "Le petit trou au bout de ton capuchon de stylo ne sert *pas* à l'encre. C'est une sécurité *anti-étouffement*. Si un enfant avale le capuchon, _l'air passe_ quand même par ce trou. C'est imposé par une norme internationale, pour les stylos des moins de quatorze ans. Et le trou sur le corps, lui, équilibre la pression pour que l'encre coule sans fuir. Mais ce trou ne fait pas tout : il peut se *boucher*. Alors _ne mâchouille pas_ ton capuchon. Abonne-toi pour plus de tips. Et la prochaine fois que tu mâchouilles ton stylo, souviens-toi :",
+ "source_nom": "BIC (FAQ) · norme ISO 11540",
+ "source_url": "https://www.mentalfloss.com/science/health/surprising-reason-why-pen-caps-have-tiny-holes-top",
+ "legende": "Le petit trou sur ton capuchon de stylo n'est pas là pour l'encre 🖊️\nC'est une sécurité anti-étouffement (norme ISO 11540) : si le capuchon est avalé, l'air passe quand même.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#lesaviezvous #funfact #stylo #sécurité #astuce",
+ "hero": {
+  "picto": "stylo"
+ },
+ "eclate": {
+  "objet": "stylo",
+  "zoom": 1.6,
+  "fenetres": [
+   {
+    "phrase": 1,
+    "fin": 2,
+    "focus": {
+     "piece": "capuchon",
+     "point": "trou",
+     "phrase": 2
+    }
+   },
+   {
+    "phrase": 4,
+    "fin": 4,
+    "focus": {
+     "piece": "corps",
+     "point": "trou",
+     "phrase": 4,
+     "quand": "équilibre"
+    }
+   }
+  ]
+ },
+ "hud": {
+  "label": "AIR",
+  "etats": [
+   {
+    "phrase": 0,
+    "niveau": 5,
+    "texte": "LIBRE",
+    "couleur": "menthe"
+   },
+   {
+    "phrase": 2,
+    "quand": "avale",
+    "niveau": 1,
+    "texte": "BLOQUÉ ?",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 2,
+    "quand": "l'air",
+    "niveau": 4,
+    "texte": "PASSE",
+    "couleur": "menthe"
+   }
+  ]
+ },
+ "accessoires": [],
+ "cartes": [
+  {
+   "type": "etude",
+   "phrase": 3,
+   "quand": "norme",
+   "titre": "NORME ISO 11540",
+   "coin": "MONDE",
+   "picto": "stylo",
+   "texte": "CAPUCHONS · MOINS DE 14 ANS",
+   "tampon": "OBLIGATOIRE"
+  },
+  {
+   "type": "conseil",
+   "phrase": 6,
+   "picto": "alerte",
+   "texte": "NE MÂCHOUILLE PAS",
+   "couleur": "rouge"
+  }
+ ]
+}

@@ -73,7 +73,73 @@ function build() {
   document.head.appendChild(st);
   $('acc').innerHTML = TL.acc.map((a, k) => `<g id="acc${k}" opacity="0"><g style="color:${col(a.couleur)}">${PIC[a.picto]}</g>
      <g id="accx${k}" opacity="0"><path d="M-80 -80 L80 80 M80 -80 L-80 80" stroke="#FF4B2B" stroke-width="16" stroke-linecap="round"/></g></g>`).join('');
+  if (TL.eclate) buildEclate();
   $('cards').innerHTML = TL.cards.map((c, k) => `<div class="card" id="card${k}">${cardHTML(c, k)}</div>`).join('');
+}
+
+function buildEclate() {
+  const O = TL.eclate.obj, tr = O.trait || 11;
+  $('hero').innerHTML = ''; $('heroGlow').innerHTML = '';
+  let h = `<g id="eclIn" transform="translate(540 880) scale(${O.echelle || 1})">`;
+  h += `<circle id="eRing" r="10" fill="none" stroke="#E8E5DB" stroke-width="6" opacity="0"/>`;
+  O.pieces.forEach((p, j) => {
+    h += `<path id="eG${j}" d="M${p.ancre[0]} ${p.ancre[1]} l${p.d[0]} ${p.d[1]}" stroke="#E8E5DB" stroke-width="3" stroke-dasharray="10 12" fill="none" opacity="0"/>`;
+  });
+  O.pieces.forEach((p, j) => {
+    h += `<g id="eP${j}" style="color:#E8E5DB"><g fill="none" stroke="currentColor" stroke-width="${tr}" stroke-linecap="round" stroke-linejoin="round">${p.svg}</g>
+      <circle id="eR${j}" r="20" fill="none" stroke="#FF4B2B" stroke-width="6" opacity="0"/></g>`;
+  });
+  O.pieces.forEach((p, j) => {
+    const ax = p.ancre[0] + p.d[0], ay = p.ancre[1] + p.d[1], sg = p.lab[0] < ax ? -1 : 1;
+    const ex = p.lab[0] - sg * 16, anc = sg < 0 ? 'end' : 'start';
+    h += `<g id="eL${j}" opacity="0"><path id="eLl${j}" d="M${ax} ${ay} L${ex} ${p.lab[1] - 18} L${p.lab[0] - sg * 4} ${p.lab[1] - 18}" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" stroke="#E8E5DB" stroke-width="4" fill="none"/>
+      <circle cx="${ax}" cy="${ay}" r="8" fill="#E8E5DB"/>
+      <text id="eLt${j}" class="lbl" x="${p.lab[0]}" y="${p.lab[1]}" text-anchor="${anc}"></text>
+      <text id="eLs${j}" class="lbs" x="${p.lab[0]}" y="${p.lab[1] + 38}" text-anchor="${anc}"></text></g>`;
+  });
+  $('ecl').innerHTML = h + '</g>';
+}
+
+function renderEclate(t, by) {
+  const O = TL.eclate.obj, W = TL.eclate.win.find(w => t >= w.a && t < w.b);
+  $('ecl').setAttribute('transform', `translate(0 ${by.toFixed(2)})`);
+  const ring = $('eRing');
+  O.pieces.forEach((p, j) => {
+    let k = 0, lo = 0, fk = 0;
+    if (W) {
+      const s0 = W.a + 0.12 * j;
+      k = spring(seg(t, s0, s0 + 0.75)) * (1 - eIO(seg(t, W.b - 0.75 + 0.04 * j, W.b - 0.05)));
+      lo = seg(t, s0 + 0.55, s0 + 0.75) * (1 - seg(t, W.b - 1.05, W.b - 0.8));
+      if (W.focus) fk = seg(t, W.focus.t, W.focus.t + 0.25) * (1 - seg(t, W.b - 1.15, W.b - 0.9));
+      const lt = seg(t, s0 + 0.7, s0 + 1.0), ls = seg(t, s0 + 0.9, s0 + 1.3);
+      $('eLl' + j).setAttribute('stroke-dashoffset', (1 - eOut(seg(t, s0 + 0.55, s0 + 0.8))).toFixed(3));
+      $('eLt' + j).textContent = p.label.slice(0, Math.ceil(p.label.length * lt));
+      $('eLs' + j).textContent = (p.sous || '').slice(0, Math.ceil((p.sous || '').length * ls));
+    }
+    const key = W && W.focus && W.focus.piece === p.id;
+    const rot = (j % 2 ? 3 : -3) * k;
+    const g = $('eP' + j);
+    g.setAttribute('transform', `translate(${(p.d[0] * k).toFixed(2)} ${(p.d[1] * k).toFixed(2)}) rotate(${rot.toFixed(2)} ${p.ancre[0]} ${p.ancre[1]})`);
+    g.style.color = key && fk > 0.4 ? '#FF4B2B' : '#E8E5DB';
+    g.setAttribute('opacity', (key ? 1 : 1 - 0.65 * fk).toFixed(3));
+    $('eG' + j).setAttribute('opacity', (0.3 * clamp(k) * (1 - fk)).toFixed(3));
+    $('eL' + j).setAttribute('opacity', (lo * (key ? 1 : 1 - 0.7 * fk)).toFixed(3));
+    const R = $('eR' + j);
+    if (key && fk > 0) {
+      const pt = (p.points && Object.values(p.points)[0]) || p.ancre, ph = ((t - W.focus.t) % 0.8) / 0.8;
+      R.setAttribute('cx', pt[0]); R.setAttribute('cy', pt[1]);
+      R.setAttribute('r', (16 + 46 * eOut(ph)).toFixed(1)); R.setAttribute('opacity', ((1 - ph) * fk).toFixed(3));
+    } else R.setAttribute('opacity', 0);
+  });
+  if (W) {
+    const q = seg(t, W.a, W.a + 0.55);
+    ring.setAttribute('r', (40 + 520 * eOut(q)).toFixed(1)); ring.setAttribute('opacity', (q > 0 && q < 1 ? 0.55 * (1 - q) : 0).toFixed(3));
+  } else ring.setAttribute('opacity', 0);
+}
+
+function transAt(t) {
+  for (const tr of TL.trans || []) if (t >= tr.t && t < tr.t + 0.34) return [tr, seg(t, tr.t, tr.t + 0.34)];
+  return [null, 0];
 }
 
 // ---------- animation ----------
@@ -115,7 +181,14 @@ function countTo(txt, k) {
 let curCap = -1;
 function render(t) {
   if (t >= TL.dur - TL.loop_t) t = 0;                         // fin = image 0 (boucle)
-  const [fx, fy, s] = camAt(t), [kx, ky] = shake(t);
+  let [fx, fy, s] = camAt(t); const [kx, ky] = shake(t);
+  const [TR, tp] = transAt(t);
+  if (TR) s *= 1 + (TR.k === 'flash' ? 0.08 : 0.04) * (1 - eOut(tp));
+  document.querySelectorAll('#trans i').forEach((b, i) => {
+    const x = TR && TR.k === 'wipe' ? lerp(-1500, 1500, eIO(clamp(tp * 1.3 - i * 0.12))) : -3000;
+    b.style.transform = `translateX(${x.toFixed(1)}px) skewX(-18deg)`;
+  });
+  $('flash').style.opacity = TR && TR.k === 'flash' ? (0.22 * (1 - eOut(tp))).toFixed(3) : 0;
   $('cam').setAttribute('transform', `translate(${(540 + kx).toFixed(2)} ${(900 + ky).toFixed(2)}) scale(${s.toFixed(4)}) translate(${(-fx).toFixed(2)} ${(-fy).toFixed(2)})`);
   const by = Math.sin(t * 2 * Math.PI * 9 / TL.dur) * 5;
   $('hero').setAttribute('transform', `translate(0 ${by.toFixed(2)})`);
@@ -123,6 +196,7 @@ function render(t) {
   const gcol = H ? col(H.couleur) : COL.menthe;
   const glow = 0.22 * (0.85 + 0.15 * Math.sin(t * 2 * Math.PI * 18 / TL.dur));
   $('heroGlow').setAttribute('transform', `translate(0 ${by.toFixed(2)})`);
+  if (TL.eclate) renderEclate(t, by);
   $('heroGlow').style.color = gcol; $('heroGlow').setAttribute('opacity', glow.toFixed(3));
   // accessoires
   TL.acc.forEach((a, k) => {

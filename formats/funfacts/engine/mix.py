@@ -61,7 +61,16 @@ def main():
     def blop(t, g=0.08):
         n = int(0.12 * SR); tt = np.arange(n) / SR; put(t, np.sin(2 * np.pi * (300 + 500 * tt / 0.12) * tt) * np.exp(-tt * 25), g)
 
+    def whoosh(t, g=0.06, d=0.38):
+        n = int(d * SR); tt = np.arange(n) / SR
+        x = np.random.RandomState(int(t * 1000) % 2**31).randn(n)
+        lo = bp(x, 300, 1200); hi = bp(x, 1500, 5000); k = tt / d          # balayage grave -> aigu
+        env = np.sin(np.pi * k) ** 2
+        y = (lo * (1 - k) + hi * k) * env
+        put(t, y / (np.max(np.abs(y)) + 1e-9), g)
+
     for e in T["fx"]:
+        if e["k"] == "whoosh": whoosh(e["t"], e.get("g", 0.06)); continue
         k, t = e["k"], e["t"]
         if k == "pop": pop(t, 0.08 if e.get("f", 900) >= 1300 else 0.07, e.get("f", 900))
         elif k == "tick": tick(t, 0.09 if any(c.get("clic") == t for c in T["cards"]) else 0.05)

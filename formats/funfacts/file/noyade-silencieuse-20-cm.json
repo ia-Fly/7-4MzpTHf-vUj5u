@@ -1,0 +1,63 @@
+{
+ "id": "noyade-silencieuse-20-cm",
+ "categorie": "famille",
+ "theme": "ENFANTS",
+ "titre": "Une noyade d'enfant ne fait aucun bruit",
+ "script": "Une noyade d'enfant, ça ne fait *aucun bruit*. Pas de cris, pas de grands gestes : l'enfant *ne se débat pas*. Et il suffit de *vingt centimètres* d'eau, en quelques minutes. Le piège : plusieurs adultes au bord, qui discutent entre eux. Le risque est alors *plus grand*. La règle : _un seul adulte_ désigné, qui surveille sans arrêt. Abonne-toi pour plus de tips. Et la prochaine fois que tu es au bord d'une piscine, souviens-toi :",
+ "source_nom": "Sante.fr (service public d'information en santé)",
+ "source_url": "https://www.sante.fr/node/1093868",
+ "preuves": [
+  "20 cm d'eau",
+  "sans faire un bruit",
+  "plusieurs adultes"
+ ],
+ "legende": "Une noyade d'enfant est silencieuse 🌊\n20 cm d'eau et quelques minutes suffisent.\nLa règle : UN adulte désigné qui surveille, sans écran, sans discussion.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#parents #sécurité #enfants #piscine #lesaviezvous",
+ "hero": {
+  "picto": "goutte"
+ },
+ "hud": {
+  "label": "VIGILANCE",
+  "etats": [
+   {
+    "phrase": 0,
+    "niveau": 2,
+    "texte": "FAIBLE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 5,
+    "niveau": 5,
+    "texte": "ACTIVE",
+    "couleur": "menthe"
+   }
+  ]
+ },
+ "accessoires": [
+  {
+   "phrase": 3,
+   "fin": 4,
+   "picto": "groupe",
+   "cote": "droite",
+   "barre": 4
+  }
+ ],
+ "cartes": [
+  {
+   "type": "chiffre",
+   "phrase": 2,
+   "quand": "vingt",
+   "valeur": "20 cm",
+   "compteur": true,
+   "texte": "D'EAU SUFFISENT",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "un seul",
+   "picto": "oeil",
+   "texte": "1 ADULTE DÉSIGNÉ",
+   "couleur": "menthe"
+  }
+ ]
+}

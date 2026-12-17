@@ -1,0 +1,91 @@
+{
+ "nom": "stylo à bille (type BIC Cristal), pointe en haut",
+ "echelle": 1.0,
+ "trait": 11,
+ "pieces": [
+  {
+   "id": "corps",
+   "d": [
+    0,
+    0
+   ],
+   "label": "CORPS",
+   "sous": "TROU = PRESSION",
+   "ancre": [
+    38,
+    60
+   ],
+   "lab": [
+    110,
+    40
+   ],
+   "svg": "<path class='f' d='M-38 270 V-130 L-24 -165 H24 L38 -130 V270 Z'/><path d='M-13 -140 V262 M13 -140 V262' stroke-opacity='0.4'/><circle class='pt' cx='26' cy='-60' r='6'/>",
+   "points": {
+    "trou": [
+     26,
+     -60
+    ]
+   }
+  },
+  {
+   "id": "cartouche",
+   "d": [
+    -165,
+    -20
+   ],
+   "label": "CARTOUCHE",
+   "sous": "ENCRE + BILLE",
+   "ancre": [
+    -9,
+    180
+   ],
+   "lab": [
+    -225,
+    300
+   ],
+   "svg": "<path class='f' d='M-9 -175 V262 H9 V-175 Z'/><path d='M-9 40 H9' stroke-opacity='0.5'/><path class='f' d='M-11 -175 L-4 -208 H4 L11 -175 Z'/><circle cx='0' cy='-214' r='6'/>"
+  },
+  {
+   "id": "bouchon",
+   "d": [
+    0,
+    105
+   ],
+   "label": "BOUCHON",
+   "sous": "",
+   "ancre": [
+    30,
+    280
+   ],
+   "lab": [
+    110,
+    395
+   ],
+   "svg": "<path class='f' d='M-20 262 V248 H20 V262'/><path class='f' d='M-30 262 H30 V300 H-30 Z'/>"
+  },
+  {
+   "id": "capuchon",
+   "d": [
+    0,
+    -150
+   ],
+   "label": "CAPUCHON",
+   "sous": "TROU = AIR",
+   "ancre": [
+    66,
+    -230
+   ],
+   "lab": [
+    120,
+    -400
+   ],
+   "svg": "<path class='f' d='M-44 -160 V-282 Q-44 -300 -26 -300 H26 Q44 -300 44 -282 V-160 Z'/><path d='M44 -286 H60 Q66 -286 66 -280 V-182 Q66 -170 56 -170'/><ellipse class='pt' cx='0' cy='-300' rx='15' ry='7'/>",
+   "points": {
+    "trou": [
+     0,
+     -300
+    ]
+   }
+  }
+ ]
+}

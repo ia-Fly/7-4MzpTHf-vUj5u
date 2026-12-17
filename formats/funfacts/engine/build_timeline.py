@@ -145,8 +145,60 @@ def main():
         cam.append({"t": round(max(0.0, p["a"] - 0.2), 3), "x": s[0], "y": s[1], "s": s[2]})
     cam[0]["t"] = 0.0
 
+    # --- vue éclatée : l'objet (engine/eclates/<objet>.json) remplace le héros ; fenêtres où il s'éclate
+    ecl = None
+    if ep.get("eclate"):
+        E = ep["eclate"]
+        obj = json.load(open(f"{__import__('os').path.dirname(__file__)}/eclates/{E['objet']}.json"))
+        sc, wins = obj.get("echelle", 1.0), []
+        for w in E["fenetres"]:
+            a = find(w["phrase"], w.get("quand")) - 0.1
+            b = find(w.get("fin", w["phrase"]), last=True) + 0.2
+            win_ = {"a": round(a, 3), "b": round(b, 3)}
+            fo = w.get("focus")
+            if fo:
+                pc = next(p for p in obj["pieces"] if p["id"] == fo["piece"])
+                pt = pc.get("points", {}).get(fo.get("point"), pc["ancre"])
+                ft = find(fo["phrase"], fo.get("quand")) - 0.1
+                fx_, fy_ = 540 + (pt[0] + pc["d"][0]) * sc, 880 + (pt[1] + pc["d"][1]) * sc
+                win_["focus"] = {"piece": fo["piece"], "t": round(ft, 3), "x": round(fx_, 1), "y": round(fy_, 1)}
+            wins.append(win_)
+        # caméra : plan large pendant l'éclaté, zoom sur le point clé au focus, retour large avant ré-assemblage
+        for w in wins:
+            for c in cam:                                     # un plan qui démarre en fin de ré-assemblage attend sa fin
+                if w["b"] - 0.45 <= c["t"] < w["b"]: c["t"] = w["b"]
+            cam = [c for c in cam if not (w["a"] <= c["t"] < w["b"])]
+            cam.append({"t": w["a"], "x": 540, "y": 880, "s": 1.0})
+            if "focus" in w:
+                f = w["focus"]
+                z = E.get("zoom", 1.6)                        # décalé à droite pour garder la légende dans le cadre
+                cam.append({"t": f["t"], "x": round(f["x"] + 150 / z, 1), "y": f["y"], "s": z})
+                cam.append({"t": round(w["b"] - 1.0, 3), "x": 540, "y": 880, "s": 1.0})
+        cam.sort(key=lambda c: c["t"])
+        ecl = {"obj": obj, "win": wins}
+
+    # --- transitions entre plans (balayage / flash, alternés), sauf au moment où l'objet s'éclate
+    trans = []
+    for p in ph[1:]:
+        t0 = round(p["a"] - 0.12, 3)
+        if ecl and any(abs(t0 - w["a"]) < 0.5 or w["a"] < t0 < w["b"] - 0.45 for w in ecl["win"]):
+            continue
+        if ecl:                                               # pas de balayage pendant le ré-assemblage
+            t0 = max([t0] + [w["b"] for w in ecl["win"] if w["b"] - 0.45 <= t0 < w["b"]])
+        trans.append({"t": t0, "k": "wipe" if len(trans) % 2 == 0 else "flash"})
+
     # --- bruitages (lus par mix.py)
     fx = []
+    for tr in trans:
+        fx.append({"t": tr["t"] - 0.06, "k": "whoosh", "g": 0.05})
+    if ecl:
+        n = len(ecl["obj"]["pieces"])
+        for w in ecl["win"]:
+            fx.append({"t": w["a"], "k": "whoosh", "g": 0.09})
+            fx += [{"t": w["a"] + 0.15 + 0.12 * j, "k": "blop"} for j in range(n)]
+            if "focus" in w:
+                fx.append({"t": w["focus"]["t"] + 0.1, "k": "thump", "f": 80})
+            fx.append({"t": w["b"] - 0.05, "k": "thump", "f": 140})
     for c in cards:
         if c["type"] == "abonnement":
             fx += [{"t": c["a"] + 0.05, "k": "pop", "f": 800}, {"t": c["clic"], "k": "tick"}, {"t": c["clic"] + 0.08, "k": "pop", "f": 1400}]
@@ -170,7 +222,7 @@ def main():
         e["t"] = round(e["t"], 3)
 
     tl = {"num": ep["num"], "theme": ep["theme"], "dur": DUR, "loop_t": LOOP_T, "fps": 30,
-          "hero": ep.get("hero", {}), "caps": caps, "cards": cards, "acc": acc, "hud": hud, "cam": cam, "fx": fx,
+          "hero": ep.get("hero", {}), "caps": caps, "cards": cards, "acc": acc, "hud": hud, "cam": cam, "fx": fx, "trans": trans, "eclate": ecl,
           "phrases": ph}
     json.dump(tl, open(out, "w"), ensure_ascii=False, indent=1)
     print(f"timeline : {DUR}s, {len(caps)} sous-titres, {len(cards)} cartes, {len(acc)} accessoires, {len(fx)} bruitages")

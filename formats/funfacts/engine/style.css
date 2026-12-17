@@ -82,3 +82,15 @@ svg.full { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
   display: flex; align-items: center; justify-content: center; transform-origin: 50% 50%; }
 #btn.done { background: transparent; border: 5px solid var(--menthe); color: var(--menthe); }
 #cursor { position: absolute; left: 0; top: 0; opacity: 0; }
+
+/* vue éclatée */
+#ecl .lbl { font-family: 'Barlow C'; font-weight: 800; font-size: 56px; letter-spacing: 0.02em; fill: var(--papier); }
+#ecl .lbs { font-family: 'JB Mono'; font-weight: 700; font-size: 26px; letter-spacing: 0.14em; fill: var(--graphite); }
+#ecl .pt { fill: var(--nuit); }
+/* transitions */
+#trans { position: absolute; left: 0; right: 0; top: 400px; height: 920px; overflow: hidden; pointer-events: none; }
+#trans i { position: absolute; top: -200px; bottom: -200px; left: 50%; display: block; transform: translateX(-3000px); }
+#trans i:nth-child(1) { width: 70px; margin-left: -35px; background: var(--papier); }
+#trans i:nth-child(2) { width: 190px; margin-left: -95px; background: var(--signal); }
+#trans i:nth-child(3) { width: 26px; margin-left: -13px; background: var(--papier); }
+#flash { position: absolute; inset: 0; background: var(--papier); opacity: 0; pointer-events: none; }

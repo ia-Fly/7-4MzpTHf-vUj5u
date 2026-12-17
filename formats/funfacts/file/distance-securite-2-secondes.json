@@ -1,0 +1,72 @@
+{
+ "id": "distance-securite-2-secondes",
+ "categorie": "voiture",
+ "theme": "ROUTE",
+ "titre": "La distance de sécurité, c'est 2 secondes",
+ "script": "Sur l'autoroute, coller la voiture de devant, c'est *interdit*. Le code de la route impose une distance de sécurité. Elle équivaut à _deux secondes_ de trajet. À cent trente kilomètres-heure, ça fait *soixante-treize mètres*. L'astuce : quand la voiture de devant passe un panneau, compte _deux secondes_. Si tu arrives au panneau avant la fin, tu es *trop près*. Abonne-toi pour plus de tips. Et la prochaine fois que tu colles quelqu'un, souviens-toi :",
+ "source_nom": "VINCI Autoroutes · code de la route",
+ "source_url": "https://www.vinci-autoroutes.com/fr/conseils-bien-voyager/distances-securite-autoroute",
+ "preuves": [
+  "2 secondes",
+  "73 mètres",
+  "code de la route"
+ ],
+ "legende": "Sur autoroute, la distance de sécurité = 2 secondes 🚗\nÀ 130 km/h, ça fait 73 mètres.\nL'astuce : compte 2 secondes après le passage de la voiture de devant devant un repère.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#voiture #sécuritéroutière #autoroute #lesaviezvous #astuce",
+ "hero": {
+  "picto": "voiture"
+ },
+ "hud": {
+  "label": "DISTANCE",
+  "etats": [
+   {
+    "phrase": 0,
+    "niveau": 1,
+    "texte": "TROP PRÈS",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 5,
+    "texte": "SÛRE",
+    "couleur": "menthe"
+   }
+  ]
+ },
+ "accessoires": [
+  {
+   "phrase": 0,
+   "quand": "coller",
+   "fin": 1,
+   "picto": "voiture",
+   "cote": "gauche",
+   "barre": true
+  }
+ ],
+ "cartes": [
+  {
+   "type": "etude",
+   "phrase": 1,
+   "titre": "CODE DE LA ROUTE",
+   "coin": "FR",
+   "picto": "document",
+   "texte": "DISTANCE DE SÉCURITÉ",
+   "tampon": "OBLIGATOIRE"
+  },
+  {
+   "type": "chiffre",
+   "phrase": 3,
+   "valeur": "73 m",
+   "compteur": true,
+   "texte": "À 130 KM/H",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "quand": "compte",
+   "picto": "horloge",
+   "texte": "COMPTE 2 SECONDES",
+   "couleur": "menthe"
+  }
+ ]
+}

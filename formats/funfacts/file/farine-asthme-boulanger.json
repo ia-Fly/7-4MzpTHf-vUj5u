@@ -1,0 +1,66 @@
+{
+ "id": "farine-asthme-boulanger",
+ "categorie": "metiers",
+ "theme": "MÉTIERS",
+ "titre": "La farine, 1re cause d'asthme professionnel",
+ "script": "Au travail, la première cause d'asthme en France, c'est la *farine*. Selon l'INRS, les farines sont la *première cause* d'asthme professionnel. Boulangers et pâtissiers en respirent la poussière fine toute la journée, au fournil. Et elle peut aussi provoquer des *rhinites*. Nez qui coule ou souffle court au fournil ? _Parles-en_ à la médecine du travail. Abonne-toi pour plus de tips. Et la prochaine fois que tu achètes ta baguette, souviens-toi :",
+ "source_nom": "INRS (santé et sécurité au travail)",
+ "source_url": "https://www.inrs.fr/metiers/commerce-service/boulangerie-patisserie/boulangerie-patisserie-risques.html",
+ "preuves": [
+  "première cause d'asthme professionnel",
+  "rhinites"
+ ],
+ "legende": "La farine est la 1re cause d'asthme professionnel en France 🥖\nElle peut aussi provoquer des rhinites (INRS).\nNez qui coule ou souffle court au travail ? Médecine du travail.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#métiers #boulanger #santé #travail #lesaviezvous",
+ "hero": {
+  "picto": "personne"
+ },
+ "hud": {
+  "label": "SOUFFLE",
+  "etats": [
+   {
+    "phrase": 0,
+    "niveau": 4,
+    "texte": "NORMAL",
+    "couleur": "blanc"
+   },
+   {
+    "phrase": 1,
+    "niveau": 2,
+    "texte": "EN DANGER",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 5,
+    "niveau": 4,
+    "texte": "SUIVI",
+    "couleur": "menthe"
+   }
+  ]
+ },
+ "accessoires": [],
+ "cartes": [
+  {
+   "type": "etude",
+   "phrase": 1,
+   "titre": "INRS",
+   "coin": "FR",
+   "picto": "document",
+   "texte": "ASTHME PROFESSIONNEL",
+   "tampon": "CAUSE N°1"
+  },
+  {
+   "type": "bulle",
+   "phrase": 3,
+   "picto": "alerte",
+   "texte": "RHINITES AUSSI",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "picto": "check",
+   "texte": "MÉDECINE DU TRAVAIL",
+   "couleur": "menthe"
+  }
+ ]
+}

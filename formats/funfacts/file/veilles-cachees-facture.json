@@ -1,0 +1,70 @@
+{
+ "id": "veilles-cachees-facture",
+ "categorie": "quotidien",
+ "theme": "MAISON",
+ "titre": "Les veilles cachées pèsent jusqu'à 15 % de la facture",
+ "script": "Ta télé éteinte continue de te *coûter* de l'argent. Ce sont les veilles *cachées* : des appareils éteints, mais toujours branchés. Selon l'Ademe, elles pèsent jusqu'à *quinze pour cent* de ta facture d'électricité, hors chauffage et eau chaude. Informatique, multimédia, électroménager : tout ça consomme en silence. Le bon réflexe : _débranche_, ou coupe la multiprise. Abonne-toi pour plus de tips. Et la prochaine fois que tu éteins ta télé, souviens-toi :",
+ "source_nom": "UFC-Que Choisir · d'après l'ADEME",
+ "source_url": "https://www.quechoisir.org/conseils-economies-d-energie-la-consommation-cachee-des-appareils-en-veille-n6967/",
+ "preuves": [
+  "veilles cachées",
+  "15 %",
+  "hors chauffage et eau chaude"
+ ],
+ "legende": "Éteint ≠ débranché 🔌\nSelon l'ADEME, les veilles cachées pèsent jusqu'à 15 % de la facture d'électricité (hors chauffage et eau chaude).\nLe réflexe : débrancher ou couper la multiprise.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#économies #électricité #maison #lesaviezvous #astuce",
+ "hero": {
+  "picto": "ecran"
+ },
+ "hud": {
+  "label": "FACTURE",
+  "etats": [
+   {
+    "phrase": 0,
+    "niveau": 2,
+    "texte": "FUITE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 5,
+    "texte": "COUPÉE",
+    "couleur": "menthe"
+   }
+  ]
+ },
+ "accessoires": [
+  {
+   "phrase": 3,
+   "fin": 3,
+   "picto": "telephone",
+   "cote": "gauche"
+  },
+  {
+   "phrase": 3,
+   "quand": "électroménager",
+   "fin": 3,
+   "picto": "cafe",
+   "cote": "droite"
+  }
+ ],
+ "cartes": [
+  {
+   "type": "chiffre",
+   "phrase": 2,
+   "quand": "quinze",
+   "valeur": "15 %",
+   "compteur": true,
+   "titre": "ADEME",
+   "texte": "DE LA FACTURE",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "quand": "débranche",
+   "picto": "check",
+   "texte": "DÉBRANCHE",
+   "couleur": "menthe"
+  }
+ ]
+}

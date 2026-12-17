@@ -1,0 +1,78 @@
+{
+ "id": "monoxyde-carbone-inodore",
+ "categorie": "probleme",
+ "theme": "DANGER",
+ "titre": "Le monoxyde de carbone ne se sent pas",
+ "script": "Le gaz le plus traître de ta maison ne se *sent pas*. Le monoxyde de carbone est *incolore*, *inodore*, sans saveur et non irritant. Tu ne peux pas le détecter seul. En France, il cause environ *quatre mille* intoxications par an. Le risque grimpe l'hiver, avec les chauffages qui ne sont pas électriques. Le réflexe : fais _entretenir_ ton chauffage, et installe un _détecteur_. Abonne-toi pour plus de tips. Et la prochaine fois que tu allumes le chauffage, souviens-toi :",
+ "source_nom": "Santé publique France",
+ "source_url": "https://www.santepubliquefrance.fr/monoxyde-de-carbone/en-bref",
+ "preuves": [
+  "incolore inodore",
+  "4000 intoxications par an",
+  "chauffage non électriques"
+ ],
+ "legende": "Le monoxyde de carbone est incolore et inodore ⚠️\nEnviron 4 000 intoxications par an en France, surtout l'hiver avec les chauffages non électriques.\nEntretien du chauffage + détecteur.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#sécurité #maison #hiver #santé #lesaviezvous",
+ "hero": {
+  "picto": "maison"
+ },
+ "hud": {
+  "label": "DANGER",
+  "etats": [
+   {
+    "phrase": 0,
+    "niveau": 4,
+    "texte": "INVISIBLE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 5,
+    "niveau": 1,
+    "texte": "MAÎTRISÉ",
+    "couleur": "menthe"
+   }
+  ]
+ },
+ "accessoires": [
+  {
+   "phrase": 4,
+   "fin": 4,
+   "picto": "thermometre",
+   "cote": "droite"
+  }
+ ],
+ "cartes": [
+  {
+   "type": "comparaison",
+   "phrase": 1,
+   "quand": "incolore",
+   "gauche": {
+    "picto": "oeil",
+    "label": "INCOLORE",
+    "couleur": "rouge"
+   },
+   "droite": {
+    "picto": "bulle",
+    "label": "INODORE",
+    "couleur": "rouge"
+   }
+  },
+  {
+   "type": "chiffre",
+   "phrase": 3,
+   "quand": "quatre",
+   "valeur": "4000",
+   "compteur": true,
+   "titre": "SANTÉ PUBLIQUE FRANCE",
+   "texte": "INTOXICATIONS / AN",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "détecteur",
+   "picto": "alerte",
+   "texte": "DÉTECTEUR DE CO",
+   "couleur": "menthe"
+  }
+ ]
+}
