@@ -7,7 +7,7 @@
 
 Contrôles : champs obligatoires, catégorie connue, longueur (70–100 mots ≈ 26–36 s), phrase d'abonnement, relance finale
 « souviens-toi : », pictos et objets éclatés existants, repères (phrase / quand) présents dans le script, doublons
-(id, titre) avec la file et les publiés, et SOURCE : la page répond et contient chaque mot-preuve (`preuves`).
+(id, titre, titres ou scripts trop proches, même source + même preuve) avec tout ce qui a déjà existé, et SOURCE : la page répond et contient chaque mot-preuve (`preuves`).
 Code retour 0 si tout est bon, 1 sinon. Les pages téléchargées sont gardées en cache (~/studio-local/cache/sources).
 """
 import hashlib, html, json, re, subprocess, sys, unicodedata
@@ -53,6 +53,33 @@ def page_text(url):
     txt = norm(html.unescape(re.sub(r"<[^>]+>", " ", body)))
     f.write_text(txt)
     return txt
+
+
+STOP = set("le la les l de du des d un une ta tes ton ma mes mon sa ses son ce cet cette ces et ou a au aux pour par que qui qu "
+           "ne n pas tu te t je j il elle on en y se s sur dans avec sans plus tres est c leur leurs nos vos notre votre "
+           "jamais toujours fois tout tous toute chez comme mais si ca cela c est sont etre avoir fait faire peut".split())
+
+
+def words(s):
+    return {w for w in norm(re.sub(r"[*_]", "", s)).split() if len(w) > 2 and w not in STOP}
+
+
+def jac(a, b):
+    return len(a & b) / max(1, len(a | b))
+
+
+def same_subject(a, b):
+    """Raison si a et b traitent le même sujet, sinon None (déterministe, volontairement strict)."""
+    if not b.get("titre"): return None
+    if a.get("id") and norm(a["id"]) == norm(b.get("id", "")): return "même id"
+    if norm(a["titre"]) == norm(b["titre"]): return "même titre"
+    ta, tb = words(a["titre"]), words(b["titre"])
+    if len(ta & tb) >= 2 and jac(ta, tb) >= 0.5: return f"titres trop proches ({jac(ta, tb):.0%})"
+    sa, sb = words(a.get("script", "")), words(b.get("script", ""))
+    if jac(sa, sb) >= 0.30: return f"scripts trop proches ({jac(sa, sb):.0%})"
+    if a.get("source_url") == b.get("source_url") and {norm(x) for x in a.get("preuves", [])} & {norm(x) for x in b.get("preuves", [])}:
+        return "même source et même preuve"
+    return None
 
 
 def check(path, ep, seen, offline=False):
@@ -123,12 +150,15 @@ def check(path, ep, seen, offline=False):
                 if f:
                     phrase_ok(f"éclaté {k} focus", f.get("phrase"), f.get("quand"))
                     if f.get("piece") not in ids: E.append(f"éclaté {k} : pièce inconnue {f.get('piece')}")
-    # doublons
-    for key in ("id", "titre"):
-        v = norm(ep[key])
-        if v in seen.setdefault(key, {}) and seen[key][v] != str(path):
-            E.append(f"doublon de {key} avec {Path(seen[key][v]).name}")
-        seen[key].setdefault(v, str(path))
+    # doublons : jamais deux fois le même sujet (comparé à TOUT ce qui a existé : file, prêts, publiés, rejetés)
+    for q, o in seen:
+        if Path(q).resolve() == Path(path).resolve() or (o.get("id") == ep["id"] and q.endswith("episode.json")
+                                                        and FILE not in Path(path).resolve().parents):
+            continue
+        why = same_subject(ep, o)
+        if why:
+            E.append(f"doublon de {Path(q).parent.name + '/' if q.endswith('episode.json') else ''}{Path(q).name} ({why})")
+            break
     # source
     if not offline:
         try:
@@ -150,13 +180,10 @@ def main():
     if "--count" in sys.argv:
         print(len(queue())); return
     files = [Path(a).resolve() for a in args] or queue()
-    seen = {}                                     # doublons : file, publiés, rejetés (hors fichiers contrôlés)
-    for p in [*queue(), *PUB.glob("*.json"), *REJ.glob("*.json")]:
-        if p.resolve() in files: continue
-        try: ep = json.load(open(p))
+    seen = []                                     # tout ce qui a existé : file, prêts (ep*/), publiés, rejetés
+    for p in [*queue(), *PUB.glob("*.json"), *REJ.glob("*.json"), *FF.glob("ep*/episode.json")]:
+        try: seen.append((str(p.resolve()), json.load(open(p))))
         except Exception: continue
-        for key in ("id", "titre"):
-            if ep.get(key): seen.setdefault(key, {})[norm(ep[key])] = str(p)
     bad = 0
     for p in files:
         try:

@@ -10,6 +10,9 @@ pas de git, pas de publication, aucun fichier hors de `formats/funfacts/file/bro
   Les 6 premiers (stylo, distance de sécurité, veilles cachées, noyade, farine, monoxyde) sont la référence de qualité.
 - La liste des sujets déjà faits ou en file, **à ne pas refaire** (même idée = doublon, même avec d'autres mots) :
   titres de `file/*.json`, `file/publies/*.json`, `file/rejetes/*.json`, et `ep*/episode.json`.
+- **Règle absolue de Matis : jamais deux fois le même scénario.** La liste complète des sujets existants est à la fin
+  de cette consigne. Même idée, même fait, même chiffre sous un autre titre = doublon : choisis un autre sujet.
+  Le validateur rejette aussi les titres ou scripts trop proches d'un sujet existant.
 - `formats/funfacts/README.md` (ligne éditoriale, catégories, vues éclatées).
 
 ## 2. Chaque scénario
