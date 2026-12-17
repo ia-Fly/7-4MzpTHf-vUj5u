@@ -1,0 +1,34 @@
+{
+ "id": "restes-au-frigo-2-heures",
+ "categorie": "quotidien",
+ "theme": "CUISINE",
+ "titre": "Ton plat cuisiné : au frigo dans les 2 heures",
+ "script": "Laisser refroidir ton plat toute la soirée sur le plan de travail, c'est une *erreur*. Le ministère de l'Agriculture est clair : mets tes plats cuisinés au frigo _au plus tard deux heures_ après leur préparation. Plus ils restent à température ambiante, plus les *bactéries* se développent. Et avec elles, le risque d'*intoxication alimentaire*. L'astuce : répartis les grosses quantités dans _plusieurs petites boîtes_, elles refroidissent plus vite. Abonne-toi pour plus de tips. Et la prochaine fois que tu finis de cuisiner, souviens-toi :",
+ "source_nom": "Ministère de l'Agriculture",
+ "source_url": "https://agriculture.gouv.fr/cuisine-domicile-les-bons-gestes-dhygiene",
+ "preuves": [
+  "au plus tard deux heures après leur préparation",
+  "plus les bactéries se développent",
+  "risque d'intoxication alimentaire"
+ ],
+ "legende": "🍲 Un plat cuisiné va au frigo au plus tard 2 heures après sa préparation.\nPlus il reste à température ambiante, plus les bactéries se développent.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#cuisine #hygiène #astuce #maison #lesaviezvous",
+ "hero": {
+  "picto": "assiette"
+ },
+ "hud": {
+  "label": "RISQUE",
+  "etats": [
+   {"phrase": 0, "niveau": 4, "texte": "PLAT OUBLIÉ", "couleur": "rouge"},
+   {"phrase": 4, "niveau": 1, "texte": "AU FRIGO", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 1, "fin": 1, "picto": "horloge", "cote": "droite"},
+  {"phrase": 2, "fin": 3, "picto": "thermometre", "cote": "gauche"}
+ ],
+ "cartes": [
+  {"type": "chiffre", "phrase": 1, "quand": "deux heures", "valeur": "2 h", "compteur": true, "titre": "MIN. AGRICULTURE", "texte": "MAX AVANT LE FRIGO", "couleur": "rouge"},
+  {"type": "bulle", "phrase": 3, "picto": "alerte", "texte": "INTOXICATION", "couleur": "rouge"},
+  {"type": "conseil", "phrase": 4, "picto": "check", "texte": "PETITES BOÎTES", "couleur": "menthe"}
+ ]
+}

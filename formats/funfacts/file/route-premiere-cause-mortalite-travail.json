@@ -1,0 +1,30 @@
+{
+ "id": "route-premiere-cause-mortalite-travail",
+ "categorie": "metiers",
+ "theme": "TRAVAIL",
+ "titre": "La route, 1re cause de mortalité liée au travail",
+ "script": "Au travail, ce qui tue le plus, ce n'est *pas* la machine : c'est la *route*. Selon l'INRS, les accidents de la route causent plus de *trente pour cent* des accidents mortels du travail. En mission comme sur le trajet domicile-travail. Ces deux risques ajoutés, la route est la *première cause* de mortalité liée au travail. Le réflexe : _pars plus tôt_ plutôt que de rouler vite, et fais une pause dès que la fatigue arrive. Abonne-toi pour plus de tips. Et la prochaine fois que tu prends la voiture pour aller bosser, souviens-toi :",
+ "source_nom": "INRS",
+ "source_url": "https://www.inrs.fr/risques/routiers/ce-qu-il-faut-retenir.html",
+ "preuves": [
+  "à l'origine de plus de 30 % des accidents mortels du travail",
+  "la route représente la première cause de mortalité en lien avec le travail"
+ ],
+ "legende": "🚗 Les accidents de la route causent plus de 30 % des accidents mortels du travail (INRS).\nMission + trajet domicile-travail : la route est la 1re cause de mortalité liée au travail.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#travail #sécuritéroutière #métiers #prévention #lesaviezvous",
+ "hero": {
+  "picto": "voiture"
+ },
+ "hud": {
+  "label": "RISQUE",
+  "etats": [
+   {"phrase": 0, "niveau": 4, "texte": "ROUTE", "couleur": "rouge"},
+   {"phrase": 4, "niveau": 2, "texte": "MAÎTRISÉ", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [],
+ "cartes": [
+  {"type": "chiffre", "phrase": 1, "quand": "trente pour cent", "valeur": "30 %", "compteur": true, "titre": "INRS", "texte": "DES ACCIDENTS MORTELS", "couleur": "rouge"},
+  {"type": "etude", "phrase": 3, "titre": "INRS", "coin": "FR", "picto": "document", "texte": "1RE CAUSE DE DÉCÈS", "tampon": "LA ROUTE"},
+  {"type": "conseil", "phrase": 4, "picto": "horloge", "texte": "PARS PLUS TÔT", "couleur": "menthe"}
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "pas-de-miel-avant-un-an",
+ "categorie": "famille",
+ "theme": "BÉBÉ",
+ "titre": "Pas de miel pour bébé avant 1 an",
+ "script": "La cuillère de miel pour ton bébé, c'est *non* avant un an. Le miel peut contenir des spores de la bactérie du *botulisme*. Chez le nourrisson, la flore intestinale n'est pas encore assez développée pour le protéger. Résultat possible : de la *constipation*, une faiblesse musculaire, du mal à téter et à tenir sa tête. Les autorités sanitaires françaises le rappellent : _pas de miel_, quelle que soit son origine, avant un an. Pas non plus sur sa tétine. Abonne-toi pour plus de tips. Et la prochaine fois qu'on te propose de sucrer son biberon, souviens-toi :",
+ "source_nom": "VIDAL · Afssa (aujourd'hui Anses)",
+ "source_url": "https://www.vidal.fr/actualites/17888-pas-de-miel-pour-petit-ours.html",
+ "preuves": [
+  "spores de Clostridium botulinum",
+  "quelle que soit son origine, aux enfants de moins d'un an",
+  "constipation et par une faiblesse musculaire"
+ ],
+ "legende": "🍯 Pas de miel pour les bébés de moins d'un an, quelle que soit son origine.\nIl peut contenir des spores de la bactérie du botulisme, et la flore intestinale du nourrisson ne le protège pas encore.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#bébé #parents #famille #santé #lesaviezvous",
+ "hero": {
+  "picto": "goutte"
+ },
+ "hud": {
+  "label": "BÉBÉ",
+  "etats": [
+   {"phrase": 0, "niveau": 4, "texte": "RISQUE", "couleur": "rouge"},
+   {"phrase": 4, "niveau": 1, "texte": "PROTÉGÉ", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 0, "fin": 0, "picto": "croix", "cote": "droite", "couleur": "rouge"}
+ ],
+ "cartes": [
+  {"type": "bulle", "phrase": 1, "quand": "botulisme", "picto": "loupe", "texte": "SPORES DE BOTULISME", "couleur": "rouge"},
+  {"type": "etude", "phrase": 4, "titre": "AFSSA / ANSES", "coin": "FR", "picto": "document", "texte": "PAS DE MIEL < 1 AN", "tampon": "DÉCONSEILLÉ"},
+  {"type": "conseil", "phrase": 5, "picto": "croix", "texte": "PAS SUR LA TÉTINE", "couleur": "menthe"}
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "horaires-atypiques-37-pourcent",
+ "categorie": "metiers",
+ "theme": "TRAVAIL",
+ "titre": "Seuls 37 % des Français ont des horaires standards",
+ "script": "Avoir des horaires de travail normaux, c'est devenu *l'exception*. Selon l'INRS, seulement *trente-sept pour cent* des Français ont des horaires dits standards. Les autres travaillent en horaires atypiques. Le travail de nuit, entre vingt et une heures et six heures, concerne près de *vingt pour cent* des salariés. Le risque : une horloge biologique *désynchronisée* et une *dette de sommeil*. Si c'est ton cas, _protège ton sommeil_ comme un rendez-vous. Abonne-toi pour plus de tips. Et la prochaine fois que tu croises quelqu'un qui bosse la nuit, souviens-toi :",
+ "source_nom": "INRS",
+ "source_url": "https://www.inrs.fr/risques/travail-horaires-atypiques/ce-qu-il-faut-retenir.html",
+ "preuves": [
+  "seulement 37 % des Français ont des horaires de travail dits standards",
+  "entre 21h et 6h concerne près de 20 % de salariés",
+  "désynchronisation de l'horloge biologique associés à une dette de sommeil"
+ ],
+ "legende": "🕒 Seulement 37 % des Français ont des horaires de travail standards (INRS).\nLe travail de nuit, entre 21 h et 6 h, concerne près de 20 % des salariés.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#travail #sommeil #métiers #santé #lesaviezvous",
+ "hero": {
+  "picto": "horloge"
+ },
+ "accessoires": [
+  {"phrase": 3, "fin": 4, "picto": "lune", "cote": "droite"}
+ ],
+ "cartes": [
+  {"type": "jauge", "phrase": 1, "valeur": "37 %", "texte": "HORAIRES STANDARDS"},
+  {"type": "chiffre", "phrase": 3, "quand": "vingt pour cent", "valeur": "20 %", "compteur": true, "titre": "INRS", "texte": "TRAVAILLENT DE NUIT", "couleur": "rouge"},
+  {"type": "conseil", "phrase": 5, "picto": "lit", "texte": "PROTÈGE TON SOMMEIL", "couleur": "menthe"}
+ ]
+}

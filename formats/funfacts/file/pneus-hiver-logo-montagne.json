@@ -1,0 +1,33 @@
+{
+ "id": "pneus-hiver-logo-montagne",
+ "categorie": "voiture",
+ "theme": "PNEUS",
+ "titre": "En montagne, seul le logo 3 pics et flocon compte",
+ "script": "Tes pneus quatre saisons ne suffisent peut-être *pas* en montagne. Du premier novembre au trente et un mars, des communes de *trente-quatre* départements imposent pneus hiver ou chaînes. Selon Service Public, seuls les pneus avec le logo _montagne à trois pics_ et un flocon sont admis. Les pneus quatre saisons sans ce logo ne comptent *pas* comme pneus hiver. Avant de partir au ski, _vérifie le flanc_ de tes pneus, ou prends des chaînes. Abonne-toi pour plus de tips. Et la prochaine fois que tu pars à la montagne, souviens-toi :",
+ "source_nom": "Service-Public.fr",
+ "source_url": "https://www.service-public.gouv.fr/particuliers/actualites/A14389",
+ "preuves": [
+  "34 départements situés dans des massifs montagneux",
+  "Seuls les pneus 3PMSF sont admis",
+  "il faut qu'ils soient estampillés 3PMSF"
+ ],
+ "legende": "🏔️ Du 1er novembre au 31 mars, 34 départements de montagne imposent pneus hiver ou chaînes.\nSeuls les pneus marqués 3PMSF (montagne à 3 pics + flocon) sont admis.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#voiture #pneus #montagne #hiver #lesaviezvous",
+ "hero": {
+  "picto": "voiture"
+ },
+ "hud": {
+  "label": "ÉQUIPEMENT",
+  "etats": [
+   {"phrase": 0, "niveau": 2, "texte": "INCERTAIN", "couleur": "rouge"},
+   {"phrase": 4, "niveau": 5, "texte": "CONFORME", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 1, "fin": 1, "picto": "calendrier", "cote": "droite"}
+ ],
+ "cartes": [
+  {"type": "chiffre", "phrase": 1, "quand": "trente-quatre", "valeur": "34", "compteur": true, "titre": "SERVICE PUBLIC", "texte": "DÉPARTEMENTS", "couleur": "rouge"},
+  {"type": "etude", "phrase": 2, "titre": "SERVICE PUBLIC", "coin": "FR", "picto": "document", "texte": "LOGO 3PMSF", "tampon": "SEUL ADMIS"},
+  {"type": "conseil", "phrase": 4, "picto": "loupe", "texte": "VÉRIFIE LE FLANC", "couleur": "menthe"}
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "id": "pictogrammes-danger-produits",
+ "categorie": "objet",
+ "theme": "ÉTIQUETTE",
+ "titre": "Les 9 pictogrammes de danger sur tes produits",
+ "script": "Le losange rouge sur ton produit ménager n'est *pas* là pour décorer. Il existe *neuf* pictogrammes de danger, et chacun signale un risque précis. Le pictogramme toxique veut dire : peut tuer rapidement, même à *faible dose*. Et celui du danger grave pour la santé prévient que le produit peut provoquer le *cancer* ou nuire à la fertilité. Santé.fr le rappelle : _lis l'étiquette_ et respecte les consignes d'utilisation. Abonne-toi pour plus de tips. Et la prochaine fois que tu sors un produit ménager, souviens-toi :",
+ "source_nom": "Santé.fr (RecoSanté)",
+ "source_url": "https://www.sante.fr/node/16320051",
+ "preuves": [
+  "Il existe 9 pictogrammes de danger",
+  "empoisonne rapidement même à faible dose",
+  "peut provoquer le cancer"
+ ],
+ "legende": "⚠️ Il existe 9 pictogrammes de danger sur les produits ménagers et de bricolage.\nToxique : peut tuer même à faible dose. Danger grave pour la santé : cancer, fertilité.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#maison #sécurité #produitsménagers #astuce #lesaviezvous",
+ "hero": {
+  "picto": "flacon"
+ },
+ "hud": {
+  "label": "DANGER",
+  "etats": [
+   {"phrase": 0, "niveau": 3, "texte": "IGNORÉ", "couleur": "rouge"},
+   {"phrase": 4, "niveau": 1, "texte": "COMPRIS", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 2, "fin": 3, "picto": "alerte", "cote": "droite", "couleur": "rouge"}
+ ],
+ "cartes": [
+  {"type": "chiffre", "phrase": 1, "quand": "neuf", "valeur": "9", "compteur": true, "titre": "SANTÉ.FR", "texte": "PICTOS DE DANGER", "couleur": "rouge"},
+  {"type": "bulle", "phrase": 3, "quand": "cancer", "picto": "alerte", "texte": "CANCER, FERTILITÉ", "couleur": "rouge"},
+  {"type": "conseil", "phrase": 4, "picto": "loupe", "texte": "LIS L'ÉTIQUETTE", "couleur": "menthe"}
+ ]
+}
