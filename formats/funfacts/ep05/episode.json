@@ -1,0 +1,110 @@
+{
+  "num": 5,
+  "theme": "SANTÉ",
+  "titre": "Ne rince pas après le brossage",
+  "script": "Te rincer la bouche après le brossage, c'est une *erreur*. Le service de santé britannique est formel : l'eau *emporte* le fluor concentré resté sur tes dents. Elle le *dilue*, et réduit son effet protecteur. Le bain de bouche juste après ? *Pareil*. Garde-le pour _après le déjeuner_. Le bon geste : _deux minutes_ de brossage, _deux fois_ par jour. Tu _craches_ le surplus. Et tu _ne rinces pas_. Abonne-toi pour plus de tips. Et la prochaine fois que tu poses ta brosse, souviens-toi :",
+  "source_nom": "NHS",
+  "source_url": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/",
+  "legende": "Te rincer la bouche après le brossage, c'est une erreur 🦷\nL'eau emporte le fluor laissé par le dentifrice.\nCrache, mais ne rince pas.\nAbonne-toi pour plus de tips 👉\n#santé #dents #astuce #lesaviezvous #funfact",
+  "hero": {
+    "picto": "dent"
+  },
+  "hud": {
+    "label": "FLUOR",
+    "etats": [
+      {
+        "phrase": 0,
+        "niveau": 5,
+        "texte": "PROTÉGÉ",
+        "couleur": "menthe"
+      },
+      {
+        "phrase": 1,
+        "quand": "emporte",
+        "niveau": 1,
+        "texte": "DILUÉ",
+        "couleur": "rouge"
+      },
+      {
+        "phrase": 6,
+        "quand": "brossage",
+        "niveau": 5,
+        "texte": "PROTÉGÉ",
+        "couleur": "menthe"
+      }
+    ]
+  },
+  "accessoires": [
+    {
+      "phrase": 1,
+      "quand": "l'eau",
+      "fin": 2,
+      "picto": "verre",
+      "cote": "droite"
+    },
+    {
+      "phrase": 3,
+      "fin": 4,
+      "picto": "flacon",
+      "cote": "droite",
+      "barre": 4
+    },
+    {
+      "phrase": 6,
+      "quand": "deux minutes",
+      "fin": 6,
+      "picto": "brosse",
+      "cote": "gauche",
+      "couleur": "menthe"
+    }
+  ],
+  "cartes": [
+    {
+      "type": "etude",
+      "phrase": 1,
+      "titre": "NHS · SANTÉ PUBLIQUE",
+      "coin": "R-U",
+      "texte": "CONSEIL D'HYGIÈNE DENTAIRE",
+      "tampon": "OFFICIEL",
+      "jusqua": "l'eau"
+    },
+    {
+      "type": "bulle",
+      "phrase": 3,
+      "picto": "flacon",
+      "texte": "JUSTE APRÈS ?",
+      "couleur": "rouge"
+    },
+    {
+      "type": "conseil",
+      "phrase": 5,
+      "picto": "horloge",
+      "texte": "APRÈS LE DÉJEUNER",
+      "couleur": "menthe"
+    },
+    {
+      "type": "chiffre",
+      "phrase": 6,
+      "quand": "deux minutes",
+      "valeur": "2:00",
+      "compteur": true,
+      "texte": "× 2 PAR JOUR",
+      "couleur": "menthe"
+    },
+    {
+      "type": "comparaison",
+      "phrase": 7,
+      "fin": 8,
+      "gauche": {
+        "picto": "verre",
+        "label": "RINCER",
+        "couleur": "rouge"
+      },
+      "droite": {
+        "picto": "dent",
+        "label": "NE PAS RINCER",
+        "couleur": "menthe"
+      }
+    }
+  ]
+}
