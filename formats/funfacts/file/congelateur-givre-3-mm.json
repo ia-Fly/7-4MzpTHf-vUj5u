@@ -1,0 +1,31 @@
+{
+ "id": "congelateur-givre-3-mm",
+ "categorie": "quotidien",
+ "theme": "ÉNERGIE",
+ "titre": "3 mm de givre, 30 % de conso en plus",
+ "script": "Ton congélateur plein de givre te coûte *plus cher* que tu crois. Le givre n'est pas qu'une question de place. Selon Que Choisir, au-delà de *trois millimètres* d'épaisseur, il crée une couche isolante. Résultat : une surconsommation de *trente pour cent*. Des joints usés et une porte ouverte trop longtemps font entrer la vapeur d'eau, qui se transforme en givre. Le réflexe : _dégivre_ régulièrement, et règle ton congélateur à _moins dix-huit degrés_. Abonne-toi pour plus de tips. Et la prochaine fois que tu ouvres ton congélateur, souviens-toi :",
+ "source_nom": "UFC-Que Choisir",
+ "source_url": "https://www.quechoisir.org/conseils-refrigerateurs-et-congelateurs-7-solutions-pour-consommer-moins-d-electricite-n7199",
+ "preuves": [
+  "Au-delà de 3 mm d'épaisseur, le givre crée une couche isolante",
+  "surconsommation de 30 %",
+  "le congélateur à -18 °C"
+ ],
+ "legende": "Au-delà de 3 mm de givre, ton congélateur consomme 30 % de plus ❄️\nDégivre régulièrement, vérifie les joints et règle-le à -18 °C.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#économiesdénergie #maison #astuce #électricité #lesaviezvous",
+ "hero": {"picto": "thermometre"},
+ "hud": {
+  "label": "CONSO",
+  "etats": [
+   {"phrase": 0, "niveau": 4, "texte": "TROP DE GIVRE", "couleur": "rouge"},
+   {"phrase": 5, "niveau": 2, "texte": "OPTIMALE", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 4, "quand": "vapeur", "fin": 4, "picto": "goutte", "cote": "gauche"}
+ ],
+ "cartes": [
+  {"type": "chiffre", "phrase": 2, "quand": "trois", "valeur": "3 mm", "compteur": true, "titre": "QUE CHOISIR", "texte": "DE GIVRE", "couleur": "rouge"},
+  {"type": "jauge", "phrase": 3, "valeur": "30 %", "texte": "SURCONSOMMATION"},
+  {"type": "conseil", "phrase": 5, "quand": "règle", "picto": "thermometre", "texte": "RÉGLÉ À -18 °C", "couleur": "menthe"}
+ ]
+}

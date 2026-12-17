@@ -1,0 +1,31 @@
+{
+ "id": "personnel-navigant-rayonnement-cosmique",
+ "categorie": "metiers",
+ "theme": "AVIATION",
+ "titre": "Pilotes et hôtesses, exposés au rayonnement cosmique",
+ "script": "Les pilotes et hôtesses de ton avion sont *exposés aux radiations* en plein travail. En altitude, ils reçoivent davantage de rayonnement _cosmique_. Selon l'Office fédéral suisse de la santé publique, des données allemandes montrent une dose annuelle moyenne supérieure à *deux millisieverts*. Dès *un millisievert* par an dû à l'activité dans l'air, le personnel navigant est considéré comme professionnellement exposé. Et comme les dosimètres classiques ne conviennent pas, leurs doses sont _calculées_ par logiciel. Abonne-toi pour plus de tips. Et la prochaine fois que tu montes dans un avion, souviens-toi :",
+ "source_nom": "Office fédéral de la santé publique (Suisse)",
+ "source_url": "https://www.bag.admin.ch/fr/dosimetrie-du-personnel-navigant",
+ "preuves": [
+  "davantage exposé au rayonnement cosmique",
+  "dose annuelle moyenne supérieure à 2 mSv",
+  "une dose de 1 mSv par an est atteinte"
+ ],
+ "legende": "Pilotes et hôtesses sont davantage exposés au rayonnement cosmique ✈️\nDose annuelle moyenne : plus de 2 mSv (données allemandes, OFSP). Dès 1 mSv/an, ils sont considérés comme professionnellement exposés.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#aviation #métier #pilote #hôtessedelair #lesaviezvous",
+ "hero": {"picto": "personne"},
+ "hud": {
+  "label": "RAYONNEMENT",
+  "etats": [
+   {"phrase": 1, "niveau": 4, "texte": "ALTITUDE", "couleur": "rouge"},
+   {"phrase": 4, "niveau": 2, "texte": "SURVEILLÉ", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 1, "quand": "cosmique", "fin": 1, "picto": "soleil", "cote": "droite"}
+ ],
+ "cartes": [
+  {"type": "chiffre", "phrase": 2, "quand": "deux", "valeur": "2 mSv", "compteur": true, "titre": "OFSP · SUISSE", "texte": "PAR AN EN MOYENNE", "couleur": "rouge"},
+  {"type": "etude", "phrase": 3, "titre": "RADIOPROTECTION", "coin": "CH", "picto": "document", "texte": "SEUIL : 1 MSV / AN", "tampon": "EXPOSÉ"},
+  {"type": "bulle", "phrase": 4, "quand": "calculées", "picto": "ecran", "texte": "DOSE CALCULÉE", "couleur": "blanc"}
+ ]
+}

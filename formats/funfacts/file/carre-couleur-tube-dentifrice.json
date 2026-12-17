@@ -1,0 +1,24 @@
+{
+ "id": "carre-couleur-tube-dentifrice",
+ "categorie": "objet",
+ "theme": "OBJET",
+ "titre": "Le carré de couleur sur ton tube de dentifrice",
+ "script": "Le petit carré de couleur au bout de ton tube de dentifrice a un vrai rôle. Et non, contrairement à une rumeur virale, il ne dit *rien* de la composition. D'après le site de vérification Lead Stories, ce carré sert aux _machines_ qui remplissent les tubes. Des capteurs lumineux le repèrent pour savoir où _couper_ et sceller le tube. Pour connaître la composition, lis la _liste des ingrédients_ sur l'emballage. Abonne-toi pour plus de tips. Et la prochaine fois que tu te brosses les dents, souviens-toi :",
+ "source_nom": "Lead Stories (vérification)",
+ "source_url": "https://leadstories.com/hoax-alert/2019/10/fake-news-toothpaste-color-code.html",
+ "preuves": [
+  "used by the machines used to fill toothpaste tubes",
+  "help light sensors detect the end of the tube",
+  "no relation to the composition or ingredients"
+ ],
+ "legende": "Le carré de couleur au bout du tube de dentifrice ne dit rien de sa composition 🪥\nC'est un repère : des capteurs lumineux le lisent pour savoir où couper et sceller le tube.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#dentifrice #objet #fakenews #astuce #lesaviezvous",
+ "hero": {"picto": "brosse"},
+ "accessoires": [
+  {"phrase": 3, "quand": "capteurs", "fin": 3, "picto": "oeil", "cote": "droite"}
+ ],
+ "cartes": [
+  {"type": "bulle", "phrase": 1, "quand": "rumeur", "picto": "croix", "texte": "RUMEUR : FAUX", "couleur": "rouge"},
+  {"type": "etude", "phrase": 2, "titre": "LEAD STORIES", "coin": "US", "picto": "loupe", "texte": "REPÈRE DE MACHINE", "tampon": "VÉRIFIÉ"},
+  {"type": "conseil", "phrase": 4, "quand": "liste", "picto": "document", "texte": "LIS LES INGRÉDIENTS", "couleur": "menthe"}
+ ]
+}

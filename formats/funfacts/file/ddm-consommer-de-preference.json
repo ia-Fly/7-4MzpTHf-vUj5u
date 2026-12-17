@@ -1,0 +1,22 @@
+{
+ "id": "ddm-consommer-de-preference",
+ "categorie": "quotidien",
+ "theme": "CUISINE",
+ "titre": "« De préférence avant » ne veut pas dire périmé",
+ "script": "Ce paquet de biscuits que tu jettes est peut-être encore *bon*. « À consommer jusqu'au », c'est la DLC : une date limite à respecter. Mais « à consommer _de préférence_ avant », c'est la DDM. Selon le ministère de l'Agriculture, une fois cette date passée, le produit ne présente _pas de danger_, il peut juste perdre en goût ou en texture. C'est le cas des gâteaux secs ou des boîtes de conserve. Le réflexe : avant de jeter, _lis_ la mention. Abonne-toi pour plus de tips. Et la prochaine fois que tu vides tes placards, souviens-toi :",
+ "source_nom": "Ministère de l'Agriculture",
+ "source_url": "https://agriculture.gouv.fr/comment-conserver-les-aliments-dlc-ddm-quelle-difference",
+ "preuves": [
+  "À consommer de préférence avant",
+  "ne présente pas de danger mais peut en revanche avoir perdu tout ou partie de ses qualités",
+  "gâteaux secs, ou encore des boîtes de conserve"
+ ],
+ "legende": "« À consommer de préférence avant » (DDM) ≠ « à consommer jusqu'au » (DLC) 🍪\nUne fois la DDM passée, le produit ne présente pas de danger : il peut juste perdre en goût ou en texture.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#antigaspi #cuisine #alimentation #astuce #lesaviezvous",
+ "hero": {"picto": "assiette"},
+ "accessoires": [],
+ "cartes": [
+  {"type": "comparaison", "phrase": 2, "quand": "DDM", "gauche": {"picto": "calendrier", "label": "DLC : LIMITE", "couleur": "rouge"}, "droite": {"picto": "calendrier", "label": "DDM : INDICATIVE", "couleur": "menthe"}},
+  {"type": "etude", "phrase": 3, "titre": "MIN. AGRICULTURE", "coin": "FR", "picto": "document", "texte": "DDM DÉPASSÉE", "tampon": "SANS DANGER"},
+  {"type": "conseil", "phrase": 5, "quand": "lis", "picto": "loupe", "texte": "LIS LA MENTION", "couleur": "menthe"}
+ ]
+}

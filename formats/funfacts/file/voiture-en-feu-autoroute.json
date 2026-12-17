@@ -1,0 +1,31 @@
+{
+ "id": "voiture-en-feu-autoroute",
+ "categorie": "voiture",
+ "theme": "INCENDIE",
+ "titre": "Voiture en feu sur l'autoroute : n'éteins pas",
+ "script": "Si ta voiture prend feu sur l'autoroute, *n'essaie pas* de l'éteindre. Selon VINCI Autoroutes, la majorité des incendies de véhicules ont une origine *mécanique* ou *électrique*. Fuite de carburant, court-circuit, surchauffe moteur. Le bon réflexe : feux de détresse, et arrête-toi loin de la voie. Fais sortir tout le monde par le côté opposé à la circulation, et mettez-vous _derrière la glissière_. Puis appelle depuis une _borne d'urgence_ : il y en a tous les deux kilomètres. Abonne-toi pour plus de tips. Et la prochaine fois que tu vois de la fumée sous ton capot, souviens-toi :",
+ "source_nom": "VINCI Autoroutes",
+ "source_url": "https://www.vinci-autoroutes.com/fr/conseils/securite/que-faire-en-cas-dincendie-de-vehicule-sur-autoroute/",
+ "preuves": [
+  "ne tentez pas d'éteindre l'incendie par vos propres moyens",
+  "origine mécanique ou électrique",
+  "par le côté opposé à la circulation et placez-les en sécurité derrière la glissière"
+ ],
+ "legende": "Voiture en feu sur l'autoroute : n'essaie pas d'éteindre toi-même 🔥\nFeux de détresse, tout le monde sort côté opposé à la circulation, derrière la glissière, puis appel depuis une borne (tous les 2 km).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#voiture #autoroute #sécuritéroutière #incendie #lesaviezvous",
+ "hero": {"picto": "voiture"},
+ "hud": {
+  "label": "DANGER",
+  "etats": [
+   {"phrase": 0, "niveau": 5, "texte": "FEU", "couleur": "rouge"},
+   {"phrase": 4, "niveau": 2, "texte": "À L'ABRI", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 2, "picto": "alerte", "cote": "droite"}
+ ],
+ "cartes": [
+  {"type": "comparaison", "phrase": 1, "quand": "mécanique", "gauche": {"picto": "thermometre", "label": "MÉCANIQUE", "couleur": "rouge"}, "droite": {"picto": "ampoule", "label": "ÉLECTRIQUE", "couleur": "rouge"}},
+  {"type": "conseil", "phrase": 4, "quand": "glissière", "picto": "bouclier", "texte": "DERRIÈRE LA GLISSIÈRE", "couleur": "menthe"},
+  {"type": "chiffre", "phrase": 5, "quand": "deux", "valeur": "2 km", "compteur": true, "texte": "ENTRE DEUX BORNES", "couleur": "menthe"}
+ ]
+}

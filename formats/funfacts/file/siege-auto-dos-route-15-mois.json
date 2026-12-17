@@ -1,0 +1,31 @@
+{
+ "id": "siege-auto-dos-route-15-mois",
+ "categorie": "famille",
+ "theme": "SIÈGE AUTO",
+ "titre": "Dos à la route jusqu'à 15 mois",
+ "script": "Avec un siège auto récent, ton bébé doit voyager *dos à la route* jusqu'à quinze mois. C'est la norme R129, et ce n'est pas un simple conseil. Elle allonge la période *obligatoire* d'installation dos à la route jusqu'à _quinze mois_. Autre nouveauté signalée par la Sécurité routière : les sièges sont classés non plus selon le poids, mais selon la _taille_ de l'enfant. Le bon réflexe : vérifie bien l'_étiquette_ du siège de ton enfant. Abonne-toi pour plus de tips. Et la prochaine fois que tu attaches ton bébé, souviens-toi :",
+ "source_nom": "VINCI Autoroutes · Sécurité routière",
+ "source_url": "https://www.vinci-autoroutes.com/fr/conseils/securite/siege-auto-enfant-voiture/",
+ "preuves": [
+  "période obligatoire d'installation dos à la route jusqu'à 15 mois",
+  "non plus selon le poids mais selon la taille de l'enfant",
+  "norme R129"
+ ],
+ "legende": "Avec un siège auto à la norme R129, bébé voyage dos à la route jusqu'à 15 mois minimum 👶\nLes sièges sont classés selon la taille de l'enfant, plus selon son poids.\nVérifie l'étiquette de ton siège.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#siègeauto #bébé #parents #sécuritéroutière #lesaviezvous",
+ "hero": {"picto": "voiture"},
+ "hud": {
+  "label": "PROTECTION",
+  "etats": [
+   {"phrase": 0, "niveau": 2, "texte": "À VÉRIFIER", "couleur": "rouge"},
+   {"phrase": 4, "niveau": 5, "texte": "PROTÉGÉ", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 0, "quand": "bébé", "fin": 0, "picto": "personne", "cote": "gauche"}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 1, "titre": "NORME R129", "coin": "UE", "picto": "document", "texte": "DOS À LA ROUTE", "tampon": "OBLIGATOIRE"},
+  {"type": "chiffre", "phrase": 2, "quand": "quinze", "valeur": "15 mois", "compteur": true, "texte": "DOS À LA ROUTE", "couleur": "menthe"},
+  {"type": "comparaison", "phrase": 3, "quand": "poids", "gauche": {"picto": "balance", "label": "POIDS", "couleur": "rouge"}, "droite": {"picto": "personne", "label": "TAILLE", "couleur": "menthe"}}
+ ]
+}

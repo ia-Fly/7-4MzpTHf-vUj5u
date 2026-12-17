@@ -1,0 +1,24 @@
+{
+ "id": "couple-69-pourcent-problemes-perpetuels",
+ "categorie": "famille",
+ "theme": "COUPLE",
+ "titre": "69 % des disputes de couple n'ont pas de solution",
+ "script": "Ta dispute de couple qui revient sans arrêt n'a peut-être *pas de solution*. Et c'est normal. Selon l'Institut Gottman, *soixante-neuf pour cent* des conflits de couple portent sur des problèmes _perpétuels_. Ils viennent de différences profondes de personnalité ou de besoins de vie. Tous les couples en ont. Le but n'est donc pas de les résoudre, mais d'en _parler_ avec humour, affection et acceptation. Abonne-toi pour plus de tips. Et la prochaine fois que la même dispute revient, souviens-toi :",
+ "source_nom": "The Gottman Institute",
+ "source_url": "https://www.gottman.com/blog/managing-conflict-solvable-vs-perpetual-problems/",
+ "preuves": [
+  "Sixty-nine percent of relationship conflict is about perpetual problems",
+  "All couples have perpetual problems",
+  "fundamental differences in your personalities"
+ ],
+ "legende": "69 % des conflits de couple portent sur des problèmes perpétuels 💬\nSelon l'Institut Gottman, tous les couples en ont : l'important, c'est d'en parler avec humour et affection, pas de les « régler ».\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#couple #relation #amour #psychologie #lesaviezvous",
+ "hero": {"picto": "couple"},
+ "accessoires": [
+  {"phrase": 0, "quand": "dispute", "fin": 1, "picto": "coeur_brise", "cote": "droite"}
+ ],
+ "cartes": [
+  {"type": "jauge", "phrase": 2, "quand": "soixante-neuf", "valeur": "69 %", "texte": "CONFLITS PERPÉTUELS"},
+  {"type": "bulle", "phrase": 4, "picto": "couple", "texte": "TOUS LES COUPLES", "couleur": "blanc"},
+  {"type": "conseil", "phrase": 5, "quand": "parler", "picto": "bulle", "texte": "EN PARLER, PAS RÉGLER", "couleur": "menthe"}
+ ]
+}

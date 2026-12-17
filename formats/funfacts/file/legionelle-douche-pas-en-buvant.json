@@ -1,0 +1,31 @@
+{
+ "id": "legionelle-douche-pas-en-buvant",
+ "categorie": "probleme",
+ "theme": "DOUCHE",
+ "titre": "La légionelle s'attrape sous la douche, pas en buvant",
+ "script": "Ta douche peut te rendre malade sans que tu boives une *seule goutte*. Le coupable : la légionelle. Selon l'Agence régionale de santé, cette bactérie prolifère *entre vingt-cinq et quarante-cinq degrés*, dans l'eau stagnante et le tartre. Tu l'attrapes en *inhalant* de fines gouttelettes, sous la douche par exemple. Elle ne s'attrape _pas en buvant_, et ne se transmet pas d'une personne à l'autre. Le réflexe : _détartre_ ton pommeau de douche, et ne laisse pas l'eau stagner. Abonne-toi pour plus de tips. Et la prochaine fois que tu prends ta douche, souviens-toi :",
+ "source_nom": "ARS Hauts-de-France",
+ "source_url": "https://www.hauts-de-france.ars.sante.fr/legionelles-prevenir-les-risques-lies-leau-chaude-votre-domicile-0",
+ "preuves": [
+  "entre 25°C et 45 °C, dans l'eau stagnante, en présence de tartre",
+  "inhale de fines gouttelettes d'eau contaminée, par exemple lors d'une douche",
+  "ne s'attrape pas en buvant"
+ ],
+ "legende": "La légionellose s'attrape en respirant les gouttelettes de la douche, pas en buvant l'eau 🚿\nLes légionelles prolifèrent entre 25 et 45 °C, dans l'eau stagnante et le tartre (ARS).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#santé #maison #douche #prévention #lesaviezvous",
+ "hero": {"picto": "goutte"},
+ "hud": {
+  "label": "RISQUE",
+  "etats": [
+   {"phrase": 2, "niveau": 4, "texte": "EAU TIÈDE", "couleur": "rouge"},
+   {"phrase": 5, "niveau": 1, "texte": "MAÎTRISÉ", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 4, "quand": "buvant", "fin": 4, "picto": "verre", "cote": "droite", "couleur": "menthe"}
+ ],
+ "cartes": [
+  {"type": "comparaison", "phrase": 2, "quand": "vingt-cinq", "gauche": {"picto": "thermometre", "label": "25 °C", "couleur": "rouge"}, "droite": {"picto": "thermometre", "label": "45 °C", "couleur": "rouge"}},
+  {"type": "bulle", "phrase": 3, "quand": "gouttelettes", "picto": "goutte", "texte": "GOUTTELETTES", "couleur": "rouge"},
+  {"type": "conseil", "phrase": 5, "quand": "détartre", "picto": "brosse", "texte": "DÉTARTRE LE POMMEAU", "couleur": "menthe"}
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "sortie-ratee-jamais-marche-arriere",
+ "categorie": "voiture",
+ "theme": "AUTOROUTE",
+ "titre": "Sortie ratée : jamais de marche arrière",
+ "script": "Rater ta sortie sur l'autoroute, ce n'est _pas grave_. Reculer pour la rattraper, c'est *interdit*. Selon VINCI Autoroutes, faire marche arrière sur la bande d'arrêt d'urgence pour rattraper une sortie, c'est ce qu'il ne faut *jamais* faire. Pareil au péage : pas de demi-tour, pas de marche arrière. Continue simplement jusqu'à la _prochaine sortie_. Et si un véhicule à contresens est signalé, ne double pas et arrête-toi sur la _prochaine aire_. Abonne-toi pour plus de tips. Et la prochaine fois que tu rates une sortie, souviens-toi :",
+ "source_nom": "VINCI Autoroutes",
+ "source_url": "https://www.vinci-autoroutes.com/fr/conseils/autoroute-mode-demploi/dangers-contresens-autoroute/",
+ "preuves": [
+  "Faire marche arrière sur la bande d'arrêt d'urgence pour rattraper une sortie que vous venez de rater",
+  "Faire demi-tour devant la barrière de péage",
+  "Ne doublez pas le véhicule qui se trouve devant vous"
+ ],
+ "legende": "Sortie ratée sur l'autoroute ? Jamais de marche arrière sur la bande d'arrêt d'urgence 🚗\nNi demi-tour au péage : continue jusqu'à la sortie suivante.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#voiture #autoroute #codedelaroute #sécuritéroutière #lesaviezvous",
+ "hero": {"picto": "voiture"},
+ "hud": {
+  "label": "RISQUE",
+  "etats": [
+   {"phrase": 1, "niveau": 5, "texte": "MARCHE ARRIÈRE", "couleur": "rouge"},
+   {"phrase": 4, "niveau": 1, "texte": "ON CONTINUE", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 5, "quand": "contresens", "fin": 5, "picto": "alerte", "cote": "gauche"}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 2, "titre": "VINCI AUTOROUTES", "coin": "FR", "picto": "document", "texte": "MARCHE ARRIÈRE SUR BAU", "tampon": "JAMAIS"},
+  {"type": "bulle", "phrase": 3, "picto": "croix", "texte": "PAS DE DEMI-TOUR", "couleur": "rouge"},
+  {"type": "conseil", "phrase": 4, "quand": "prochaine", "picto": "cible", "texte": "PROCHAINE SORTIE", "couleur": "menthe"}
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "defibrillateur-tout-le-monde",
+ "categorie": "objet",
+ "theme": "SECOURS",
+ "titre": "Le défibrillateur, tout le monde peut s'en servir",
+ "script": "Ce défibrillateur accroché au mur, *n'importe qui* peut s'en servir. Pas besoin d'être médecin. Selon l'ANSM, _toute personne_, médecin ou non, est habilitée à l'utiliser, depuis un décret de *deux mille sept*. Une fois allumé, l'appareil donne des instructions _vocales_ et visuelles. Il fait lui-même l'analyse, et te dit si un choc est recommandé. Le réflexe : en cas d'arrêt cardiaque, appelle les secours et va chercher le _défibrillateur_. Abonne-toi pour plus de tips. Et la prochaine fois que tu croises ce boîtier, souviens-toi :",
+ "source_nom": "ANSM",
+ "source_url": "https://ansm.sante.fr/dossiers-thematiques/defibrillateurs-cardiaques-externes/sequiper-et-se-former-a-lutilisation-du-dae",
+ "preuves": [
+  "Toute personne, médecin ou non, est habilitée à l'utiliser",
+  "décret n°2007-705 du 4 mai 2007",
+  "instructions vocales et visuelles"
+ ],
+ "legende": "Le défibrillateur (DAE), tout le monde a le droit de l'utiliser ❤️\nDepuis un décret de 2007, toute personne, médecin ou non, est habilitée. L'appareil te guide à la voix.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#secourisme #défibrillateur #premierssecours #santé #lesaviezvous",
+ "hero": {"picto": "coeur"},
+ "accessoires": [
+  {"phrase": 1, "picto": "croix", "cote": "droite"}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 2, "titre": "ANSM", "coin": "FR", "picto": "document", "texte": "DÉCRET DE 2007", "tampon": "TOUT LE MONDE"},
+  {"type": "bulle", "phrase": 3, "quand": "vocales", "picto": "bulle", "texte": "SUIS LA VOIX", "couleur": "blanc"},
+  {"type": "conseil", "phrase": 5, "quand": "défibrillateur", "picto": "coeur", "texte": "VA CHERCHER LE DAE", "couleur": "menthe"}
+ ]
+}
