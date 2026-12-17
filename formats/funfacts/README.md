@@ -19,6 +19,21 @@ FROMAGISTAN reste un bonus occasionnel.
 - Publication : `tools/media.py add` → Metricool (brand 7631727) Instagram REEL isAiGenerated + TikTok isAigc, couverture = image à 0,5 s,
   1er commentaire = la source. Puis `media.py rm`.
 
+## Sujets — rotation (Matis, 17/12/2026)
+Varier les sujets ; jamais deux vidéos de la même catégorie à la suite, toutes les catégories passent sur un lot de 10.
+1. **Voiture** — entretien, conduite, pièges, fonctionnement (frein, boîte, turbo, pneu…).
+2. **Vie de tous les jours** — santé, argent, maison, sommeil, arnaques.
+3. **Famille / couple** — relations, enfants, psychologie du quotidien.
+4. **Métiers** — un métier différent à chaque fois : secret, chiffre ou geste que personne ne connaît.
+5. **Objet inconnu** — présenter un objet que peu de gens connaissent (ou un objet courant dont on ignore l'usage caché).
+6. **Problème méconnu** — un problème que presque personne ne connaît, avec la preuve et l'antidote.
+
+**Vue éclatée** : dès que le sujet est un objet ou une mécanique, montrer son fonctionnement en **plan éclaté**
+(pièces en line-art blanc qui s'écartent, légendes, la pièce clé en rouge #FF4B2B), puis les pièces se ré-assemblent
+pour boucler. Toujours une source fiable, comme avant.
+Cadence cible via API : 4 vidéos/jour au départ, +2 par lot de 10 si la moyenne de vues à 48 h baisse de moins de 15 %
+(15–30 % = on garde, > 30 % = −2).
+
 ## Structure qui marche (ép. 01)
 Accroche choc 0-3 s (« Le signe n°1… ce n'est pas X ») → révélation (carte rouge) → preuve/chiffre (carte étude) → exemples concrets animés
 (gros plan) → message caché → antidote (menthe) → relance qui reboucle (« Alors la prochaine fois… souviens-toi : »).
