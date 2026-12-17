@@ -1,0 +1,34 @@
+{
+ "id": "pictogramme-pot-ouvert",
+ "categorie": "objet",
+ "theme": "COSMÉTIQUES",
+ "titre": "Le petit pot ouvert dessiné sur tes cosmétiques",
+ "script": "Ce petit pot de crème ouvert, dessiné sur tes produits, n'est *pas* une déco. C'est la _période après ouverture_. Le chiffre à côté, suivi d'un M, c'est le nombre de *mois* d'utilisation une fois le produit ouvert. L'Agence du médicament donne l'exemple : douze M signifie que le produit se conserve *douze mois* après son ouverture. Le M vient du latin, menses, qui veut dire mois. Le réflexe : note la _date d'ouverture_ sur le pot. Abonne-toi pour plus de tips. Et la prochaine fois que tu ouvres une crème, souviens-toi :",
+ "source_nom": "ANSM (Agence nationale de sécurité du médicament)",
+ "source_url": "https://ansm.sante.fr/uploads/2021/03/11/71d7cd061c2b47e0ab20a040b0435887.pdf",
+ "preuves": [
+  "symbole représentant un pot de crème ouvert",
+  "se conserve 12 mois après son ouverture",
+  "menses mois en latin"
+ ],
+ "legende": "Le petit pot ouvert sur tes cosmétiques = la période après ouverture 🧴\n« 12M » : le produit se conserve 12 mois après son ouverture (ANSM).\nNote la date d'ouverture sur le pot.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#cosmétiques #beauté #astuce #salledebain #lesaviezvous",
+ "hero": {
+  "picto": "flacon"
+ },
+ "hud": {
+  "label": "PRODUIT",
+  "etats": [
+   {"phrase": 0, "niveau": 3, "texte": "OUVERT", "couleur": "blanc"},
+   {"phrase": 3, "niveau": 5, "texte": "12 MOIS MAX", "couleur": "rouge"},
+   {"phrase": 5, "niveau": 1, "texte": "DATÉ", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 5, "quand": "date", "fin": 5, "picto": "stylo", "cote": "droite"}
+ ],
+ "cartes": [
+  {"type": "bulle", "phrase": 1, "picto": "flacon", "texte": "APRÈS OUVERTURE", "couleur": "blanc"},
+  {"type": "chiffre", "phrase": 3, "quand": "douze", "valeur": "12 M", "compteur": true, "titre": "ANSM", "texte": "MOIS APRÈS OUVERTURE", "couleur": "rouge"},
+  {"type": "conseil", "phrase": 5, "picto": "calendrier", "texte": "NOTE LA DATE", "couleur": "menthe"}
+ ]
+}

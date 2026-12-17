@@ -1,0 +1,34 @@
+{
+ "id": "pneu-indicateur-usure",
+ "categorie": "voiture",
+ "theme": "PNEUS",
+ "titre": "Tes pneus cachent un indicateur d'usure",
+ "script": "Tes pneus cachent un _indicateur d'usure_ dans leurs rainures. Ce sont de petits repères espacés sur la bande de roulement. Quand la gomme arrive à leur niveau, le pneu a atteint la profondeur *minimale*. D'après Michelin, la limite légale, c'est *un virgule six millimètre*. En dessous, tu perds de l'*adhérence*, et c'est *illégal*, avec une amende à la clé. Sur les pneus Michelin, un petit _Bibendum_ sur le flanc t'indique où regarder. Le réflexe : vérifie ces repères avant un long trajet. Abonne-toi pour plus de tips. Et la prochaine fois que tu passes devant ta voiture, souviens-toi :",
+ "source_nom": "Michelin (fabricant)",
+ "source_url": "https://www.michelin.fr/auto/conseils/changer-pneus/indicateur-usure-pneu",
+ "preuves": [
+  "profondeur de sculpture de 1,6 mm",
+  "atteint la profondeur minimale de la bande de roulement",
+  "symbole du Bibendum sur le flanc"
+ ],
+ "legende": "Tes pneus ont des indicateurs d'usure cachés dans les rainures 🔍\nQuand la gomme les atteint : 1,6 mm, la limite légale. En dessous, moins d'adhérence et une amende possible.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#voiture #pneus #entretien #lesaviezvous #astuce",
+ "hero": {
+  "picto": "voiture"
+ },
+ "hud": {
+  "label": "USURE",
+  "etats": [
+   {"phrase": 0, "niveau": 2, "texte": "À SURVEILLER", "couleur": "blanc"},
+   {"phrase": 2, "niveau": 5, "texte": "LIMITE", "couleur": "rouge"},
+   {"phrase": 6, "niveau": 1, "texte": "CONTRÔLÉ", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 5, "quand": "flanc", "fin": 5, "picto": "loupe", "cote": "droite"}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 1, "titre": "MICHELIN", "coin": "FAB", "picto": "loupe", "texte": "INDICATEURS D'USURE", "tampon": "REPÈRES"},
+  {"type": "chiffre", "phrase": 3, "valeur": "1,6 mm", "compteur": true, "texte": "LIMITE LÉGALE", "couleur": "rouge"},
+  {"type": "conseil", "phrase": 6, "quand": "repères", "picto": "oeil", "texte": "VÉRIFIE LES REPÈRES", "couleur": "menthe"}
+ ]
+}

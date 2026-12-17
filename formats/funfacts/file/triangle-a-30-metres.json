@@ -1,0 +1,33 @@
+{
+ "id": "triangle-a-30-metres",
+ "categorie": "voiture",
+ "theme": "PANNE",
+ "titre": "Le triangle se pose à 30 mètres de la voiture",
+ "script": "Après une panne, poser ton triangle juste derrière la voiture, c'est *trop près*. La règle officielle, c'est _trente mètres_ ou plus. Service-public le rappelle : le triangle doit être placé à trente mètres de ta voiture, avec les _feux de détresse_ allumés. Et le gilet jaune doit être rangé à _portée de main_, pas au fond du coffre. Ne pas le porter peut te coûter *cent trente-cinq euros*. Le bon réflexe : gilet sur le dos, puis triangle à _trente mètres_. Abonne-toi pour plus de tips. Et la prochaine fois que tu tombes en panne, souviens-toi :",
+ "source_nom": "Service-public.fr",
+ "source_url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19459",
+ "preuves": [
+  "placer le triangle à 30 mètres ou plus",
+  "rangé à portée de main",
+  "amende forfaitaire de 135"
+ ],
+ "legende": "En panne, le triangle se pose à 30 mètres ou plus de ta voiture ⚠️\nFeux de détresse allumés, gilet jaune rangé à portée de main.\nNe pas porter le gilet : en général 135 € d'amende.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#voiture #sécuritéroutière #panne #lesaviezvous #astuce",
+ "hero": {
+  "picto": "voiture"
+ },
+ "hud": {
+  "label": "VISIBILITÉ",
+  "etats": [
+   {"phrase": 0, "niveau": 1, "texte": "INVISIBLE", "couleur": "rouge"},
+   {"phrase": 5, "niveau": 5, "texte": "SIGNALÉ", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 2, "quand": "détresse", "fin": 3, "picto": "alerte", "cote": "droite"}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 2, "titre": "SERVICE-PUBLIC.FR", "coin": "FR", "picto": "document", "texte": "TRIANGLE À 30 M", "tampon": "OBLIGATOIRE"},
+  {"type": "chiffre", "phrase": 4, "valeur": "135 €", "compteur": true, "texte": "SANS GILET", "couleur": "rouge"},
+  {"type": "conseil", "phrase": 5, "quand": "gilet", "picto": "check", "texte": "GILET PUIS TRIANGLE", "couleur": "menthe"}
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "pompiers-78-pourcent-volontaires",
+ "categorie": "metiers",
+ "theme": "POMPIERS",
+ "titre": "78 % des pompiers sont des volontaires",
+ "script": "Le pompier qui vient te sauver a peut-être un *autre métier*. En France, *soixante-dix-huit pour cent* des sapeurs-pompiers sont des _volontaires_. Selon la Fédération nationale, ils étaient plus de deux cent cinquante-six mille en deux mille vingt-quatre. Seulement dix-sept pour cent sont professionnels, et cinq pour cent militaires. Ensemble, ils ont réalisé *quatre virgule sept millions* d'interventions. Et vingt-trois pour cent des pompiers civils sont des _femmes_. Abonne-toi pour plus de tips. Et la prochaine fois que tu entends une sirène, souviens-toi :",
+ "source_nom": "Fédération nationale des sapeurs-pompiers de France",
+ "source_url": "https://www.pompiers.fr/pompiers/nous-connaitre/chiffres-cles",
+ "preuves": [
+  "78% sapeurs-pompiers volontaires",
+  "4,7 millions d'interventions",
+  "23 % de femmes"
+ ],
+ "legende": "En France, 78 % des sapeurs-pompiers sont des volontaires 🚒\n17 % de professionnels, 5 % de militaires, et 4,7 millions d'interventions en 2024 (FNSPF).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#pompiers #métier #volontariat #france #lesaviezvous",
+ "hero": {
+  "picto": "bouclier"
+ },
+ "accessoires": [
+  {"phrase": 0, "quand": "métier", "fin": 1, "picto": "personne", "cote": "gauche"}
+ ],
+ "cartes": [
+  {"type": "jauge", "phrase": 1, "quand": "volontaires", "valeur": "78 %", "texte": "VOLONTAIRES"},
+  {"type": "comparaison", "phrase": 3, "gauche": {"picto": "groupe", "label": "17 % PROS", "couleur": "blanc"}, "droite": {"picto": "bouclier", "label": "5 % MILITAIRES", "couleur": "blanc"}},
+  {"type": "chiffre", "phrase": 4, "valeur": "4,7 M", "compteur": true, "texte": "INTERVENTIONS EN 2024", "couleur": "rouge"}
+ ]
+}

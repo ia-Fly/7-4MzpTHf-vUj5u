@@ -1,0 +1,33 @@
+{
+ "id": "pas-d-ecran-avant-3-ans",
+ "categorie": "famille",
+ "theme": "ENFANTS",
+ "titre": "Pas d'écran avant 3 ans",
+ "script": "Avant trois ans, la tablette n'est *pas* une nounou. Santé.fr déconseille de mettre ton enfant devant un écran avant l'âge de *trois ans*. Télé, tablette, smartphone : il s'habitue vite à rester devant sans *bouger* ni *jouer*. Or bouger et jouer, ce sont les meilleures façons de favoriser son _développement_. De trois à cinq ans, on limite à *moins d'une heure* par jour. Le réflexe : remplace l'écran par du _jeu_ avec lui. Abonne-toi pour plus de tips. Et la prochaine fois que tu lui tends ton téléphone pour avoir la paix, souviens-toi :",
+ "source_nom": "Santé.fr (ministère de la Santé)",
+ "source_url": "https://www.sante.fr/les-recommandations-pour-les-enfants-jusqua-5-ans",
+ "preuves": [
+  "devant un écran (télévision, tablette, smartphone) avant l'âge de 3 ans",
+  "meilleures façons de favoriser son développement",
+  "limiter l'exposition aux écrans à moins d'1h/jour"
+ ],
+ "legende": "Pas d'écran avant 3 ans 📵\nL'enfant s'habitue à rester devant sans bouger ni jouer, alors que c'est ce qui l'aide à se développer.\nDe 3 à 5 ans : moins d'1 h par jour (Santé.fr).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#parents #enfants #écrans #famille #lesaviezvous",
+ "hero": {
+  "picto": "ecran"
+ },
+ "hud": {
+  "label": "ÉCRAN",
+  "etats": [
+   {"phrase": 0, "niveau": 4, "texte": "TROP TÔT", "couleur": "rouge"},
+   {"phrase": 5, "niveau": 1, "texte": "JEU", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 2, "quand": "smartphone", "fin": 2, "picto": "telephone", "cote": "gauche", "barre": true}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 1, "titre": "SANTÉ.FR", "coin": "FR", "picto": "ecran", "texte": "PAS D'ÉCRAN", "tampon": "AVANT 3 ANS"},
+  {"type": "chiffre", "phrase": 4, "valeur": "1 h", "compteur": true, "texte": "MAX/JOUR DE 3 À 5 ANS", "couleur": "rouge"},
+  {"type": "conseil", "phrase": 5, "quand": "jeu", "picto": "groupe", "texte": "JOUE AVEC LUI", "couleur": "menthe"}
+ ]
+}

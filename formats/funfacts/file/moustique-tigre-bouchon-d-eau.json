@@ -1,0 +1,33 @@
+{
+ "id": "moustique-tigre-bouchon-d-eau",
+ "categorie": "probleme",
+ "theme": "MOUSTIQUE",
+ "titre": "Un bouchon d'eau suffit au moustique tigre",
+ "script": "Le moustique tigre n'a besoin que d'un *bouchon d'eau* pour pondre. L'Agence régionale de santé Centre-Val de Loire le confirme : les femelles privilégient les *petites quantités* d'eau. Et elles pondent jusqu'à *deux cents œufs* tous les quinze jours. Coupelles, jouets, gouttières, bâches : tout ce qui retient la pluie devient une nurserie. Le réflexe : _vide_ ces petits réservoirs une fois par semaine. Astuce : mets du _sable_ dans tes soucoupes, la plante garde son eau mais le moustique ne peut plus pondre. Abonne-toi pour plus de tips. Et la prochaine fois que tu arroses tes plantes, souviens-toi :",
+ "source_nom": "ARS Centre-Val de Loire",
+ "source_url": "https://www.centre-val-de-loire.ars.sante.fr/moustique-tigre-aedes-albopictus-et-lutte-anti-vectorielle-2",
+ "preuves": [
+  "l'équivalent d'un bouchon d'eau peut leur suffire",
+  "200 œufs tous les 15 jours",
+  "mettre du sable dans les soucoupes"
+ ],
+ "legende": "Un simple bouchon d'eau peut suffire au moustique tigre pour pondre 🦟\nJusqu'à 200 œufs tous les 15 jours. Vide les coupelles une fois par semaine, ou mets-y du sable (ARS).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#moustiquetigre #jardin #maison #astuce #lesaviezvous",
+ "hero": {
+  "picto": "goutte"
+ },
+ "hud": {
+  "label": "PONTE",
+  "etats": [
+   {"phrase": 0, "niveau": 4, "texte": "POSSIBLE", "couleur": "rouge"},
+   {"phrase": 4, "niveau": 1, "texte": "BLOQUÉE", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 3, "quand": "pluie", "fin": 3, "picto": "maison", "cote": "gauche"}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 1, "titre": "ARS", "coin": "FR", "picto": "goutte", "texte": "PETITES QUANTITÉS", "tampon": "D'EAU"},
+  {"type": "chiffre", "phrase": 2, "quand": "deux", "valeur": "200", "compteur": true, "texte": "ŒUFS / 15 JOURS", "couleur": "rouge"},
+  {"type": "conseil", "phrase": 4, "quand": "vide", "picto": "calendrier", "texte": "VIDE 1 FOIS/SEMAINE", "couleur": "menthe"}
+ ]
+}

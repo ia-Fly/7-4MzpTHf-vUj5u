@@ -1,0 +1,33 @@
+{
+ "id": "tique-retirer-avant-24-heures",
+ "categorie": "probleme",
+ "theme": "TIQUES",
+ "titre": "Une tique se retire en moins de 24 heures",
+ "script": "Une tique sur ta peau, chaque heure compte. Selon l'Assurance maladie, la retirer moins de _douze à vingt-quatre heures_ après la piqûre empêche la transmission de la bactérie de *Lyme*. N'applique *aucun produit*, ni éther, ni autre chose. Utilise un _tire-tique_, vendu en pharmacie. Glisse le crochet sous la tique, au ras de la peau, puis tourne doucement, comme pour _dévisser_. Ensuite, surveille la zone pendant *un mois*. Abonne-toi pour plus de tips. Et la prochaine fois que tu rentres d'une balade en forêt, souviens-toi :",
+ "source_nom": "ameli.fr (Assurance maladie)",
+ "source_url": "https://www.ameli.fr/assure/sante/urgence/morsures-griffures-piqures/morsure-tique-maladie-de-lyme-que-faire",
+ "preuves": [
+  "Retirer la tique moins de 12 à 24 heures après la morsure",
+  "n'appliquez aucun produit",
+  "mouvement de traction-rotation"
+ ],
+ "legende": "Une tique retirée moins de 12 à 24 h après la piqûre, c'est la transmission de la bactérie de Lyme empêchée 🌲\nAucun produit, un tire-tique, un mouvement de rotation, puis surveillance 1 mois (Assurance maladie).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#santé #randonnée #nature #astuce #lesaviezvous",
+ "hero": {
+  "picto": "loupe"
+ },
+ "hud": {
+  "label": "RISQUE",
+  "etats": [
+   {"phrase": 0, "niveau": 4, "texte": "TIQUE", "couleur": "rouge"},
+   {"phrase": 4, "niveau": 1, "texte": "RETIRÉE", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 0, "quand": "heure", "fin": 1, "picto": "horloge", "cote": "gauche"}
+ ],
+ "cartes": [
+  {"type": "chiffre", "phrase": 1, "quand": "vingt", "valeur": "24 h", "compteur": true, "titre": "ASSURANCE MALADIE", "texte": "POUR LA RETIRER", "couleur": "rouge"},
+  {"type": "conseil", "phrase": 3, "picto": "check", "texte": "TIRE-TIQUE", "couleur": "menthe"},
+  {"type": "bulle", "phrase": 5, "picto": "calendrier", "texte": "SURVEILLE 1 MOIS", "couleur": "blanc"}
+ ]
+}

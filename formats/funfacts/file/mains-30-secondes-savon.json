@@ -1,0 +1,33 @@
+{
+ "id": "mains-30-secondes-savon",
+ "categorie": "quotidien",
+ "theme": "HYGIÈNE",
+ "titre": "Se laver les mains, c'est 30 secondes au savon",
+ "script": "Te passer les mains sous l'eau, ça ne suffit *pas*. C'est le savon qui capture les saletés et les retire de ta peau. Santé.fr recommande de frotter pendant _trente secondes_, avec de l'eau et du savon. Frotte les _ongles_, le bout des doigts, la paume, le dos des mains et les poignets. Puis rince, et sèche avec une serviette _propre_ ou à l'air libre. Ce lavage aide à prévenir la transmission des *virus de l'hiver*. Sans eau, une solution hydroalcoolique marche aussi. Abonne-toi pour plus de tips. Et la prochaine fois que tu te rinces vite fait, souviens-toi :",
+ "source_nom": "Santé.fr (ministère de la Santé)",
+ "source_url": "https://www.sante.fr/gestes-barrieres/se-passer-les-mains-sous-leau-cela-suffit-se-proteger",
+ "preuves": [
+  "pendant 30 secondes",
+  "en frottant les ongles",
+  "prévenir la transmission de TOUS les virus de l'hiver"
+ ],
+ "legende": "Se passer les mains sous l'eau ne suffit pas 🧼\nEau + savon pendant 30 secondes : ongles, bout des doigts, paume, dos des mains, poignets (Santé.fr).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#hygiène #santé #hiver #astuce #lesaviezvous",
+ "hero": {
+  "picto": "goutte"
+ },
+ "hud": {
+  "label": "PROPRETÉ",
+  "etats": [
+   {"phrase": 0, "niveau": 1, "texte": "INSUFFISANT", "couleur": "rouge"},
+   {"phrase": 2, "niveau": 5, "texte": "PROPRE", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 6, "quand": "hydroalcoolique", "fin": 6, "picto": "flacon", "cote": "droite"}
+ ],
+ "cartes": [
+  {"type": "comparaison", "phrase": 0, "quand": "eau", "gauche": {"picto": "goutte", "label": "EAU SEULE", "couleur": "rouge"}, "droite": {"picto": "check", "label": "EAU + SAVON", "couleur": "menthe"}},
+  {"type": "chiffre", "phrase": 2, "quand": "trente", "valeur": "30 s", "compteur": true, "titre": "SANTÉ.FR", "texte": "AU SAVON", "couleur": "menthe"},
+  {"type": "conseil", "phrase": 3, "quand": "ongles", "picto": "check", "texte": "ONGLES + POIGNETS", "couleur": "menthe"}
+ ]
+}

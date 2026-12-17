@@ -1,0 +1,26 @@
+{
+ "id": "point-vert-pas-recyclable",
+ "categorie": "objet",
+ "theme": "LOGO",
+ "titre": "Le point vert ne veut pas dire recyclable",
+ "script": "Ce petit logo rond à flèches sur tes emballages ne veut *pas* dire recyclable. C'est le *point vert*, et contrairement à une idée répandue, il ne garantit rien sur le tri. L'Institut national de la consommation l'explique : il signifie seulement que le fabricant verse une *cotisation* à un organisme de recyclage. Pour trier ton emballage, il ne t'aide donc *pas*. Cherche plutôt le logo _Triman_ et ses consignes de tri. Dans le doute, vérifie sur l'appli _Guide du tri_. Abonne-toi pour plus de tips. Et la prochaine fois que tu hésites devant ta poubelle jaune, souviens-toi :",
+ "source_nom": "INC (Institut national de la consommation)",
+ "source_url": "https://www.inc-conso.fr/content/tri-des-emballages-plastiques-que-signifient-tous-ces-logos",
+ "preuves": [
+  "le logo point vert ne signifie pas que l'emballage soit recyclable",
+  "verse une cotisation à un organisme de recyclage",
+  "logo Triman"
+ ],
+ "legende": "Le point vert ne veut pas dire que l'emballage est recyclable ♻️\nIl signifie seulement que le fabricant verse une cotisation à un organisme de recyclage (INC).\nRegarde plutôt le logo Triman et ses consignes.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#recyclage #tri #écologie #astuce #lesaviezvous",
+ "hero": {
+  "picto": "loupe"
+ },
+ "accessoires": [
+  {"phrase": 2, "quand": "cotisation", "fin": 2, "picto": "euro", "cote": "droite"}
+ ],
+ "cartes": [
+  {"type": "bulle", "phrase": 1, "quand": "idée", "picto": "alerte", "texte": "IDÉE REÇUE", "couleur": "rouge"},
+  {"type": "etude", "phrase": 2, "titre": "INC", "coin": "FR", "picto": "document", "texte": "POINT VERT", "tampon": "≠ RECYCLABLE"},
+  {"type": "conseil", "phrase": 4, "quand": "Triman", "picto": "check", "texte": "CHERCHE LE TRIMAN", "couleur": "menthe"}
+ ]
+}

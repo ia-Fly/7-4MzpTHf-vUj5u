@@ -1,0 +1,33 @@
+{
+ "id": "aerer-10-minutes-par-jour",
+ "categorie": "quotidien",
+ "theme": "MAISON",
+ "titre": "Aérer 10 minutes par jour, même en hiver",
+ "script": "Même en plein hiver, tu dois ouvrir tes fenêtres chaque jour. Santé publique France recommande d'aérer ton logement au moins _dix minutes_ par jour, hiver comme été. L'aération fait baisser l'*humidité*, apporte de l'oxygène et évacue les *polluants*. Aère aussi quand tu _cuisines_, quand tu fais le ménage, quand tu bricoles, et après ta douche. Et ne bouche *jamais* les entrées d'air de ta ventilation. Le réflexe : fenêtres ouvertes _dix minutes_, tous les jours. Abonne-toi pour plus de tips. Et la prochaine fois que tu as froid et que tu hésites, souviens-toi :",
+ "source_nom": "Santé publique France",
+ "source_url": "https://inpes.santepubliquefrance.fr/air-et-environnements-interieurs/comment-peut-reduire-les-polluants-de-lair-interieur",
+ "preuves": [
+  "aérer son logement au moins 10 minutes par jour, hiver comme été",
+  "baisser le taux d'humidité",
+  "n'obstruant jamais les entrées et sorties d'air"
+ ],
+ "legende": "Aérer son logement au moins 10 minutes par jour, hiver comme été 🪟\nÇa fait baisser l'humidité, apporte de l'oxygène et évacue les polluants (Santé publique France).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#maison #santé #airintérieur #hiver #lesaviezvous",
+ "hero": {
+  "picto": "maison"
+ },
+ "hud": {
+  "label": "AIR",
+  "etats": [
+   {"phrase": 0, "niveau": 2, "texte": "CONFINÉ", "couleur": "rouge"},
+   {"phrase": 5, "niveau": 5, "texte": "RENOUVELÉ", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 3, "quand": "cuisines", "fin": 3, "picto": "assiette", "cote": "gauche"}
+ ],
+ "cartes": [
+  {"type": "chiffre", "phrase": 1, "quand": "dix", "valeur": "10 min", "compteur": true, "titre": "SANTÉ PUBLIQUE FRANCE", "texte": "PAR JOUR", "couleur": "menthe"},
+  {"type": "comparaison", "phrase": 2, "quand": "humidité", "gauche": {"picto": "goutte", "label": "HUMIDITÉ", "couleur": "rouge"}, "droite": {"picto": "alerte", "label": "POLLUANTS", "couleur": "rouge"}},
+  {"type": "conseil", "phrase": 5, "picto": "horloge", "texte": "AÈRE 10 MIN/JOUR", "couleur": "menthe"}
+ ]
+}
