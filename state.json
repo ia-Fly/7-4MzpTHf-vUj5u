@@ -352,6 +352,19 @@
       "url": "https://www.instagram.com/reel/DhGSiVCCMAs/",
       "media_id": "18383095147215493",
       "auto": true
+    },
+    {
+      "date": "2026-12-18",
+      "network": "instagram",
+      "id": "activite-150-minutes-semaine",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "10",
+      "duration_s": 29.4,
+      "time": "20:36 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhGhMPqCv_S/",
+      "media_id": "18107104835646703",
+      "auto": true
     }
   ],
   "votes": {
@@ -929,13 +942,6 @@
   "funfacts_auto": {
     "par_jour": 5,
     "pret": [
-      {
-        "id": "activite-150-minutes-semaine",
-        "ep": "10",
-        "categorie": "quotidien",
-        "duree_s": 29.4,
-        "pret_le": "2026-12-18T10:51:06+01:00"
-      },
       {
         "id": "distance-securite-2-secondes",
         "ep": "11",
