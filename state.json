@@ -962,6 +962,13 @@
         "categorie": "probleme",
         "duree_s": 29.9,
         "pret_le": "2026-12-18T12:25:52+01:00"
+      },
+      {
+        "id": "aide-domicile-accidents",
+        "ep": "14",
+        "categorie": "metiers",
+        "duree_s": 37.2,
+        "pret_le": "2026-12-18T20:44:36+01:00"
       }
     ],
     "echecs": [

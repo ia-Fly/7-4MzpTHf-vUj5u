@@ -18,17 +18,66 @@
  "hud": {
   "label": "RISQUE",
   "etats": [
-   {"phrase": 0, "niveau": 2, "texte": "CACHÉ", "couleur": "blanc"},
-   {"phrase": 2, "niveau": 5, "texte": "ÉLEVÉ", "couleur": "rouge"},
-   {"phrase": 6, "niveau": 2, "texte": "RÉDUIT", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 2,
+    "texte": "CACHÉ",
+    "couleur": "blanc"
+   },
+   {
+    "phrase": 2,
+    "niveau": 5,
+    "texte": "ÉLEVÉ",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 6,
+    "niveau": 2,
+    "texte": "RÉDUIT",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 1, "fin": 1, "picto": "maison", "cote": "droite"}
+  {
+   "phrase": 1,
+   "fin": 1,
+   "picto": "maison",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "etude", "phrase": 2, "titre": "INRS", "coin": "2021", "picto": "document", "texte": "ACCIDENTS/1000", "tampon": "97,7"},
-  {"type": "comparaison", "phrase": 3, "gauche": {"picto": "personne", "label": "AIDE : 97,7", "couleur": "rouge"}, "droite": {"picto": "groupe", "label": "MOYENNE : 31", "couleur": "blanc"}},
-  {"type": "conseil", "phrase": 6, "quand": "aides", "picto": "muscle", "texte": "AIDES TECHNIQUES", "couleur": "menthe"}
- ]
+  {
+   "type": "etude",
+   "phrase": 2,
+   "titre": "INRS",
+   "coin": "2021",
+   "picto": "document",
+   "texte": "ACCIDENTS/1000",
+   "tampon": "97,7"
+  },
+  {
+   "type": "comparaison",
+   "phrase": 3,
+   "gauche": {
+    "picto": "personne",
+    "label": "AIDE : 97,7",
+    "couleur": "rouge"
+   },
+   "droite": {
+    "picto": "groupe",
+    "label": "MOYENNE : 31",
+    "couleur": "blanc"
+   }
+  },
+  {
+   "type": "conseil",
+   "phrase": 6,
+   "quand": "aides",
+   "picto": "muscle",
+   "texte": "AIDES TECHNIQUES",
+   "couleur": "menthe"
+  }
+ ],
+ "num": 14
 }
