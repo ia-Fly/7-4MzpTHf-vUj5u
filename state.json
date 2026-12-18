@@ -922,6 +922,13 @@
         "categorie": "objet",
         "duree_s": 28.4,
         "pret_le": "2026-12-18T10:19:55+01:00"
+      },
+      {
+        "id": "activite-150-minutes-semaine",
+        "ep": "10",
+        "categorie": "quotidien",
+        "duree_s": 29.4,
+        "pret_le": "2026-12-18T10:51:06+01:00"
       }
     ]
   }

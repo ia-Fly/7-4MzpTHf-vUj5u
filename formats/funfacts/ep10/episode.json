@@ -12,20 +12,62 @@
   "risque de décès majoré de 20 % à 30 %"
  ],
  "legende": "L'OMS recommande au moins 150 minutes d'activité modérée par semaine 🏃\n31 % des adultes dans le monde (1,8 milliard) n'y arrivent pas.\nEt le manque d'activité augmente le risque de décès de 20 à 30 %.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#santé #sport #activitéphysique #bienêtre #lesaviezvous",
- "hero": {"picto": "personne"},
+ "hero": {
+  "picto": "personne"
+ },
  "hud": {
   "label": "ACTIVITÉ",
   "etats": [
-   {"phrase": 0, "niveau": 1, "texte": "INSUFFISANTE", "couleur": "rouge"},
-   {"phrase": 5, "niveau": 5, "texte": "OBJECTIF", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 1,
+    "texte": "INSUFFISANTE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 5,
+    "niveau": 5,
+    "texte": "OBJECTIF",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 4, "quand": "décès", "fin": 4, "picto": "coeur", "cote": "gauche", "couleur": "rouge"}
+  {
+   "phrase": 4,
+   "quand": "décès",
+   "fin": 4,
+   "picto": "coeur",
+   "cote": "gauche",
+   "couleur": "rouge"
+  }
  ],
  "cartes": [
-  {"type": "chiffre", "phrase": 1, "quand": "cent cinquante", "valeur": "150 min", "compteur": true, "titre": "OMS", "texte": "PAR SEMAINE", "couleur": "menthe"},
-  {"type": "jauge", "phrase": 2, "quand": "trente et un", "valeur": "31 %", "texte": "DES ADULTES INACTIFS"},
-  {"type": "conseil", "phrase": 5, "quand": "trente minutes", "picto": "muscle", "texte": "30 MIN × 5 JOURS", "couleur": "menthe"}
- ]
+  {
+   "type": "chiffre",
+   "phrase": 1,
+   "quand": "cent cinquante",
+   "valeur": "150 min",
+   "compteur": true,
+   "titre": "OMS",
+   "texte": "PAR SEMAINE",
+   "couleur": "menthe"
+  },
+  {
+   "type": "jauge",
+   "phrase": 2,
+   "quand": "trente et un",
+   "valeur": "31 %",
+   "texte": "DES ADULTES INACTIFS"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "trente minutes",
+   "picto": "muscle",
+   "texte": "30 MIN × 5 JOURS",
+   "couleur": "menthe"
+  }
+ ],
+ "num": 10
 }
