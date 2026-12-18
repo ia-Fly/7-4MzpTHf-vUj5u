@@ -122,7 +122,7 @@ def run(dry):
         st.update(etat="en_cours", mot=k, le=dt.datetime.now().isoformat(timespec="seconds")); st["essais"] += 1
         write(SUIVI, S)                                             # noté AVANT l'envoi : jamais de doublon après une coupure
         try:
-            call("POST", f"{env['FB_PAGE_ID']}/messages", page_tok, body={"recipient": {"comment_id": c["id"]}, "message": {"text": conf["message"]}})
+            call("POST", f"{env['IG_USER_ID']}/messages", page_tok, body={"recipient": {"comment_id": c["id"]}, "message": {"text": conf["message"]}})
         except ApiError as e:                                       # refus net de Meta : rien n'est parti, on peut réessayer
             bloque = e.code in (3, 4, 10, 17, 32, 190, 200, 230, 613)  # droits, jeton ou quota : problème global, pas ce commentaire
             if bloque: st["essais"] -= 1
