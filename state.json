@@ -1,916 +1,920 @@
 {
- "updated": "2026-11-21",
- "accounts": {
-  "instagram": "situation.douteuse",
-  "tiktok": "situation.douteus",
-  "metricool_brand": 7631727,
-  "timezone": "Europe/Paris",
-  "vidiq_ig_platformAccountId": "29070592985935595"
- },
- "schedule": {
-  "post_time": "19:00",
-  "language": "fr",
-  "cadence": "1 vidéo tous les 2 jours (jours impairs du mois), consigne de Matis du 05/11/2026",
-  "routine_time": "13:37 à Paris (jours impairs), épisode publié le soir même à 19:00 (Paris)",
-  "stats_time": "22:32 (jours pairs)",
-  "relaunched": "2026-11-05",
-  "relaunch_note": "Matis, 05/11 à 23:27 : publier le pilote tout de suite, puis une vidéo ElevenLabs tous les 2 jours.",
-  "routine_task": "trig_016wh2VWu5o5FXNrBXgUH9Wo",
-  "stats_task_note": "Tâche de stats toujours en pause (demande du 04/11, pas redemandée). Elle ne repart que si Matis le demande. Son texte dit encore « 19 h » : la modification a été refusée par le contrôle automatique le 05/11, à corriger à la relance.",
-  "post_timezone": "Europe/Paris",
-  "post_time_note": "Matis, 09/11/2026 : retour au français et à 19:00 (Paris) pour viser le public français ; l'heure de Washington (05/11) est abandonnée. tools/post_time.py lit cette heure.",
-  "decision_0911": "Matis, 09/11/2026 : tout en français, une seule série suivie (BLACK-OUT, fiction à choix « survie chez toi »), 1 épisode tous les 2 jours à 19:00. THE OFFER (anglais) ne part pas.",
-  "decision_1111": "Matis, 11/11/2026 : BLACK-OUT abandonné (nuit 1 jamais publiée). Série unique FROMAGISTAN (format toon, formats/toon/README.md), un épisode tous les 2 jours à 19:00 (Paris), en français. Pas de validation préalable demandée.",
-  "post_window": [
-   "18:00",
-   "20:00"
-  ],
-  "post_window_note": "Matis, 28/11/2026 : ne plus publier à 19:00 pile mais à une heure aléatoire entre 18:00 et 20:00 (Paris). tools/post_time.py tire la minute ; post_time reste la valeur de repli."
- },
- "counters": {
-  "day": 0
- },
- "followers": [
-  {
-   "date": "2026-10-29",
-   "instagram": 4,
-   "tiktok": 0
+  "updated": "2026-11-21",
+  "accounts": {
+    "instagram": "situation.douteuse",
+    "tiktok": "situation.douteus",
+    "metricool_brand": 7631727,
+    "timezone": "Europe/Paris",
+    "vidiq_ig_platformAccountId": "29070592985935595"
   },
-  {
-   "date": "2026-10-30",
-   "instagram": 5,
-   "tiktok": 0
-  },
-  {
-   "date": "2026-10-31",
-   "instagram": 5,
-   "tiktok": 0
-  },
-  {
-   "date": "2026-11-01",
-   "instagram": 6,
-   "tiktok": 0
-  },
-  {
-   "date": "2026-11-07",
-   "instagram": 6,
-   "tiktok": 2
-  },
-  {
-   "date": "2026-11-17",
-   "instagram": 41,
-   "tiktok": 10,
-   "source": "vidIQ followersCount (IG) ; TikTok = Metricool TKEV07, dernière valeur (14/11)"
-  },
-  {
-   "date": "2026-11-19",
-   "instagram": 41,
-   "tiktok": 12,
-   "source": "vidIQ followersCount (IG) ; TikTok Metricool TKEV07 (dernière valeur, 16/11)"
-  },
-  {
-   "date": "2026-11-21",
-   "instagram": 42,
-   "tiktok": 13,
-   "source": "vidIQ followersCount (IG) ; TikTok Metricool TKEV07 (dernière valeur, 19/11)"
-  }
- ],
- "queue": [],
- "history": [
-  {
-   "date": "2026-10-25",
-   "network": "instagram",
-   "id": "le-zero-p1-fr",
-   "format": "fruit-drama",
-   "url": "https://www.instagram.com/reel/De603tLlLfq/"
-  },
-  {
-   "date": "2026-10-25",
-   "network": "instagram",
-   "id": "omerta-ep1-fr",
-   "format": "omerta",
-   "url": "https://www.instagram.com/reel/De7Tsq9D2cj/"
-  },
-  {
-   "date": "2026-10-29",
-   "network": "instagram",
-   "id": "omerta-ep2-en",
-   "format": "omerta",
-   "metricool_id": 409847672
-  },
-  {
-   "date": "2026-10-29",
-   "network": "tiktok",
-   "id": "omerta-ep1-en",
-   "format": "omerta",
-   "metricool_id": 409848140
-  },
-  {
-   "date": "2026-10-30",
-   "network": "instagram",
-   "id": "omerta-ep3-en",
-   "format": "omerta",
-   "project": "A",
-   "duration_s": 25.9,
-   "choice_at_s": 19.1,
-   "metricool_id": 411203025
-  },
-  {
-   "date": "2026-10-30",
-   "network": "tiktok",
-   "id": "omerta-ep2-en",
-   "format": "omerta",
-   "project": "A",
-   "metricool_id": 411196660
-  },
-  {
-   "date": "2026-10-31",
-   "network": "instagram",
-   "id": "fusion-planets-s10",
-   "format": "fusion",
-   "theme": "planets",
-   "seed": 10,
-   "project": "B",
-   "metricool_id": 412121916
-  },
-  {
-   "date": "2026-10-31",
-   "network": "tiktok",
-   "id": "fusion-planets-s10",
-   "format": "fusion",
-   "theme": "planets",
-   "seed": 10,
-   "project": "B",
-   "metricool_id": 412121926
-  },
-  {
-   "date": "2026-11-01",
-   "network": "instagram",
-   "id": "escape-s1123",
-   "format": "escape",
-   "seed": 1123,
-   "project": "C",
-   "duration_s": 34,
-   "metricool_id": 412881485
-  },
-  {
-   "date": "2026-11-01",
-   "network": "tiktok",
-   "id": "escape-s1123",
-   "format": "escape",
-   "seed": 1123,
-   "project": "C",
-   "duration_s": 34,
-   "metricool_id": 412881496
-  },
-  {
-   "date": "2026-11-05",
-   "network": "instagram",
-   "id": "caller-id-ep1",
-   "format": "cine",
-   "project": "B",
-   "duration_s": 34,
-   "metricool_id": 418308917,
-   "time": "23:40",
-   "url": "https://www.instagram.com/reel/DfYIMNglJ9W/"
-  },
-  {
-   "date": "2026-11-05",
-   "network": "tiktok",
-   "id": "caller-id-ep1",
-   "format": "cine",
-   "project": "B",
-   "duration_s": 34,
-   "metricool_id": 418308935,
-   "time": "23:40",
-   "url": "https://www.tiktok.com/@situation.douteus/video/7704821104392654113"
-  },
-  {
-   "date": "2026-11-07",
-   "network": "instagram",
-   "id": "night-dispatch-ep1",
-   "format": "cine",
-   "project": "C",
-   "duration_s": 36.6,
-   "choice_at_s": 29.9,
-   "credits": 6668,
-   "flow": "7YBtYvTDRYofL32t5y2R",
-   "metricool_id": 419919047,
-   "time": "20:00 America/New_York (02:00 Paris le 08/11)"
-  },
-  {
-   "date": "2026-11-07",
-   "network": "tiktok",
-   "id": "night-dispatch-ep1",
-   "format": "cine",
-   "project": "C",
-   "duration_s": 36.6,
-   "choice_at_s": 29.9,
-   "credits": 6668,
-   "flow": "7YBtYvTDRYofL32t5y2R",
-   "metricool_id": 419919061,
-   "time": "20:00 America/New_York (02:00 Paris le 08/11)"
-  },
-  {
-   "date": "2026-11-13",
-   "network": "instagram",
-   "id": "fromagistan-ep1",
-   "format": "toon",
-   "series": "FROMAGISTAN",
-   "credits": 1933,
-   "flow": "lVEnH7dvj0Qcr2g2eiaE",
-   "metricool": 425321334,
-   "time": "19:00 Europe/Paris",
-   "note": "v2 du 12/11 : dessins détaillés, plans serrés, effets intégrés"
-  },
-  {
-   "date": "2026-11-13",
-   "network": "tiktok",
-   "id": "fromagistan-ep1",
-   "format": "toon",
-   "series": "FROMAGISTAN",
-   "credits": 1933,
-   "flow": "lVEnH7dvj0Qcr2g2eiaE",
-   "metricool": 425321343,
-   "time": "19:00 Europe/Paris",
-   "note": "v2 du 12/11 : dessins détaillés, plans serrés, effets intégrés"
-  },
-  {
-   "date": "2026-11-15",
-   "network": "instagram",
-   "id": "fromagistan-ep2",
-   "format": "toon-elevenlabs",
-   "series": "FROMAGISTAN",
-   "duration_s": 160.0,
-   "credits": 0,
-   "credits_note": "≈ 7 240 dépensés depuis le chat le 14/11 + 2 voix le 15/11",
-   "flow": "lVEnH7dvj0Qcr2g2eiaE",
-   "metricool": 429013306,
-   "time": "18:00 Europe/Paris (demande de Matis, 15/11)",
-   "note": "v4"
-  },
-  {
-   "date": "2026-11-15",
-   "network": "tiktok",
-   "id": "fromagistan-ep2",
-   "format": "toon-elevenlabs",
-   "series": "FROMAGISTAN",
-   "duration_s": 160.0,
-   "credits": 0,
-   "credits_note": "≈ 7 240 dépensés depuis le chat le 14/11 + 2 voix le 15/11",
-   "flow": "lVEnH7dvj0Qcr2g2eiaE",
-   "metricool": 429013337,
-   "time": "18:00 Europe/Paris (demande de Matis, 15/11)",
-   "note": "v4"
-  },
-  {
-   "date": "2026-11-17",
-   "network": "instagram",
-   "id": "fromagistan-ep3",
-   "format": "toon-elevenlabs-1min",
-   "series": "FROMAGISTAN",
-   "duration_s": 69.4,
-   "credits": 2604,
-   "flow": "lVEnH7dvj0Qcr2g2eiaE",
-   "metricool": 431412982,
-   "time": "19:00 Europe/Paris",
-   "url": "https://www.instagram.com/reel/Df2iaFtCv3W/"
-  },
-  {
-   "date": "2026-11-17",
-   "network": "tiktok",
-   "id": "fromagistan-ep3",
-   "format": "toon-elevenlabs-1min",
-   "series": "FROMAGISTAN",
-   "duration_s": 69.4,
-   "credits": 2604,
-   "flow": "lVEnH7dvj0Qcr2g2eiaE",
-   "metricool": 431413017,
-   "time": "19:00 Europe/Paris",
-   "url": "https://www.tiktok.com/@situation.douteus/video/7709203678690872609"
-  },
-  {
-   "date": "2026-11-18",
-   "network": "instagram",
-   "id": "fromagistan-special-cave",
-   "format": "toon-elevenlabs",
-   "series": "FROMAGISTAN",
-   "duration_s": 44,
-   "credits": 4700,
-   "flow": "lVEnH7dvj0Qcr2g2eiaE",
-   "metricool": 432803290,
-   "time": "17:00 Europe/Paris",
-   "url": "https://www.instagram.com/reel/Df45oZ_EUl2/",
-   "note": "fait dans le chat (demande de Matis)"
-  },
-  {
-   "date": "2026-11-18",
-   "network": "tiktok",
-   "id": "fromagistan-special-cave",
-   "format": "toon-elevenlabs",
-   "series": "FROMAGISTAN",
-   "duration_s": 44,
-   "credits": 4700,
-   "flow": "lVEnH7dvj0Qcr2g2eiaE",
-   "metricool": 432803354,
-   "time": "17:00 Europe/Paris",
-   "url": "https://www.tiktok.com/@situation.douteus/video/7709544223560731936"
-  },
-  {
-   "date": "2026-11-21",
-   "network": "instagram",
-   "id": "fromagistan-ep4",
-   "format": "toon-elevenlabs-anti-decrochage",
-   "series": "FROMAGISTAN",
-   "duration_s": 48.9,
-   "credits": 2175,
-   "flow": "x6xdsbzCDw113q2iTovj (compte ElevenLabs gratuit)",
-   "metricool": 436651473,
-   "time": "19:00 Europe/Paris"
-  },
-  {
-   "date": "2026-11-21",
-   "network": "tiktok",
-   "id": "fromagistan-ep4",
-   "format": "toon-elevenlabs-anti-decrochage",
-   "series": "FROMAGISTAN",
-   "duration_s": 48.9,
-   "credits": 2175,
-   "flow": "x6xdsbzCDw113q2iTovj (compte ElevenLabs gratuit)",
-   "metricool": 436651491,
-   "time": "19:00 Europe/Paris"
-  }
- ],
- "votes": {
-  "omerta_ep1": {
-   "options": [
-    "SIT",
-    "RUN"
-   ],
-   "result": "SIT",
-   "source": "Matis, votes Instagram de l'ép. 1 FR"
-  },
-  "omerta_ep2": {
-   "options": [
-    "DRINK",
-    "CONFESS"
-   ],
-   "result": "DRINK",
-   "source": "Matis, 29/10/2026"
-  },
-  "omerta_ep3": {
-   "options": [
-    "OPEN",
-    "DELIVER"
-   ],
-   "result": "DELIVER",
-   "how": "Matis lit les commentaires (Instagram + TikTok) et donne le résultat ; sans résultat, pas d'épisode 4.",
-   "source": "Matis, 31/10/2026 (commentaires de l'ép. 3)",
-   "note": "L'épisode 4 passe au format CINE."
-  },
-  "caller_id_ep1": {
-   "options": [
-    "ANSWER",
-    "IGNORE"
-   ],
-   "result": null,
-   "how": "Matis lit les commentaires (Instagram + TikTok) et donne le résultat ; sans résultat, pas d'épisode 2."
-  },
-  "night_dispatch_ep1": {
-   "options": [
-    "SEND",
-    "STAY"
-   ],
-   "result": null,
-   "how": "Matis lit les commentaires (Instagram + TikTok) et donne le résultat ; sans résultat, pas d'épisode 2."
-  },
-  "blackout_n1": {
-   "options": [
-    "1 · OUVRIR",
-    "2 · DÉCROCHER"
-   ],
-   "result": null,
-   "how": "Matis lit les commentaires (Instagram + TikTok) et donne le résultat. Sans résultat noté au moment de produire la nuit 2 : version « deux chemins » de formats/cine/series/scripts.md, qui ne prétend rien sur le vote."
-  },
-  "fromagistan_ep1": {
-   "options": [
-    "1 · RÉPARER LE TOIT (400 écus)",
-    "2 · MARCHÉ AUX FROMAGES (150 écus)",
-    "3 · INVITER LA REINE (0 écu)"
-   ],
-   "result": "1 · RÉPARER LE TOIT",
-   "top_comment": null,
-   "how": "Capture d'écran de Matis, ou TikTok via vidiq_tiktok_video_comments. Jamais deviné.",
-   "detail": "Vote d'argent : comptable @esteban_gi19 30 % + Kets4eki 35 % pour le toit (65 %) contre justnaxt 35 % pour le marché ; loi citoyenne : inviter la Reine (@pancakemiam450, commentaire le plus liké, 4 likes)",
-   "source": "Matis, chat du 14/11/2026"
-  },
-  "fromagistan_ep2": {
-   "options": [
-    "1 · LA LOI DE KXPL (100 écus)",
-    "2 · MARCHÉ AUX FROMAGES (150 écus)",
-    "3 · MUR ANTI-GUIMAUVE (200 écus)"
-   ],
-   "result": "3 · MUR ANTI-GUIMAUVE",
-   "top_comment": "@esteban_gi19 et @justnaxt (2 likes chacun) : avance d'écus pour la loi de Kxpl ; écurie « First » + Kxpl ministre des commerces et des cultures",
-   "argent": true,
-   "regle": "vote d'argent : comptable @esteban_gi19 = 30 %",
-   "aussi": "condition de la Reine (likes + republications de l'ép. 2) ; écuries du Grand Prix (nom + couleur en commentaire) ; théories sur les meules et la cave",
-   "how": "Capture d'écran de Matis (Instagram) + TikTok via vidiq_tiktok_video_comments. Jamais deviné.",
-   "detail": "Vote d'argent. Instagram (capture de Matis, 17/11 9 h 17) : @esteban_gi19 (comptable, 30 %) = 3 ; @justnaxt = 3 ; @alice._.glt31 = 3 → 3 à 100 %. TikTok : 0 commentaire sur l'ép. 2 (profil public vidIQ, 17/11). Budget 310 + 32 = 342 ; mur −200 ; avance d'Esteban : loi de Kxpl −100 ; reste 42.",
-   "source": "Matis, capture du 17/11/2026 + vidiq_tiktok_profile_videos"
-  },
-  "fromagistan_ep3": {
-   "options": [
-    "1 · KXPL MINISTRE DES COMMERCES ET DES CULTURES (0 écu)",
-    "2 · MARCHÉ AUX FROMAGES (150 écus, coffre : 42)",
-    "3 · LA GARDE FOUILLE LA CAVE (30 écus)"
-   ],
-   "result": null,
-   "top_comment": null,
-   "argent": true,
-   "regle": "vote d'argent : comptable @esteban_gi19 = 30 %",
-   "how": "Capture de Matis (Instagram) + vidiq_tiktok_comment_list / vidiq_instagram_comment_list. Jamais deviné.",
-   "partial_capture_matis_18_11": "Capture Instagram de Matis (18/11 13:50) : @esteban_gi19 (1 like) vote 1 (Kxpl ministre des cultures) ET 3 (fouille de la cave) + postule directeur d'écurie, écurie « Rootshield » en bleu ; @justnaxt (1 like) vote 3 (la Garde fouille la cave).",
-   "note_21_11": "Seul @esteban_gi19 a voté (1 + 3) ; la fouille (3) a eu lieu dans le spécial ; le 1 (Kxpl ministre) est revoté à l'ép. 4."
-  },
-  "fromagistan_special_18_11": {
-   "type": "attaques",
-   "how": "Commentaires Instagram + TikTok du Reel spécial du 18/11 : PERSONNAGE + ATTAQUE. Les attaques les plus likées frappent à l'ép. 4 (vrais likes, jamais inventés).",
-   "result": "@justnaxt : Kxpl, Tempête des épices (2 likes, le plus liké) → attaque gagnante ; bonus @esteban_gi19 taxe sur le revenu (0 like), @nat_gbz Serment mortel (0 like)",
-   "note_19_11": "Commentaires non lus le 19/11 : crédits vidIQ épuisés (IG 4 commentaires, TikTok 1, d'après les compteurs). Attendre une capture de Matis.",
-   "source": "Matis, capture Instagram du 19/11 à 23:52 (consigne F de la tâche)",
-   "tiktok": "non lu (vidIQ : 0 crédit le 21/11)"
-  },
-  "fromagistan_ep4": {
-   "options": [
-    "1 · KXPL MINISTRE DES COMMERCES ET DES CULTURES (0 écu)",
-    "2 · MARCHÉ AUX FROMAGES (150 écus, coffre 84)",
-    "3 · PIÈGE À ESPION (30 écus)"
-   ],
-   "result": null,
-   "top_comment": null,
-   "argent": true,
-   "regle": "vote d'argent : comptable @esteban_gi19 = 30 %",
-   "how": "Capture de Matis (Instagram) + vidiq_*_comment_list si crédits (vidIQ se recharge le 25/11). Jamais deviné."
-  }
- },
- "themes_used": {
-  "fusion": [
-   {
-    "theme": "planets",
-    "seed": 10,
-    "date": "2026-10-29",
-    "status": "publié 31/10"
-   }
-  ],
-  "escape": [
-   {
-    "seed": 1123,
-    "date": "2026-10-31",
-    "status": "publié 01/11"
-   }
-  ],
-  "marble": [
-   {
-    "seed": 1139,
-    "date": "2026-11-01",
-    "status": "en file (02/11)",
-    "winner": "YELLOW"
-   }
-  ]
- },
- "seeds_used": [
-  10,
-  1123
- ],
- "projects": {
-  "rule": "Depuis le 11/11/2026 (Matis) : une seule série, FROMAGISTAN (projet G), format toon. Voir formats/toon/README.md.",
-  "start": "2026-11-05",
-  "cycle": 2,
-  "rotation": [
-   "G"
-  ],
-  "next": "G",
-  "omerta_pending": false,
-  "list": {
-   "A": {
-    "name": "Omertà",
-    "format": "cine",
-    "status": "archivée (anglais, 09/11/2026)",
-    "episodes": 3,
-    "episodes_ids": [
-     "omerta-ep1-en",
-     "omerta-ep2-en",
-     "omerta-ep3-en"
+  "schedule": {
+    "post_time": "19:00",
+    "language": "fr",
+    "cadence": "1 vidéo tous les 2 jours (jours impairs du mois), consigne de Matis du 05/11/2026",
+    "routine_time": "13:37 à Paris (jours impairs), épisode publié le soir même à 19:00 (Paris)",
+    "stats_time": "22:32 (jours pairs)",
+    "relaunched": "2026-11-05",
+    "relaunch_note": "Matis, 05/11 à 23:27 : publier le pilote tout de suite, puis une vidéo ElevenLabs tous les 2 jours.",
+    "routine_task": "trig_016wh2VWu5o5FXNrBXgUH9Wo",
+    "stats_task_note": "Tâche de stats toujours en pause (demande du 04/11, pas redemandée). Elle ne repart que si Matis le demande. Son texte dit encore « 19 h » : la modification a été refusée par le contrôle automatique le 05/11, à corriger à la relance.",
+    "post_timezone": "Europe/Paris",
+    "post_time_note": "Matis, 09/11/2026 : retour au français et à 19:00 (Paris) pour viser le public français ; l'heure de Washington (05/11) est abandonnée. tools/post_time.py lit cette heure.",
+    "decision_0911": "Matis, 09/11/2026 : tout en français, une seule série suivie (BLACK-OUT, fiction à choix « survie chez toi »), 1 épisode tous les 2 jours à 19:00. THE OFFER (anglais) ne part pas.",
+    "decision_1111": "Matis, 11/11/2026 : BLACK-OUT abandonné (nuit 1 jamais publiée). Série unique FROMAGISTAN (format toon, formats/toon/README.md), un épisode tous les 2 jours à 19:00 (Paris), en français. Pas de validation préalable demandée.",
+    "post_window": [
+      "18:00",
+      "20:00"
     ],
-    "stats": {
-     "ig_omerta-ep2-en": {
-      "views": 3140,
-      "watched_pct": 48.8,
-      "skip": 26.3,
-      "comments": 8,
-      "likes": 44,
-      "shares": 1
-     },
-     "tt_omerta-ep1-en": {
-      "views": 199,
-      "likes": 6,
-      "comments": 1,
-      "shares": 0
-     },
-     "ig_omerta-ep3-en": {
-      "views": 1653,
-      "watched_pct": 56.6,
-      "skip": 24.1,
-      "comments": 6,
-      "likes": 14,
-      "shares": 0,
-      "saves": 2,
-      "avg_watch_s": 14.1
-     }
-    },
-    "note": "Vote ép. 3 = DELIVER (Matis, 31/10). Ép. 4 à produire au format CINE : tu livres l'enveloppe. TikTok a un épisode de retard : l'ép. 3 de l'ancien style n'y sera pas publié, l'ép. 4 commence par un rappel de 2 s."
-   },
-   "B": {
-    "name": "CALLER ID",
-    "format": "cine",
-    "status": "archivée (anglais, 09/11/2026)",
-    "episodes": 1,
-    "stats": {
-     "ig_caller-id-ep1": {
-      "views": 112,
-      "watched_pct": 23.5,
-      "skip": 68.6,
-      "comments": 1,
-      "likes": 1,
-      "avg_watch_s": 8.0,
-      "age_h": 38
-     },
-     "tt_caller-id-ep1": {
-      "views": 786,
-      "likes": 4,
-      "comments": 1,
-      "shares": 0
-     }
-    },
-    "note": "Ép. 1 publié le 05/11/2026 à 23:40 (flow cuSYy0Hs63XrJf0fCN6Q), v1 sans retouche de la photo, à la demande de Matis. Vote ANSWER/IGNORE ouvert : pas d'ép. 2 sans résultat donné par Matis.",
-    "episodes_ids": [
-     "caller-id-ep1"
-    ]
-   },
-   "C": {
-    "name": "NIGHT DISPATCH",
-    "format": "cine",
-    "status": "archivée (anglais, 09/11/2026)",
-    "episodes": 1,
-    "stats": {},
-    "note": "Ép. 1 programmé le 07/11 pour 20:00 à Washington (flow 7YBtYvTDRYofL32t5y2R). Ouverture en flash-forward (console rouge dès 0 s). Vote SEND/STAY ouvert : pas d'ép. 2 sans résultat donné par Matis. Voix appelante : Nora 1ykC5GeLM4dP82qkyo91 (filtre phone).",
-    "episodes_ids": [
-     "night-dispatch-ep1"
-    ]
-   },
-   "D": {
-    "name": "THE OFFER",
-    "format": "cine",
-    "status": "archivée (anglais, 09/11/2026)",
-    "episodes": 0,
-    "stats": {},
-    "note": "À lancer. Voir formats/cine/series/README.md"
-   },
-   "E": {
-    "name": "COLD FILE",
-    "format": "cine",
-    "status": "archivée (anglais, 09/11/2026)",
-    "episodes": 0,
-    "stats": {},
-    "note": "À lancer. Voir formats/cine/series/README.md"
-   },
-   "F": {
-    "name": "BLACK-OUT",
-    "format": "cine",
-    "lang": "fr",
-    "status": "abandonnée le 11/11/2026 (jamais publiée)",
-    "episodes": 0,
-    "episodes_ids": [],
-    "flow": "svWwFUy11l9jmpeQIqYZ",
-    "note": "Nuit 1 produite le 09/11/2026 (flow svWwFUy11l9jmpeQIqYZ). Bible et images réutilisables : formats/cine/series/README.md ; suites écrites : formats/cine/series/scripts.md."
-   },
-   "G": {
-    "name": "FROMAGISTAN",
-    "format": "toon",
-    "lang": "fr",
-    "status": "active",
-    "episodes": 1,
-    "flow": "lVEnH7dvj0Qcr2g2eiaE"
-   }
+    "post_window_note": "Matis, 28/11/2026 : ne plus publier à 19:00 pile mais à une heure aléatoire entre 18:00 et 20:00 (Paris). tools/post_time.py tire la minute ; post_time reste la valeur de repli."
   },
-  "removed": [
-   {
-    "id": "B",
-    "name": "Fusion",
-    "format": "fusion",
-    "episodes": 1,
-    "stats": {
-     "ig_fusion-planets-s10": {
-      "views": 1698,
-      "watched_pct": 39.1,
-      "skip": 29.5,
-      "comments": 1,
-      "likes": 16,
-      "shares": 0,
-      "saves": 0,
-      "avg_watch_s": 18.8,
-      "age_h": 19
-     }
+  "counters": {
+    "day": 0
+  },
+  "followers": [
+    {
+      "date": "2026-10-29",
+      "instagram": 4,
+      "tiktok": 0
     },
-    "removed": "2026-11-05",
-    "reason": "Consigne de Matis du 05/11/2026 : un truc de pro et pas pour les enfants. Hors bilan de cycle."
-   },
-   {
-    "id": "C",
-    "name": "Escape",
-    "format": "escape",
-    "episodes": 1,
-    "stats": {},
-    "removed": "2026-11-05",
-    "reason": "Consigne de Matis du 05/11/2026 : un truc de pro et pas pour les enfants. Hors bilan de cycle."
-   },
-   {
-    "id": "D",
-    "name": "Marble Race",
-    "format": "marble",
-    "episodes": 0,
-    "stats": {},
-    "removed": "2026-11-05",
-    "reason": "Consigne de Matis du 05/11/2026 : un truc de pro et pas pour les enfants. Hors bilan de cycle."
-   },
-   {
-    "id": "E",
-    "name": "Fruit Drama EN",
-    "format": "fruit-drama",
-    "episodes": 0,
-    "stats": {},
-    "removed": "2026-11-05",
-    "reason": "Consigne de Matis du 05/11/2026 : un truc de pro et pas pour les enfants. Hors bilan de cycle."
-   }
+    {
+      "date": "2026-10-30",
+      "instagram": 5,
+      "tiktok": 0
+    },
+    {
+      "date": "2026-10-31",
+      "instagram": 5,
+      "tiktok": 0
+    },
+    {
+      "date": "2026-11-01",
+      "instagram": 6,
+      "tiktok": 0
+    },
+    {
+      "date": "2026-11-07",
+      "instagram": 6,
+      "tiktok": 2
+    },
+    {
+      "date": "2026-11-17",
+      "instagram": 41,
+      "tiktok": 10,
+      "source": "vidIQ followersCount (IG) ; TikTok = Metricool TKEV07, dernière valeur (14/11)"
+    },
+    {
+      "date": "2026-11-19",
+      "instagram": 41,
+      "tiktok": 12,
+      "source": "vidIQ followersCount (IG) ; TikTok Metricool TKEV07 (dernière valeur, 16/11)"
+    },
+    {
+      "date": "2026-11-21",
+      "instagram": 42,
+      "tiktok": 13,
+      "source": "vidIQ followersCount (IG) ; TikTok Metricool TKEV07 (dernière valeur, 19/11)"
+    }
   ],
-  "cycle_reports": []
- },
- "queue_retired": [
-  {
-   "id": "marble-s1139",
-   "format": "marble",
-   "project": "D",
-   "seed": 1139,
-   "networks": [
-    "instagram",
-    "tiktok"
-   ],
-   "not_before": "2026-11-02",
-   "condition": "tour du projet D (Marble Race) le 02/11 ; contrôlé le 01/11 (check_video VERDICT OK, planche et couverture regardées)",
-   "video": "queue/marble-s1139/video.mp4",
-   "cover": "queue/marble-s1139/cover.jpg",
-   "caption_instagram": "Which color wins? 🔴🔵🟢🟡 Comment your pick BEFORE the end 👀\nPhoto finish incoming 🏁\nAI-generated simulation.\n#marblerace #satisfying #simulation #race #fyp",
-   "first_comment_instagram": "Which color did you pick? 🔴🔵🟢🟡 Comment it 👇 Next race: 8 marbles?",
-   "caption_tiktok": "Which color wins? 🔴🔵🟢🟡 Comment your pick BEFORE the end 👀 Photo finish incoming 🏁 AI-generated simulation. #marblerace #satisfying #simulation #race #fyp"
+  "queue": [],
+  "history": [
+    {
+      "date": "2026-10-25",
+      "network": "instagram",
+      "id": "le-zero-p1-fr",
+      "format": "fruit-drama",
+      "url": "https://www.instagram.com/reel/De603tLlLfq/"
+    },
+    {
+      "date": "2026-10-25",
+      "network": "instagram",
+      "id": "omerta-ep1-fr",
+      "format": "omerta",
+      "url": "https://www.instagram.com/reel/De7Tsq9D2cj/"
+    },
+    {
+      "date": "2026-10-29",
+      "network": "instagram",
+      "id": "omerta-ep2-en",
+      "format": "omerta",
+      "metricool_id": 409847672
+    },
+    {
+      "date": "2026-10-29",
+      "network": "tiktok",
+      "id": "omerta-ep1-en",
+      "format": "omerta",
+      "metricool_id": 409848140
+    },
+    {
+      "date": "2026-10-30",
+      "network": "instagram",
+      "id": "omerta-ep3-en",
+      "format": "omerta",
+      "project": "A",
+      "duration_s": 25.9,
+      "choice_at_s": 19.1,
+      "metricool_id": 411203025
+    },
+    {
+      "date": "2026-10-30",
+      "network": "tiktok",
+      "id": "omerta-ep2-en",
+      "format": "omerta",
+      "project": "A",
+      "metricool_id": 411196660
+    },
+    {
+      "date": "2026-10-31",
+      "network": "instagram",
+      "id": "fusion-planets-s10",
+      "format": "fusion",
+      "theme": "planets",
+      "seed": 10,
+      "project": "B",
+      "metricool_id": 412121916
+    },
+    {
+      "date": "2026-10-31",
+      "network": "tiktok",
+      "id": "fusion-planets-s10",
+      "format": "fusion",
+      "theme": "planets",
+      "seed": 10,
+      "project": "B",
+      "metricool_id": 412121926
+    },
+    {
+      "date": "2026-11-01",
+      "network": "instagram",
+      "id": "escape-s1123",
+      "format": "escape",
+      "seed": 1123,
+      "project": "C",
+      "duration_s": 34,
+      "metricool_id": 412881485
+    },
+    {
+      "date": "2026-11-01",
+      "network": "tiktok",
+      "id": "escape-s1123",
+      "format": "escape",
+      "seed": 1123,
+      "project": "C",
+      "duration_s": 34,
+      "metricool_id": 412881496
+    },
+    {
+      "date": "2026-11-05",
+      "network": "instagram",
+      "id": "caller-id-ep1",
+      "format": "cine",
+      "project": "B",
+      "duration_s": 34,
+      "metricool_id": 418308917,
+      "time": "23:40",
+      "url": "https://www.instagram.com/reel/DfYIMNglJ9W/"
+    },
+    {
+      "date": "2026-11-05",
+      "network": "tiktok",
+      "id": "caller-id-ep1",
+      "format": "cine",
+      "project": "B",
+      "duration_s": 34,
+      "metricool_id": 418308935,
+      "time": "23:40",
+      "url": "https://www.tiktok.com/@situation.douteus/video/7704821104392654113"
+    },
+    {
+      "date": "2026-11-07",
+      "network": "instagram",
+      "id": "night-dispatch-ep1",
+      "format": "cine",
+      "project": "C",
+      "duration_s": 36.6,
+      "choice_at_s": 29.9,
+      "credits": 6668,
+      "flow": "7YBtYvTDRYofL32t5y2R",
+      "metricool_id": 419919047,
+      "time": "20:00 America/New_York (02:00 Paris le 08/11)"
+    },
+    {
+      "date": "2026-11-07",
+      "network": "tiktok",
+      "id": "night-dispatch-ep1",
+      "format": "cine",
+      "project": "C",
+      "duration_s": 36.6,
+      "choice_at_s": 29.9,
+      "credits": 6668,
+      "flow": "7YBtYvTDRYofL32t5y2R",
+      "metricool_id": 419919061,
+      "time": "20:00 America/New_York (02:00 Paris le 08/11)"
+    },
+    {
+      "date": "2026-11-13",
+      "network": "instagram",
+      "id": "fromagistan-ep1",
+      "format": "toon",
+      "series": "FROMAGISTAN",
+      "credits": 1933,
+      "flow": "lVEnH7dvj0Qcr2g2eiaE",
+      "metricool": 425321334,
+      "time": "19:00 Europe/Paris",
+      "note": "v2 du 12/11 : dessins détaillés, plans serrés, effets intégrés"
+    },
+    {
+      "date": "2026-11-13",
+      "network": "tiktok",
+      "id": "fromagistan-ep1",
+      "format": "toon",
+      "series": "FROMAGISTAN",
+      "credits": 1933,
+      "flow": "lVEnH7dvj0Qcr2g2eiaE",
+      "metricool": 425321343,
+      "time": "19:00 Europe/Paris",
+      "note": "v2 du 12/11 : dessins détaillés, plans serrés, effets intégrés"
+    },
+    {
+      "date": "2026-11-15",
+      "network": "instagram",
+      "id": "fromagistan-ep2",
+      "format": "toon-elevenlabs",
+      "series": "FROMAGISTAN",
+      "duration_s": 160.0,
+      "credits": 0,
+      "credits_note": "≈ 7 240 dépensés depuis le chat le 14/11 + 2 voix le 15/11",
+      "flow": "lVEnH7dvj0Qcr2g2eiaE",
+      "metricool": 429013306,
+      "time": "18:00 Europe/Paris (demande de Matis, 15/11)",
+      "note": "v4"
+    },
+    {
+      "date": "2026-11-15",
+      "network": "tiktok",
+      "id": "fromagistan-ep2",
+      "format": "toon-elevenlabs",
+      "series": "FROMAGISTAN",
+      "duration_s": 160.0,
+      "credits": 0,
+      "credits_note": "≈ 7 240 dépensés depuis le chat le 14/11 + 2 voix le 15/11",
+      "flow": "lVEnH7dvj0Qcr2g2eiaE",
+      "metricool": 429013337,
+      "time": "18:00 Europe/Paris (demande de Matis, 15/11)",
+      "note": "v4"
+    },
+    {
+      "date": "2026-11-17",
+      "network": "instagram",
+      "id": "fromagistan-ep3",
+      "format": "toon-elevenlabs-1min",
+      "series": "FROMAGISTAN",
+      "duration_s": 69.4,
+      "credits": 2604,
+      "flow": "lVEnH7dvj0Qcr2g2eiaE",
+      "metricool": 431412982,
+      "time": "19:00 Europe/Paris",
+      "url": "https://www.instagram.com/reel/Df2iaFtCv3W/"
+    },
+    {
+      "date": "2026-11-17",
+      "network": "tiktok",
+      "id": "fromagistan-ep3",
+      "format": "toon-elevenlabs-1min",
+      "series": "FROMAGISTAN",
+      "duration_s": 69.4,
+      "credits": 2604,
+      "flow": "lVEnH7dvj0Qcr2g2eiaE",
+      "metricool": 431413017,
+      "time": "19:00 Europe/Paris",
+      "url": "https://www.tiktok.com/@situation.douteus/video/7709203678690872609"
+    },
+    {
+      "date": "2026-11-18",
+      "network": "instagram",
+      "id": "fromagistan-special-cave",
+      "format": "toon-elevenlabs",
+      "series": "FROMAGISTAN",
+      "duration_s": 44,
+      "credits": 4700,
+      "flow": "lVEnH7dvj0Qcr2g2eiaE",
+      "metricool": 432803290,
+      "time": "17:00 Europe/Paris",
+      "url": "https://www.instagram.com/reel/Df45oZ_EUl2/",
+      "note": "fait dans le chat (demande de Matis)"
+    },
+    {
+      "date": "2026-11-18",
+      "network": "tiktok",
+      "id": "fromagistan-special-cave",
+      "format": "toon-elevenlabs",
+      "series": "FROMAGISTAN",
+      "duration_s": 44,
+      "credits": 4700,
+      "flow": "lVEnH7dvj0Qcr2g2eiaE",
+      "metricool": 432803354,
+      "time": "17:00 Europe/Paris",
+      "url": "https://www.tiktok.com/@situation.douteus/video/7709544223560731936"
+    },
+    {
+      "date": "2026-11-21",
+      "network": "instagram",
+      "id": "fromagistan-ep4",
+      "format": "toon-elevenlabs-anti-decrochage",
+      "series": "FROMAGISTAN",
+      "duration_s": 48.9,
+      "credits": 2175,
+      "flow": "x6xdsbzCDw113q2iTovj (compte ElevenLabs gratuit)",
+      "metricool": 436651473,
+      "time": "19:00 Europe/Paris"
+    },
+    {
+      "date": "2026-11-21",
+      "network": "tiktok",
+      "id": "fromagistan-ep4",
+      "format": "toon-elevenlabs-anti-decrochage",
+      "series": "FROMAGISTAN",
+      "duration_s": 48.9,
+      "credits": 2175,
+      "flow": "x6xdsbzCDw113q2iTovj (compte ElevenLabs gratuit)",
+      "metricool": 436651491,
+      "time": "19:00 Europe/Paris"
+    }
+  ],
+  "votes": {
+    "omerta_ep1": {
+      "options": [
+        "SIT",
+        "RUN"
+      ],
+      "result": "SIT",
+      "source": "Matis, votes Instagram de l'ép. 1 FR"
+    },
+    "omerta_ep2": {
+      "options": [
+        "DRINK",
+        "CONFESS"
+      ],
+      "result": "DRINK",
+      "source": "Matis, 29/10/2026"
+    },
+    "omerta_ep3": {
+      "options": [
+        "OPEN",
+        "DELIVER"
+      ],
+      "result": "DELIVER",
+      "how": "Matis lit les commentaires (Instagram + TikTok) et donne le résultat ; sans résultat, pas d'épisode 4.",
+      "source": "Matis, 31/10/2026 (commentaires de l'ép. 3)",
+      "note": "L'épisode 4 passe au format CINE."
+    },
+    "caller_id_ep1": {
+      "options": [
+        "ANSWER",
+        "IGNORE"
+      ],
+      "result": null,
+      "how": "Matis lit les commentaires (Instagram + TikTok) et donne le résultat ; sans résultat, pas d'épisode 2."
+    },
+    "night_dispatch_ep1": {
+      "options": [
+        "SEND",
+        "STAY"
+      ],
+      "result": null,
+      "how": "Matis lit les commentaires (Instagram + TikTok) et donne le résultat ; sans résultat, pas d'épisode 2."
+    },
+    "blackout_n1": {
+      "options": [
+        "1 · OUVRIR",
+        "2 · DÉCROCHER"
+      ],
+      "result": null,
+      "how": "Matis lit les commentaires (Instagram + TikTok) et donne le résultat. Sans résultat noté au moment de produire la nuit 2 : version « deux chemins » de formats/cine/series/scripts.md, qui ne prétend rien sur le vote."
+    },
+    "fromagistan_ep1": {
+      "options": [
+        "1 · RÉPARER LE TOIT (400 écus)",
+        "2 · MARCHÉ AUX FROMAGES (150 écus)",
+        "3 · INVITER LA REINE (0 écu)"
+      ],
+      "result": "1 · RÉPARER LE TOIT",
+      "top_comment": null,
+      "how": "Capture d'écran de Matis, ou TikTok via vidiq_tiktok_video_comments. Jamais deviné.",
+      "detail": "Vote d'argent : comptable @esteban_gi19 30 % + Kets4eki 35 % pour le toit (65 %) contre justnaxt 35 % pour le marché ; loi citoyenne : inviter la Reine (@pancakemiam450, commentaire le plus liké, 4 likes)",
+      "source": "Matis, chat du 14/11/2026"
+    },
+    "fromagistan_ep2": {
+      "options": [
+        "1 · LA LOI DE KXPL (100 écus)",
+        "2 · MARCHÉ AUX FROMAGES (150 écus)",
+        "3 · MUR ANTI-GUIMAUVE (200 écus)"
+      ],
+      "result": "3 · MUR ANTI-GUIMAUVE",
+      "top_comment": "@esteban_gi19 et @justnaxt (2 likes chacun) : avance d'écus pour la loi de Kxpl ; écurie « First » + Kxpl ministre des commerces et des cultures",
+      "argent": true,
+      "regle": "vote d'argent : comptable @esteban_gi19 = 30 %",
+      "aussi": "condition de la Reine (likes + republications de l'ép. 2) ; écuries du Grand Prix (nom + couleur en commentaire) ; théories sur les meules et la cave",
+      "how": "Capture d'écran de Matis (Instagram) + TikTok via vidiq_tiktok_video_comments. Jamais deviné.",
+      "detail": "Vote d'argent. Instagram (capture de Matis, 17/11 9 h 17) : @esteban_gi19 (comptable, 30 %) = 3 ; @justnaxt = 3 ; @alice._.glt31 = 3 → 3 à 100 %. TikTok : 0 commentaire sur l'ép. 2 (profil public vidIQ, 17/11). Budget 310 + 32 = 342 ; mur −200 ; avance d'Esteban : loi de Kxpl −100 ; reste 42.",
+      "source": "Matis, capture du 17/11/2026 + vidiq_tiktok_profile_videos"
+    },
+    "fromagistan_ep3": {
+      "options": [
+        "1 · KXPL MINISTRE DES COMMERCES ET DES CULTURES (0 écu)",
+        "2 · MARCHÉ AUX FROMAGES (150 écus, coffre : 42)",
+        "3 · LA GARDE FOUILLE LA CAVE (30 écus)"
+      ],
+      "result": null,
+      "top_comment": null,
+      "argent": true,
+      "regle": "vote d'argent : comptable @esteban_gi19 = 30 %",
+      "how": "Capture de Matis (Instagram) + vidiq_tiktok_comment_list / vidiq_instagram_comment_list. Jamais deviné.",
+      "partial_capture_matis_18_11": "Capture Instagram de Matis (18/11 13:50) : @esteban_gi19 (1 like) vote 1 (Kxpl ministre des cultures) ET 3 (fouille de la cave) + postule directeur d'écurie, écurie « Rootshield » en bleu ; @justnaxt (1 like) vote 3 (la Garde fouille la cave).",
+      "note_21_11": "Seul @esteban_gi19 a voté (1 + 3) ; la fouille (3) a eu lieu dans le spécial ; le 1 (Kxpl ministre) est revoté à l'ép. 4."
+    },
+    "fromagistan_special_18_11": {
+      "type": "attaques",
+      "how": "Commentaires Instagram + TikTok du Reel spécial du 18/11 : PERSONNAGE + ATTAQUE. Les attaques les plus likées frappent à l'ép. 4 (vrais likes, jamais inventés).",
+      "result": "@justnaxt : Kxpl, Tempête des épices (2 likes, le plus liké) → attaque gagnante ; bonus @esteban_gi19 taxe sur le revenu (0 like), @nat_gbz Serment mortel (0 like)",
+      "note_19_11": "Commentaires non lus le 19/11 : crédits vidIQ épuisés (IG 4 commentaires, TikTok 1, d'après les compteurs). Attendre une capture de Matis.",
+      "source": "Matis, capture Instagram du 19/11 à 23:52 (consigne F de la tâche)",
+      "tiktok": "non lu (vidIQ : 0 crédit le 21/11)"
+    },
+    "fromagistan_ep4": {
+      "options": [
+        "1 · KXPL MINISTRE DES COMMERCES ET DES CULTURES (0 écu)",
+        "2 · MARCHÉ AUX FROMAGES (150 écus, coffre 84)",
+        "3 · PIÈGE À ESPION (30 écus)"
+      ],
+      "result": null,
+      "top_comment": null,
+      "argent": true,
+      "regle": "vote d'argent : comptable @esteban_gi19 = 30 %",
+      "how": "Capture de Matis (Instagram) + vidiq_*_comment_list si crédits (vidIQ se recharge le 25/11). Jamais deviné."
+    }
   },
-  {
-   "id": "omerta-ep3-en",
-   "format": "omerta",
-   "project": "A",
-   "networks": [
-    "tiktok"
-   ],
-   "not_before": "2026-11-04",
-   "condition": "prochain tour du projet A (Omertà) : TikTok a un épisode de retard ; ce jour-là Instagram reçoit l'ép. 4 si le vote de l'ép. 3 est noté",
-   "video": "queue/omerta-ep3-en/video.mp4",
-   "cover": "queue/omerta-ep3-en/cover.jpg",
-   "caption_tiktok": "OPEN or DELIVER? You drank the poisoned coffee… and nothing happened ☕✉️ OMERTÀ · Episode 3 (you voted: DRINK). Now the Godfather hands you a sealed envelope. Comment OPEN or DELIVER 👇 the most voted choice becomes episode 4. AI-generated fiction. #fiction #mafia #story #choices #fyp"
+  "themes_used": {
+    "fusion": [
+      {
+        "theme": "planets",
+        "seed": 10,
+        "date": "2026-10-29",
+        "status": "publié 31/10"
+      }
+    ],
+    "escape": [
+      {
+        "seed": 1123,
+        "date": "2026-10-31",
+        "status": "publié 01/11"
+      }
+    ],
+    "marble": [
+      {
+        "seed": 1139,
+        "date": "2026-11-01",
+        "status": "en file (02/11)",
+        "winner": "YELLOW"
+      }
+    ]
+  },
+  "seeds_used": [
+    10,
+    1123
+  ],
+  "projects": {
+    "rule": "Depuis le 11/11/2026 (Matis) : une seule série, FROMAGISTAN (projet G), format toon. Voir formats/toon/README.md.",
+    "start": "2026-11-05",
+    "cycle": 2,
+    "rotation": [
+      "G"
+    ],
+    "next": "G",
+    "omerta_pending": false,
+    "list": {
+      "A": {
+        "name": "Omertà",
+        "format": "cine",
+        "status": "archivée (anglais, 09/11/2026)",
+        "episodes": 3,
+        "episodes_ids": [
+          "omerta-ep1-en",
+          "omerta-ep2-en",
+          "omerta-ep3-en"
+        ],
+        "stats": {
+          "ig_omerta-ep2-en": {
+            "views": 3140,
+            "watched_pct": 48.8,
+            "skip": 26.3,
+            "comments": 8,
+            "likes": 44,
+            "shares": 1
+          },
+          "tt_omerta-ep1-en": {
+            "views": 199,
+            "likes": 6,
+            "comments": 1,
+            "shares": 0
+          },
+          "ig_omerta-ep3-en": {
+            "views": 1653,
+            "watched_pct": 56.6,
+            "skip": 24.1,
+            "comments": 6,
+            "likes": 14,
+            "shares": 0,
+            "saves": 2,
+            "avg_watch_s": 14.1
+          }
+        },
+        "note": "Vote ép. 3 = DELIVER (Matis, 31/10). Ép. 4 à produire au format CINE : tu livres l'enveloppe. TikTok a un épisode de retard : l'ép. 3 de l'ancien style n'y sera pas publié, l'ép. 4 commence par un rappel de 2 s."
+      },
+      "B": {
+        "name": "CALLER ID",
+        "format": "cine",
+        "status": "archivée (anglais, 09/11/2026)",
+        "episodes": 1,
+        "stats": {
+          "ig_caller-id-ep1": {
+            "views": 112,
+            "watched_pct": 23.5,
+            "skip": 68.6,
+            "comments": 1,
+            "likes": 1,
+            "avg_watch_s": 8.0,
+            "age_h": 38
+          },
+          "tt_caller-id-ep1": {
+            "views": 786,
+            "likes": 4,
+            "comments": 1,
+            "shares": 0
+          }
+        },
+        "note": "Ép. 1 publié le 05/11/2026 à 23:40 (flow cuSYy0Hs63XrJf0fCN6Q), v1 sans retouche de la photo, à la demande de Matis. Vote ANSWER/IGNORE ouvert : pas d'ép. 2 sans résultat donné par Matis.",
+        "episodes_ids": [
+          "caller-id-ep1"
+        ]
+      },
+      "C": {
+        "name": "NIGHT DISPATCH",
+        "format": "cine",
+        "status": "archivée (anglais, 09/11/2026)",
+        "episodes": 1,
+        "stats": {},
+        "note": "Ép. 1 programmé le 07/11 pour 20:00 à Washington (flow 7YBtYvTDRYofL32t5y2R). Ouverture en flash-forward (console rouge dès 0 s). Vote SEND/STAY ouvert : pas d'ép. 2 sans résultat donné par Matis. Voix appelante : Nora 1ykC5GeLM4dP82qkyo91 (filtre phone).",
+        "episodes_ids": [
+          "night-dispatch-ep1"
+        ]
+      },
+      "D": {
+        "name": "THE OFFER",
+        "format": "cine",
+        "status": "archivée (anglais, 09/11/2026)",
+        "episodes": 0,
+        "stats": {},
+        "note": "À lancer. Voir formats/cine/series/README.md"
+      },
+      "E": {
+        "name": "COLD FILE",
+        "format": "cine",
+        "status": "archivée (anglais, 09/11/2026)",
+        "episodes": 0,
+        "stats": {},
+        "note": "À lancer. Voir formats/cine/series/README.md"
+      },
+      "F": {
+        "name": "BLACK-OUT",
+        "format": "cine",
+        "lang": "fr",
+        "status": "abandonnée le 11/11/2026 (jamais publiée)",
+        "episodes": 0,
+        "episodes_ids": [],
+        "flow": "svWwFUy11l9jmpeQIqYZ",
+        "note": "Nuit 1 produite le 09/11/2026 (flow svWwFUy11l9jmpeQIqYZ). Bible et images réutilisables : formats/cine/series/README.md ; suites écrites : formats/cine/series/scripts.md."
+      },
+      "G": {
+        "name": "FROMAGISTAN",
+        "format": "toon",
+        "lang": "fr",
+        "status": "active",
+        "episodes": 1,
+        "flow": "lVEnH7dvj0Qcr2g2eiaE"
+      }
+    },
+    "removed": [
+      {
+        "id": "B",
+        "name": "Fusion",
+        "format": "fusion",
+        "episodes": 1,
+        "stats": {
+          "ig_fusion-planets-s10": {
+            "views": 1698,
+            "watched_pct": 39.1,
+            "skip": 29.5,
+            "comments": 1,
+            "likes": 16,
+            "shares": 0,
+            "saves": 0,
+            "avg_watch_s": 18.8,
+            "age_h": 19
+          }
+        },
+        "removed": "2026-11-05",
+        "reason": "Consigne de Matis du 05/11/2026 : un truc de pro et pas pour les enfants. Hors bilan de cycle."
+      },
+      {
+        "id": "C",
+        "name": "Escape",
+        "format": "escape",
+        "episodes": 1,
+        "stats": {},
+        "removed": "2026-11-05",
+        "reason": "Consigne de Matis du 05/11/2026 : un truc de pro et pas pour les enfants. Hors bilan de cycle."
+      },
+      {
+        "id": "D",
+        "name": "Marble Race",
+        "format": "marble",
+        "episodes": 0,
+        "stats": {},
+        "removed": "2026-11-05",
+        "reason": "Consigne de Matis du 05/11/2026 : un truc de pro et pas pour les enfants. Hors bilan de cycle."
+      },
+      {
+        "id": "E",
+        "name": "Fruit Drama EN",
+        "format": "fruit-drama",
+        "episodes": 0,
+        "stats": {},
+        "removed": "2026-11-05",
+        "reason": "Consigne de Matis du 05/11/2026 : un truc de pro et pas pour les enfants. Hors bilan de cycle."
+      }
+    ],
+    "cycle_reports": []
+  },
+  "queue_retired": [
+    {
+      "id": "marble-s1139",
+      "format": "marble",
+      "project": "D",
+      "seed": 1139,
+      "networks": [
+        "instagram",
+        "tiktok"
+      ],
+      "not_before": "2026-11-02",
+      "condition": "tour du projet D (Marble Race) le 02/11 ; contrôlé le 01/11 (check_video VERDICT OK, planche et couverture regardées)",
+      "video": "queue/marble-s1139/video.mp4",
+      "cover": "queue/marble-s1139/cover.jpg",
+      "caption_instagram": "Which color wins? 🔴🔵🟢🟡 Comment your pick BEFORE the end 👀\nPhoto finish incoming 🏁\nAI-generated simulation.\n#marblerace #satisfying #simulation #race #fyp",
+      "first_comment_instagram": "Which color did you pick? 🔴🔵🟢🟡 Comment it 👇 Next race: 8 marbles?",
+      "caption_tiktok": "Which color wins? 🔴🔵🟢🟡 Comment your pick BEFORE the end 👀 Photo finish incoming 🏁 AI-generated simulation. #marblerace #satisfying #simulation #race #fyp"
+    },
+    {
+      "id": "omerta-ep3-en",
+      "format": "omerta",
+      "project": "A",
+      "networks": [
+        "tiktok"
+      ],
+      "not_before": "2026-11-04",
+      "condition": "prochain tour du projet A (Omertà) : TikTok a un épisode de retard ; ce jour-là Instagram reçoit l'ép. 4 si le vote de l'ép. 3 est noté",
+      "video": "queue/omerta-ep3-en/video.mp4",
+      "cover": "queue/omerta-ep3-en/cover.jpg",
+      "caption_tiktok": "OPEN or DELIVER? You drank the poisoned coffee… and nothing happened ☕✉️ OMERTÀ · Episode 3 (you voted: DRINK). Now the Godfather hands you a sealed envelope. Comment OPEN or DELIVER 👇 the most voted choice becomes episode 4. AI-generated fiction. #fiction #mafia #story #choices #fyp"
+    }
+  ],
+  "elevenlabs": {
+    "plan": "Creator",
+    "monthly_credits": 121000,
+    "access": "connecteur (pas de clé API)",
+    "recipe": "pro",
+    "recipes": {
+      "hybride": 3700,
+      "pro": 6300,
+      "plein_mouvement": 7900
+    },
+    "default_image_model": "bytedance-seedream-5-lite",
+    "default_video_model": "veo-3.1-lite-generate-001",
+    "default_voice_model": "eleven_v4",
+    "sounds": "formats/cine/sound_library.json",
+    "ledger": "elevenlabs/ledger.jsonl",
+    "pilot_flow": "cuSYy0Hs63XrJf0fCN6Q",
+    "recipe_choice": "Matis, 05/11/2026 : 1 tous les 2 jours, donc recette Pro (≈ 6 300 crédits, 4 plans animés)",
+    "series_voices": {
+      "narrateur": "Hugo – Punchy French Creator 3Tp5mYhT9wrfnry9pzvV (Président Barbichu, 1re personne)",
+      "language_code": "fr"
+    },
+    "alerte_21_11": "Le 21/11 le connecteur ElevenLabs pointait vers un compte GRATUIT vide (10 000 crédits/mois, pas de vidéo, 3 images/jour, voix « creator » refusées comme Jean-Patrick, flow de la série lVEnH7dvj0Qcr2g2eiaE inaccessible). Vérifier account_get_usage (tier) au début de chaque passage."
+  },
+  "fromagistan": {
+    "episode": 4,
+    "citoyens": 55,
+    "budget": 84,
+    "popularite": 89,
+    "magie": 7,
+    "relations": {
+      "beurrelie": 60,
+      "ketchup": 50,
+      "tofu": 50,
+      "raclette": 50,
+      "guimauvie_rivalite": 10
+    },
+    "lieux": [
+      "palais (toit réparé, ép. 2)",
+      "mur anti-guimauve le long de la rivière (ép. 3)",
+      "cabinet médical (@nat_gbz)",
+      "bar à cocktails sans alcool (@matska_prv)",
+      "circuit du Grand Prix (@naelmomo8) : 1re écurie inscrite = « First » de Kxpl (@justnaxt)",
+      "Garde royale + Garde montée (@elo_zht)"
+    ],
+    "mysteres": [
+      "qui a ouvert la cave à Doudou ? (question de l'ép. 4)",
+      "le badge d'ourson porte la marque du carrosse de la Reine de Beurrélie : l'espion venait-il du carrosse ? la Reine est-elle complice ?",
+      "Doudou s'est enfui : « Je reviendrai… au Grand Prix ! »"
+    ],
+    "regles": "Tout est additionné sur les deux réseaux (Instagram + TikTok), une seule vidéo : abonnés=citoyens ; like=+2 écus ; partage=+3 popularité ; enregistrement=+1 magie ; votes additionnés ; chiffres réels de l'épisode précédent.",
+    "citoyens_detail": "Instagram 42 (vidIQ 21/11) + TikTok 13 (Metricool 19/11)",
+    "stats_ep1": {
+      "instagram": {
+        "vues": 1551,
+        "likes": 125,
+        "commentaires": 18,
+        "partages": 4,
+        "enregistrements": 6,
+        "regarde_pct": 29.2,
+        "skip": 35.7
+      },
+      "tiktok": {
+        "vues": 715,
+        "likes": 30,
+        "commentaires": 3,
+        "partages": 1
+      },
+      "total": {
+        "likes": 155,
+        "commentaires": 21,
+        "partages": 5,
+        "enregistrements": 6
+      },
+      "lu_le": "2026-11-15",
+      "jeu": "155 likes = +310 écus ; 5 partages = +15 popularité ; 6 enregistrements = +6 magie ; abonnés 42 + 10 = 52 citoyens"
+    },
+    "en_projet": [
+      "Kxpl ministre des commerces et des cultures (en vote, 0 écu)",
+      "marché aux fromages (en vote, 150 écus, il en manque 108)",
+      "la Garde fouille la cave (en vote, 30 écus)"
+    ],
+    "reine": "Ép. 3 : condition annoncée = 5 partages de l'ép. 2 ; réel = 7 partages (et 16 likes, « c'est maigre ») → accord beurre contre fromage signé, Beurrélie 60/100.",
+    "guimauvie": "Royaume de Guimauvie, fondé par Doudou Dictador (TikTok « doudou dictador ») après avoir été refusé comme président : 3 habitants (sbires-oursons) + 1 chèvre. Rivalité 10/100. Il menace de saboter le Grand Prix et de voler la Reine.",
+    "mysteres_regle": "Ép. 3 : un nouvel indice pour chacun, sans tout révéler ; au moins 2 fils ouverts et une question finale.",
+    "format": "ép. 3 (17/11) : format 1 min (Matis) ; 9 répliques, une prise par réplique ; monteur formats/toon/ep3/ep3.py",
+    "regles_comptable": "Vote sur l'ARGENT : le vote du Comptable royal (@esteban_gi19) vaut 30 % ; les autres se partagent 70 %. Sans vote du comptable : vote normal. Afficher « VOTE DU COMPTABLE : 30 % » (boulier doré).",
+    "stats_ep2": {
+      "instagram": {
+        "vues": 215,
+        "likes": 8,
+        "commentaires": 6,
+        "partages": 7,
+        "enregistrements": 1,
+        "regarde_pct": 9.6,
+        "temps_moyen_s": 15.4,
+        "skip": 58.5
+      },
+      "tiktok": {
+        "vues": 561,
+        "likes": 8,
+        "commentaires": 0,
+        "partages": 0,
+        "enregistrements": 0
+      },
+      "total": {
+        "likes": 16,
+        "commentaires": 6,
+        "partages": 7,
+        "enregistrements": 1
+      },
+      "lu_le": "2026-11-17",
+      "jeu": "16 likes = +32 écus ; 7 partages = +21 popularité ; 1 enregistrement = +1 magie ; 51 citoyens (−1)"
+    },
+    "lois": [
+      "loi de Kxpl (ép. 3) : chaque aliment dit d'où il vient — payée par l'avance d'Esteban (100 écus)"
+    ],
+    "special_18_11": "Épisode spécial publié le 18/11 à 17:00 (demande urgente de Matis) : la Garde fouille la cave → elle est pleine de guimauves et d'oursons de Doudou Dictador ; les voleurs de meules = l'armée de Doudou (mystère résolu). Bataille manga : Capitaine @elo_zht « Charge des 3 étoiles », Kxpl @justnaxt « Tempête des épices du monde », Esteban @esteban_gi19 « Boulier foudroyant », contre-attaque de Doudou « Guimauve géante » ; Barbichu « Fondue céleste » et Docteur @nat_gbz « Soin express » disponibles. La bataille N'EST PAS finie : le public propose des attaques en commentaire.",
+    "stats_ep3": {
+      "instagram": {
+        "vues": 140,
+        "likes": 4,
+        "commentaires": 3,
+        "partages": 0,
+        "enregistrements": 0,
+        "regarde_pct": 12.5,
+        "temps_moyen_s": 8.6,
+        "skip": 61.9
+      },
+      "tiktok": {
+        "vues": 695,
+        "likes": 10,
+        "commentaires": 0,
+        "partages": 0,
+        "enregistrements": 0
+      },
+      "total": {
+        "likes": 14,
+        "commentaires": 3,
+        "partages": 0,
+        "enregistrements": 0
+      },
+      "lu_le": "2026-11-19",
+      "jeu": "14 likes = +28 écus (à créditer à l'ép. 4) ; 53 citoyens (IG 41 + TikTok 12)",
+      "relu_le_21_11": {
+        "instagram": {
+          "vues": 141,
+          "likes": 4,
+          "regarde_pct": 12.3,
+          "skip": 62.2
+        },
+        "tiktok": {
+          "vues": 695,
+          "likes": 10
+        }
+      }
+    },
+    "stats_special_18_11": {
+      "instagram": {
+        "vues": 73,
+        "likes": 1,
+        "commentaires": 4,
+        "partages": 0,
+        "enregistrements": 0,
+        "regarde_pct": 23.4
+      },
+      "tiktok": {
+        "vues": 632,
+        "likes": 5,
+        "commentaires": 1,
+        "partages": 1
+      },
+      "lu_le": "2026-11-19",
+      "jeu": "6 likes = +12 écus ; 1 partage = +3 popularité (à créditer à l'ép. 4)",
+      "relu_le_21_11": {
+        "instagram": {
+          "vues": 81,
+          "likes": 2,
+          "commentaires": 4,
+          "regarde_pct": 23.6,
+          "skip": 54.8
+        },
+        "tiktok": {
+          "vues": 636,
+          "likes": 5,
+          "commentaires": 1,
+          "partages": 1
+        }
+      }
+    },
+    "ep4": {
+      "statut": "programmé le 21/11 à 19:00 (IG 436651473, TikTok 436651491)",
+      "duree_s": 48.9,
+      "attaque_gagnante": "@justnaxt, Tempête des épices (2 likes, capture Instagram de Matis 19/11 23:52)",
+      "bonus": [
+        "@esteban_gi19 taxe sur le revenu (0 like)",
+        "@nat_gbz Serment mortel (0 like)"
+      ],
+      "indice": "badge d'ourson avec la marque du carrosse de la Reine",
+      "note": "compte ElevenLabs gratuit : pas de Veo (mouvement en code), Kxpl dit par Barbichu (voix Jean-Patrick refusée)"
+    },
+    "jeu_ep4": "crédité à l'ép. 4 : likes ép. 3 + spécial = IG 4+2, TikTok 10+5 = 21 likes = +42 écus (coffre 42 → 84) ; 1 partage TikTok (spécial) = +3 popularité (86 → 89) ; 55 citoyens"
+  },
+  "roles": {
+    "@justnaxt": "Kxpl, marchand officiel du royaume ; écurie de course « First » (1re inscrite au Grand Prix) ; candidat ministre des commerces et des cultures (vote ép. 3) (voix Jean-Patrick Hs8dAyliGDIYLwC3jaSJ)",
+    "@esteban_gi19": "Esteban, Comptable royal, garde les écus des likes ; son vote vaut 30 % sur l'argent (voix Bastien 69ujSsYIBOGW4duCBBSW)",
+    "@nat_gbz": "Docteur, cabinet médical (voix Paul RAFNgKBJ8SavtpwF6uUV)",
+    "@elo_zht": "Capitaine de la Garde montée, 3 étoiles (voix Emilio FmOMKTYDTzzmpxukR0kC)",
+    "@pancakemiam450": "a fait inviter la Reine (loi citoyenne ép. 1)",
+    "@matska_prv": "bar à cocktails sans alcool",
+    "@naelmomo8": "Grand Prix de Formule 1 autour du château",
+    "doudou dictador (TikTok)": "Doudou Dictador, roi de Guimauvie (voix Gronk Pu9MMuPx0BqjFaVxHf8W)",
+    "Kets4eki (TikTok)": "citoyen (a voté le toit, 35 %)",
+    "E_kling (TikTok)": "citoyen",
+    "@alice._.glt31": "citoyenne (Instagram), a voté le mur (ép. 2)"
+  },
+  "voix": {
+    "Barbichu / narrateur": "Hugo 3Tp5mYhT9wrfnry9pzvV",
+    "Reine de Beurrélie": "Morgane ZYOBieLaunTiQrTrvNQq",
+    "Doudou Dictador": "Gronk Pu9MMuPx0BqjFaVxHf8W (ancien 30ndZrqtoeQllE13MnID désactivé)",
+    "Kxpl (@justnaxt)": "Jean-Patrick Hs8dAyliGDIYLwC3jaSJ",
+    "Comptable Esteban (@esteban_gi19)": "Bastien 69ujSsYIBOGW4duCBBSW",
+    "Docteur (@nat_gbz)": "Paul RAFNgKBJ8SavtpwF6uUV",
+    "Capitaine (@elo_zht)": "Emilio FmOMKTYDTzzmpxukR0kC",
+    "regle": "une voix par personne, chacune dit au moins une petite phrase dans l'épisode où elle apparaît ; eleven_v4, une prise"
+  },
+  "funfacts_auto": {
+    "par_jour": 5,
+    "pret": []
   }
- ],
- "elevenlabs": {
-  "plan": "Creator",
-  "monthly_credits": 121000,
-  "access": "connecteur (pas de clé API)",
-  "recipe": "pro",
-  "recipes": {
-   "hybride": 3700,
-   "pro": 6300,
-   "plein_mouvement": 7900
-  },
-  "default_image_model": "bytedance-seedream-5-lite",
-  "default_video_model": "veo-3.1-lite-generate-001",
-  "default_voice_model": "eleven_v4",
-  "sounds": "formats/cine/sound_library.json",
-  "ledger": "elevenlabs/ledger.jsonl",
-  "pilot_flow": "cuSYy0Hs63XrJf0fCN6Q",
-  "recipe_choice": "Matis, 05/11/2026 : 1 tous les 2 jours, donc recette Pro (≈ 6 300 crédits, 4 plans animés)",
-  "series_voices": {
-   "narrateur": "Hugo – Punchy French Creator 3Tp5mYhT9wrfnry9pzvV (Président Barbichu, 1re personne)",
-   "language_code": "fr"
-  },
-  "alerte_21_11": "Le 21/11 le connecteur ElevenLabs pointait vers un compte GRATUIT vide (10 000 crédits/mois, pas de vidéo, 3 images/jour, voix « creator » refusées comme Jean-Patrick, flow de la série lVEnH7dvj0Qcr2g2eiaE inaccessible). Vérifier account_get_usage (tier) au début de chaque passage."
- },
- "fromagistan": {
-  "episode": 4,
-  "citoyens": 55,
-  "budget": 84,
-  "popularite": 89,
-  "magie": 7,
-  "relations": {
-   "beurrelie": 60,
-   "ketchup": 50,
-   "tofu": 50,
-   "raclette": 50,
-   "guimauvie_rivalite": 10
-  },
-  "lieux": [
-   "palais (toit réparé, ép. 2)",
-   "mur anti-guimauve le long de la rivière (ép. 3)",
-   "cabinet médical (@nat_gbz)",
-   "bar à cocktails sans alcool (@matska_prv)",
-   "circuit du Grand Prix (@naelmomo8) : 1re écurie inscrite = « First » de Kxpl (@justnaxt)",
-   "Garde royale + Garde montée (@elo_zht)"
-  ],
-  "mysteres": [
-   "qui a ouvert la cave à Doudou ? (question de l'ép. 4)",
-   "le badge d'ourson porte la marque du carrosse de la Reine de Beurrélie : l'espion venait-il du carrosse ? la Reine est-elle complice ?",
-   "Doudou s'est enfui : « Je reviendrai… au Grand Prix ! »"
-  ],
-  "regles": "Tout est additionné sur les deux réseaux (Instagram + TikTok), une seule vidéo : abonnés=citoyens ; like=+2 écus ; partage=+3 popularité ; enregistrement=+1 magie ; votes additionnés ; chiffres réels de l'épisode précédent.",
-  "citoyens_detail": "Instagram 42 (vidIQ 21/11) + TikTok 13 (Metricool 19/11)",
-  "stats_ep1": {
-   "instagram": {
-    "vues": 1551,
-    "likes": 125,
-    "commentaires": 18,
-    "partages": 4,
-    "enregistrements": 6,
-    "regarde_pct": 29.2,
-    "skip": 35.7
-   },
-   "tiktok": {
-    "vues": 715,
-    "likes": 30,
-    "commentaires": 3,
-    "partages": 1
-   },
-   "total": {
-    "likes": 155,
-    "commentaires": 21,
-    "partages": 5,
-    "enregistrements": 6
-   },
-   "lu_le": "2026-11-15",
-   "jeu": "155 likes = +310 écus ; 5 partages = +15 popularité ; 6 enregistrements = +6 magie ; abonnés 42 + 10 = 52 citoyens"
-  },
-  "en_projet": [
-   "Kxpl ministre des commerces et des cultures (en vote, 0 écu)",
-   "marché aux fromages (en vote, 150 écus, il en manque 108)",
-   "la Garde fouille la cave (en vote, 30 écus)"
-  ],
-  "reine": "Ép. 3 : condition annoncée = 5 partages de l'ép. 2 ; réel = 7 partages (et 16 likes, « c'est maigre ») → accord beurre contre fromage signé, Beurrélie 60/100.",
-  "guimauvie": "Royaume de Guimauvie, fondé par Doudou Dictador (TikTok « doudou dictador ») après avoir été refusé comme président : 3 habitants (sbires-oursons) + 1 chèvre. Rivalité 10/100. Il menace de saboter le Grand Prix et de voler la Reine.",
-  "mysteres_regle": "Ép. 3 : un nouvel indice pour chacun, sans tout révéler ; au moins 2 fils ouverts et une question finale.",
-  "format": "ép. 3 (17/11) : format 1 min (Matis) ; 9 répliques, une prise par réplique ; monteur formats/toon/ep3/ep3.py",
-  "regles_comptable": "Vote sur l'ARGENT : le vote du Comptable royal (@esteban_gi19) vaut 30 % ; les autres se partagent 70 %. Sans vote du comptable : vote normal. Afficher « VOTE DU COMPTABLE : 30 % » (boulier doré).",
-  "stats_ep2": {
-   "instagram": {
-    "vues": 215,
-    "likes": 8,
-    "commentaires": 6,
-    "partages": 7,
-    "enregistrements": 1,
-    "regarde_pct": 9.6,
-    "temps_moyen_s": 15.4,
-    "skip": 58.5
-   },
-   "tiktok": {
-    "vues": 561,
-    "likes": 8,
-    "commentaires": 0,
-    "partages": 0,
-    "enregistrements": 0
-   },
-   "total": {
-    "likes": 16,
-    "commentaires": 6,
-    "partages": 7,
-    "enregistrements": 1
-   },
-   "lu_le": "2026-11-17",
-   "jeu": "16 likes = +32 écus ; 7 partages = +21 popularité ; 1 enregistrement = +1 magie ; 51 citoyens (−1)"
-  },
-  "lois": [
-   "loi de Kxpl (ép. 3) : chaque aliment dit d'où il vient — payée par l'avance d'Esteban (100 écus)"
-  ],
-  "special_18_11": "Épisode spécial publié le 18/11 à 17:00 (demande urgente de Matis) : la Garde fouille la cave → elle est pleine de guimauves et d'oursons de Doudou Dictador ; les voleurs de meules = l'armée de Doudou (mystère résolu). Bataille manga : Capitaine @elo_zht « Charge des 3 étoiles », Kxpl @justnaxt « Tempête des épices du monde », Esteban @esteban_gi19 « Boulier foudroyant », contre-attaque de Doudou « Guimauve géante » ; Barbichu « Fondue céleste » et Docteur @nat_gbz « Soin express » disponibles. La bataille N'EST PAS finie : le public propose des attaques en commentaire.",
-  "stats_ep3": {
-   "instagram": {
-    "vues": 140,
-    "likes": 4,
-    "commentaires": 3,
-    "partages": 0,
-    "enregistrements": 0,
-    "regarde_pct": 12.5,
-    "temps_moyen_s": 8.6,
-    "skip": 61.9
-   },
-   "tiktok": {
-    "vues": 695,
-    "likes": 10,
-    "commentaires": 0,
-    "partages": 0,
-    "enregistrements": 0
-   },
-   "total": {
-    "likes": 14,
-    "commentaires": 3,
-    "partages": 0,
-    "enregistrements": 0
-   },
-   "lu_le": "2026-11-19",
-   "jeu": "14 likes = +28 écus (à créditer à l'ép. 4) ; 53 citoyens (IG 41 + TikTok 12)",
-   "relu_le_21_11": {
-    "instagram": {
-     "vues": 141,
-     "likes": 4,
-     "regarde_pct": 12.3,
-     "skip": 62.2
-    },
-    "tiktok": {
-     "vues": 695,
-     "likes": 10
-    }
-   }
-  },
-  "stats_special_18_11": {
-   "instagram": {
-    "vues": 73,
-    "likes": 1,
-    "commentaires": 4,
-    "partages": 0,
-    "enregistrements": 0,
-    "regarde_pct": 23.4
-   },
-   "tiktok": {
-    "vues": 632,
-    "likes": 5,
-    "commentaires": 1,
-    "partages": 1
-   },
-   "lu_le": "2026-11-19",
-   "jeu": "6 likes = +12 écus ; 1 partage = +3 popularité (à créditer à l'ép. 4)",
-   "relu_le_21_11": {
-    "instagram": {
-     "vues": 81,
-     "likes": 2,
-     "commentaires": 4,
-     "regarde_pct": 23.6,
-     "skip": 54.8
-    },
-    "tiktok": {
-     "vues": 636,
-     "likes": 5,
-     "commentaires": 1,
-     "partages": 1
-    }
-   }
-  },
-  "ep4": {
-   "statut": "programmé le 21/11 à 19:00 (IG 436651473, TikTok 436651491)",
-   "duree_s": 48.9,
-   "attaque_gagnante": "@justnaxt, Tempête des épices (2 likes, capture Instagram de Matis 19/11 23:52)",
-   "bonus": [
-    "@esteban_gi19 taxe sur le revenu (0 like)",
-    "@nat_gbz Serment mortel (0 like)"
-   ],
-   "indice": "badge d'ourson avec la marque du carrosse de la Reine",
-   "note": "compte ElevenLabs gratuit : pas de Veo (mouvement en code), Kxpl dit par Barbichu (voix Jean-Patrick refusée)"
-  },
-  "jeu_ep4": "crédité à l'ép. 4 : likes ép. 3 + spécial = IG 4+2, TikTok 10+5 = 21 likes = +42 écus (coffre 42 → 84) ; 1 partage TikTok (spécial) = +3 popularité (86 → 89) ; 55 citoyens"
- },
- "roles": {
-  "@justnaxt": "Kxpl, marchand officiel du royaume ; écurie de course « First » (1re inscrite au Grand Prix) ; candidat ministre des commerces et des cultures (vote ép. 3) (voix Jean-Patrick Hs8dAyliGDIYLwC3jaSJ)",
-  "@esteban_gi19": "Esteban, Comptable royal, garde les écus des likes ; son vote vaut 30 % sur l'argent (voix Bastien 69ujSsYIBOGW4duCBBSW)",
-  "@nat_gbz": "Docteur, cabinet médical (voix Paul RAFNgKBJ8SavtpwF6uUV)",
-  "@elo_zht": "Capitaine de la Garde montée, 3 étoiles (voix Emilio FmOMKTYDTzzmpxukR0kC)",
-  "@pancakemiam450": "a fait inviter la Reine (loi citoyenne ép. 1)",
-  "@matska_prv": "bar à cocktails sans alcool",
-  "@naelmomo8": "Grand Prix de Formule 1 autour du château",
-  "doudou dictador (TikTok)": "Doudou Dictador, roi de Guimauvie (voix Gronk Pu9MMuPx0BqjFaVxHf8W)",
-  "Kets4eki (TikTok)": "citoyen (a voté le toit, 35 %)",
-  "E_kling (TikTok)": "citoyen",
-  "@alice._.glt31": "citoyenne (Instagram), a voté le mur (ép. 2)"
- },
- "voix": {
-  "Barbichu / narrateur": "Hugo 3Tp5mYhT9wrfnry9pzvV",
-  "Reine de Beurrélie": "Morgane ZYOBieLaunTiQrTrvNQq",
-  "Doudou Dictador": "Gronk Pu9MMuPx0BqjFaVxHf8W (ancien 30ndZrqtoeQllE13MnID désactivé)",
-  "Kxpl (@justnaxt)": "Jean-Patrick Hs8dAyliGDIYLwC3jaSJ",
-  "Comptable Esteban (@esteban_gi19)": "Bastien 69ujSsYIBOGW4duCBBSW",
-  "Docteur (@nat_gbz)": "Paul RAFNgKBJ8SavtpwF6uUV",
-  "Capitaine (@elo_zht)": "Emilio FmOMKTYDTzzmpxukR0kC",
-  "regle": "une voix par personne, chacune dit au moins une petite phrase dans l'épisode où elle apparaît ; eleven_v4, une prise"
- }
 }

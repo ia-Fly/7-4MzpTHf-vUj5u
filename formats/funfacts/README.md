@@ -31,7 +31,7 @@ Varier les sujets ; jamais deux vidéos de la même catégorie à la suite, tout
 **Vue éclatée** : dès que le sujet est un objet ou une mécanique, montrer son fonctionnement en **plan éclaté**
 (pièces en line-art blanc qui s'écartent, légendes, la pièce clé en rouge #FF4B2B), puis les pièces se ré-assemblent
 pour boucler. Toujours une source fiable, comme avant.
-Cadence cible via API : 4 vidéos/jour au départ, +2 par lot de 10 si la moyenne de vues à 48 h baisse de moins de 15 %
+Cadence cible via API : 5 vidéos/jour au départ (Matis, 18/12/2026 ; vers 0 h, 5 h, 10 h, 15 h, 20 h + 0 à 60 min au hasard), +2 par lot de 10 si la moyenne de vues à 48 h baisse de moins de 15 %
 (15–30 % = on garde, > 30 % = −2).
 
 ## Structure qui marche (ép. 01)

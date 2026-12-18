@@ -8,7 +8,7 @@
                                         archive le scénario dans file/publies/, met à jour state.json, commit + push.
   python3 tools/auto_run.py status      file, prêtes, publiées aujourd'hui, plafond.
 
-Plafond par jour : state.json > funfacts_auto.par_jour (4 au départ). Pause : créer le fichier ~/studio-local/PAUSE.
+Plafond par jour : state.json > funfacts_auto.par_jour (5 au départ). Pause : créer le fichier ~/studio-local/PAUSE.
 Journal : ~/studio-local/logs/auto_run.log
 """
 import datetime as dt, fcntl, json, os, re, shutil, subprocess, sys, time
@@ -79,7 +79,7 @@ def _git_push(paths, msg):
 
 def state():
     S = json.load(open(STATE))
-    S.setdefault("funfacts_auto", {"par_jour": 4, "pret": []})
+    S.setdefault("funfacts_auto", {"par_jour": 5, "pret": []})
     return S
 
 
@@ -162,8 +162,8 @@ def publish():
     git_sync(); S = state(); A = S["funfacts_auto"]
     if not A["pret"]:
         log("publish : aucune vidéo prête"); return
-    if len(published_today(S)) >= A.get("par_jour", 4):
-        log(f"publish : plafond du jour atteint ({A.get('par_jour', 4)})"); return
+    if len(published_today(S)) >= A.get("par_jour", 5):
+        log(f"publish : plafond du jour atteint ({A.get('par_jour', 5)})"); return
     it = A["pret"][0]; d = FF / f"ep{it['ep']}"; ep = json.load(open(d / "episode.json"))
     cap = ep["legende"].strip() + f"\n\nSource : {ep['source_nom']}"
     capf = d / "build/legende.txt"; capf.write_text(cap)
@@ -195,7 +195,7 @@ def publish():
 def status():
     S = state(); A = S["funfacts_auto"]
     print(f"file : {len(list(FILE.glob('*.json')))} scénarios | prêtes : {[x['ep'] for x in A['pret']]} | "
-          f"publiées aujourd'hui : {len(published_today(S))}/{A.get('par_jour', 4)} | rejetés : {len(list(REJ.glob('*.json')))}"
+          f"publiées aujourd'hui : {len(published_today(S))}/{A.get('par_jour', 5)} | rejetés : {len(list(REJ.glob('*.json')))}"
           + (" | PAUSE" if (STUDIO / "PAUSE").exists() else ""))
 
 
