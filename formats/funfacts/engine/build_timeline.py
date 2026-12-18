@@ -19,9 +19,6 @@ CAP_MAX = 17          # longueur idéale d'une ligne de sous-titre
 CAP_HARD = 22         # jamais plus (sauf mot unique)
 WEAK = set("le la les l de du des d un une ta tes ton ma mes mon sa ses son ce cet cette et ou à a au aux pour par que qui qu "
            "ne n tu te t je j il elle on en y se s sur dans avec sans plus très est c leur leurs nos vos notre votre".split())
-DIGITS = {"deux": "2", "trois": "3", "quatre": "4", "cinq": "5", "six": "6", "sept": "7", "huit": "8", "neuf": "9",
-          "dix": "10", "onze": "11", "douze": "12", "quinze": "15", "vingt": "20", "trente": "30", "quarante": "40",
-          "cinquante": "50", "soixante": "60", "cent": "100", "mille": "1000"}
 SHOTS = [(540, 900, 1.00), (600, 820, 1.18), (480, 840, 1.14), (560, 870, 1.22), (520, 820, 1.16)]
 
 
@@ -30,12 +27,71 @@ def norm(s):
     return re.sub(r"[^a-z0-9 ]", " ", "".join(c for c in s if not unicodedata.combining(c))).split()
 
 
-def disp(w):
-    """Mot affiché : nombres en chiffres (sauf un/une), majuscules gérées en CSS."""
-    m = re.match(r"^([A-Za-zÀ-ÿ]+)(.*)$", w)
-    if m and m.group(1).lower() in DIGITS:
-        return DIGITS[m.group(1).lower()] + m.group(2)
-    return w
+_U = "zero un deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize".split()
+_D = {20: "vingt", 30: "trente", 40: "quarante", 50: "cinquante", 60: "soixante"}
+
+
+def _lettres(n):
+    """0..999 en lettres : liste de mots sans trait d'union ni pluriel."""
+    if n >= 100:
+        return ([] if n < 200 else _lettres(n // 100)) + ["cent"] + (_lettres(n % 100) if n % 100 else [])
+    if n < 17: return [_U[n]]
+    if n < 20: return ["dix", _U[n - 10]]
+    if n < 70:
+        d, u = n // 10 * 10, n % 10
+        return [_D[d]] + (["et", "un"] if u == 1 else [_U[u]] if u else [])
+    if n < 80: return ["soixante"] + (["et"] if n == 71 else []) + _lettres(n - 60)
+    return ["quatre", "vingt"] + (_lettres(n - 80) if n > 80 else [])
+
+
+NOMBRES = {" ".join(_lettres(n)): n for n in range(1000)}
+
+
+def _atomes(w):
+    t = " ".join(norm(w)).split()
+    return [{"cents": "cent", "vingts": "vingt", "une": "un"}.get(x, x) for x in t]
+
+
+def _valeur(at):
+    """Mots -> entier, ou None si ce n'est pas un nombre bien formé."""
+    if at.count("mille") == 1:
+        k = at.index("mille"); g, d = " ".join(at[:k]), " ".join(at[k + 1:])
+        if (g and NOMBRES.get(g, 0) < 2) or (d and not NOMBRES.get(d)): return None
+        return (NOMBRES[g] if g else 1) * 1000 + (NOMBRES[d] if d else 0)
+    return NOMBRES.get(" ".join(at))
+
+
+def nombres(ws):
+    """Regroupe les nombres écrits en plusieurs mots : « cent cinquante » -> 150, « un virgule huit » -> 1,8,
+    « trente et un pour cent » -> 31 %. « un / une » seul reste en lettres. Les instants viennent du premier mot."""
+    def lire(i):
+        for j in range(min(len(ws), i + 9), i, -1):
+            if any(re.search(r"[^\w]$", ws[k]["w"]) for k in range(i, j - 1)): continue      # ponctuation au milieu
+            if not all(re.fullmatch(r"[A-Za-zÀ-ÿ-]+[^\w]*", ws[k]["w"]) for k in range(i, j)): continue
+            v = _valeur([a for k in range(i, j) for a in _atomes(ws[k]["w"])])
+            if v is not None: return v, j
+        return None, i
+
+    out, i = [], 0
+    while i < len(ws):
+        v, j = lire(i)
+        if v is None:
+            out.append(ws[i]); i += 1; continue
+        t = f"{v:,}".replace(",", "\u00a0") if v >= 10000 else str(v)
+        nu = lambda k: not re.search(r"[^\w]$", ws[k]["w"])
+        seul = v == 1 and j == i + 1
+        if j + 1 < len(ws) and nu(j - 1) and ws[j]["w"].lower() == "virgule":
+            d, j2 = lire(j + 1)
+            if d is not None: t, j, seul = f"{t},{d}", j2, False
+        if j + 1 < len(ws) and nu(j - 1) and ws[j]["w"].lower() == "pour" and _atomes(ws[j + 1]["w"]) == ["cent"]:
+            t, j, seul = t + "\u00a0%", j + 2, False
+        # « neuf » adjectif (un pneu neuf) : un chiffre isolé en fin de groupe, sans nom derrière
+        if seul or (v == 9 and j == i + 1 and re.search(r"[.,;:?!]", ws[i]["w"]) and not (i and norm(ws[i - 1]["w"])[-1:] in (["sur"], ["a"], ["de"]))):
+            out.append(ws[i]); i += 1; continue
+        fin = re.search(r"[^\w]*$", ws[j - 1]["w"]).group()
+        out.append(dict(ws[i], w=t + fin, b=ws[j - 1].get("b"), c=next((ws[k]["c"] for k in range(i, j) if ws[k]["c"]), "")))
+        i = j
+    return out
 
 
 def main():
@@ -68,8 +124,8 @@ def main():
     # --- sous-titres : découpage optimal par phrase (programmation dynamique)
     caps = []
     for p in ph:
-        ws = [w for w in words if w["phrase"] == p["i"]]
-        tx = [disp(w["w"]) for w in ws]
+        ws = nombres([w for w in words if w["phrase"] == p["i"]])
+        tx = [w["w"] for w in ws]
         n = len(ws)
         best = [0.0] + [float("inf")] * n
         back = [0] * (n + 1)
