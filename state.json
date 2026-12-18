@@ -915,6 +915,14 @@
   },
   "funfacts_auto": {
     "par_jour": 5,
-    "pret": []
+    "pret": [
+      {
+        "id": "trou-capuchon-stylo",
+        "ep": "09",
+        "categorie": "objet",
+        "duree_s": 28.4,
+        "pret_le": "2026-12-18T10:19:55+01:00"
+      }
+    ]
   }
 }

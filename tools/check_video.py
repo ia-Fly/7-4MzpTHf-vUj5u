@@ -9,7 +9,7 @@ MAXDUR = 180.0   # Reel jusqu'à 3 min (Matis, 14/11/2026 : épisodes de 2 à 3 
 
 
 def probe(v):
-    out = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'stream=codec_type,codec_name,width,height,r_frame_rate:format=duration',
+    out = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'stream=codec_type,codec_name,width,height,r_frame_rate,duration:format=duration',
                           '-of', 'json', v], capture_output=True, text=True, check=True).stdout
     return json.loads(out)
 
@@ -31,7 +31,8 @@ def main():
         if not -16.5 <= lufs <= -12.0: problems.append(f'volume {lufs:.1f} LUFS (viser -14 à -13.5)')
         if peak > 0.99: problems.append(f'crête {peak:.2f} : saturation probable')
         if first < -30: problems.append(f'1re seconde trop silencieuse ({first:.0f} dB)')
-    ts = [0.0] + [dur * k / 10 for k in range(1, 10)] + [max(0, dur - 0.1)]
+    vdur = min(dur, float(vs.get('duration') or dur))          # l'image peut finir un peu avant le son
+    ts = [0.0] + [vdur * k / 10 for k in range(1, 10)] + [max(0, vdur - 0.1)]
     ims = []
     with tempfile.TemporaryDirectory() as td:
         for i, t in enumerate(ts):

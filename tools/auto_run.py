@@ -23,7 +23,7 @@ STUDIO = Path.home() / "studio-local"
 LOG = STUDIO / "logs/auto_run.log"
 PY = str(STUDIO / "venvs/studio/bin/python")
 PARIS = ZoneInfo("Europe/Paris")
-STOCK = 3                       # vidéos prêtes d'avance
+STOCK = 5                       # vidéos prêtes d'avance
 CATS = ["objet", "quotidien", "voiture", "famille", "probleme", "metiers"]
 TRAILER = "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
 
