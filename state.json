@@ -936,6 +936,13 @@
         "categorie": "voiture",
         "duree_s": 23.0,
         "pret_le": "2026-12-18T11:21:27+01:00"
+      },
+      {
+        "id": "bebe-ni-oreiller-ni-couette",
+        "ep": "12",
+        "categorie": "famille",
+        "duree_s": 26.4,
+        "pret_le": "2026-12-18T11:51:07+01:00"
       }
     ]
   }
