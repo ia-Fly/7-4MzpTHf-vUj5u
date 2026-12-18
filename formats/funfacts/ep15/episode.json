@@ -12,13 +12,44 @@
   "no relation to the composition or ingredients"
  ],
  "legende": "Le carré de couleur au bout du tube de dentifrice ne dit rien de sa composition 🪥\nC'est un repère : des capteurs lumineux le lisent pour savoir où couper et sceller le tube.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#dentifrice #objet #fakenews #astuce #lesaviezvous",
- "hero": {"picto": "brosse"},
+ "hero": {
+  "picto": "brosse"
+ },
  "accessoires": [
-  {"phrase": 3, "quand": "capteurs", "fin": 3, "picto": "oeil", "cote": "droite"}
+  {
+   "phrase": 3,
+   "quand": "capteurs",
+   "fin": 3,
+   "picto": "oeil",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "bulle", "phrase": 1, "quand": "rumeur", "picto": "croix", "texte": "RUMEUR : FAUX", "couleur": "rouge"},
-  {"type": "etude", "phrase": 2, "titre": "LEAD STORIES", "coin": "US", "picto": "loupe", "texte": "REPÈRE DE MACHINE", "tampon": "VÉRIFIÉ"},
-  {"type": "conseil", "phrase": 4, "quand": "liste", "picto": "document", "texte": "LIS LES INGRÉDIENTS", "couleur": "menthe"}
- ]
+  {
+   "type": "bulle",
+   "phrase": 1,
+   "quand": "rumeur",
+   "picto": "croix",
+   "texte": "RUMEUR : FAUX",
+   "couleur": "rouge"
+  },
+  {
+   "type": "etude",
+   "phrase": 2,
+   "titre": "LEAD STORIES",
+   "coin": "US",
+   "picto": "loupe",
+   "texte": "REPÈRE DE MACHINE",
+   "tampon": "VÉRIFIÉ"
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "quand": "liste",
+   "picto": "document",
+   "texte": "LIS LES INGRÉDIENTS",
+   "couleur": "menthe"
+  }
+ ],
+ "num": 15
 }

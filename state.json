@@ -969,6 +969,13 @@
         "categorie": "metiers",
         "duree_s": 37.2,
         "pret_le": "2026-12-18T20:44:36+01:00"
+      },
+      {
+        "id": "carre-couleur-tube-dentifrice",
+        "ep": "15",
+        "categorie": "objet",
+        "duree_s": 27.1,
+        "pret_le": "2026-12-18T22:39:39+01:00"
       }
     ],
     "echecs": [
