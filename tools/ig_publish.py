@@ -84,8 +84,10 @@ def prepare(env, video=None, url=None, caption='', thumb_ms=None):
 def publish(env, cid):
     tok, ig = env['IG_TOKEN'], env['IG_USER_ID']
     mid = call('POST', f'{API}/{ig}/media_publish', {'creation_id': cid, 'access_token': tok})['id']
-    m = call('GET', f'{API}/{mid}', {'fields': 'permalink,timestamp', 'access_token': tok})
+    m = call('GET', f'{API}/{mid}', {'fields': 'permalink,timestamp,caption', 'access_token': tok})
     print('publié :', m.get('permalink'), '| media id', mid, '|', m.get('timestamp'))
+    n = len((m.get('caption') or '').strip())
+    print(f'description en ligne : OK ({n} caractères)' if n else '⚠ DESCRIPTION ABSENTE en ligne : à ajouter dans l\'app Instagram')
     return mid, m.get('permalink')
 
 

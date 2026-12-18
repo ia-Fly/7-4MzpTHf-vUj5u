@@ -20,6 +20,7 @@ FF = REPO / "formats/funfacts"
 FILE, PUB, REJ = FF / "file", FF / "file/publies", FF / "file/rejetes"
 STATE = REPO / "state.json"
 STUDIO = Path.home() / "studio-local"
+os.environ.setdefault("ASR_DIR", str(STUDIO / "cache/asr"))     # modèle du contrôle de transcription
 LOG = STUDIO / "logs/auto_run.log"
 PY = str(STUDIO / "venvs/studio/bin/python")
 PARIS = ZoneInfo("Europe/Paris")
@@ -112,6 +113,12 @@ def reject(p, why):
     log("✗ rejeté", p.name, "—", why.splitlines()[0][:200])
 
 
+def voix_ok(score, wer):
+    """Le petit Whisper (score) entend mal des voix correctes : sous 0,85, c'est le Whisper medium (wer) qui tranche.
+    Sous 0,65, la piste est abîmée quoi qu'il arrive."""
+    return score >= .85 or (score >= .65 and wer <= .10)
+
+
 def prepare():
     git_sync(); S = state(); A = S["funfacts_auto"]
     if len(A["pret"]) >= STOCK:
@@ -137,7 +144,11 @@ def prepare():
             sh([PY, "tools/loop_check.py", str(b / "final.mp4")], timeout=600)
             r = sh([PY, "tools/asr_check.py", str(b / "voix_seule.wav"), txt, "--lang", "fr"], check=False, timeout=1800)
             (b / "asr_voix.txt").write_text(r.stdout)
-            if r.returncode == 1: raise RuntimeError("transcription trop éloignée du script\n" + r.stdout)
+            m = re.search(r"score ([\d.]+)", r.stdout)
+            wer = json.load(open(b / "voix.json")).get("wer_global", 1) if (b / "voix.json").exists() else 1
+            if m and not voix_ok(float(m.group(1)), wer):
+                raise RuntimeError(f"transcription trop éloignée du script (petit Whisper {m.group(1)}, écart Whisper medium {wer})\n" + r.stdout)
+            if r.returncode == 1 and not m: raise RuntimeError("contrôle de transcription en erreur\n" + r.stdout + r.stderr)
             if r.returncode == 2: log("  ⚠ contrôle de transcription indisponible")
         except Exception as e:
             shutil.rmtree(d, ignore_errors=True); reject(p, str(e))
@@ -165,7 +176,11 @@ def publish():
     if len(published_today(S)) >= A.get("par_jour", 5):
         log(f"publish : plafond du jour atteint ({A.get('par_jour', 5)})"); return
     it = A["pret"][0]; d = FF / f"ep{it['ep']}"; ep = json.load(open(d / "episode.json"))
-    cap = ep["legende"].strip() + f"\n\nSource : {ep['source_nom']}"
+    leg, src = (ep.get("legende") or "").strip(), (ep.get("source_nom") or "").strip()
+    if len(leg) < 40 or "#" not in leg or "IA" not in leg or not src:   # jamais de vidéo sans description
+        log(f"✗ publish : ép. {it['ep']} NON publié, description absente ou incomplète (texte, hashtags, mention IA, source)")
+        sys.exit(1)
+    cap = f"{leg}\n\nSource : {src}"
     capf = d / "build/legende.txt"; capf.write_text(cap)
     r = sh([sys.executable, "tools/ig_publish.py", "post", str(d / "build/final.mp4"), "--caption-file", str(capf),
             "--thumb-ms", "500"], check=False, timeout=1800)
