@@ -339,6 +339,19 @@
       "flow": "x6xdsbzCDw113q2iTovj (compte ElevenLabs gratuit)",
       "metricool": 436651491,
       "time": "19:00 Europe/Paris"
+    },
+    {
+      "date": "2026-12-18",
+      "network": "instagram",
+      "id": "trou-capuchon-stylo",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "09",
+      "duration_s": 28.4,
+      "time": "18:28 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhGSiVCCMAs/",
+      "media_id": "18383095147215493",
+      "auto": true
     }
   ],
   "votes": {
@@ -916,13 +929,6 @@
   "funfacts_auto": {
     "par_jour": 5,
     "pret": [
-      {
-        "id": "trou-capuchon-stylo",
-        "ep": "09",
-        "categorie": "objet",
-        "duree_s": 28.4,
-        "pret_le": "2026-12-18T10:19:55+01:00"
-      },
       {
         "id": "activite-150-minutes-semaine",
         "ep": "10",
