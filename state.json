@@ -951,6 +951,13 @@
         "duree_s": 29.9,
         "pret_le": "2026-12-18T12:25:52+01:00"
       }
+    ],
+    "echecs": [
+      {
+        "ep": "09",
+        "le": "2026-12-18T15:31:36+01:00",
+        "erreur": "Erreur API HTTP 400 : API access blocked. (code 200/5258005)\n"
+      }
     ]
   }
 }
