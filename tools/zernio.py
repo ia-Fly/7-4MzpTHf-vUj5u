@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""TikTok @situation.douteus via Zernio (API v2, gratuit jusqu'à 2 comptes ; nouvelle connexion TikTok = vidéos publiques).
+"""TikTok @situation.douteus et YouTube Shorts @situation.douteuse via Zernio (API v2, gratuit jusqu'à 2 comptes).
 
-  python3 tools/zernio.py cle                 enregistre la clé API (saisie masquée) dans ~/.config/zernio.env (600)
-  python3 tools/zernio.py compte              compte TikTok connecté et état
-  python3 tools/zernio.py post EPISODE_ID     publie TOUT DE SUITE en public une vidéo déjà sortie sur Instagram
-  python3 tools/zernio.py auto [--simule]     publie sur TikTok ce qui vient de sortir sur Instagram (timer tiktok-publish)
-  python3 tools/zernio.py etat                ce qui a été envoyé
+  python3 tools/zernio.py cle                          enregistre la clé API (saisie masquée) dans ~/.config/zernio.env (600)
+  python3 tools/zernio.py compte [--youtube]           compte connecté et état
+  python3 tools/zernio.py post EPISODE_ID [--youtube]  publie TOUT DE SUITE en public une vidéo déjà sortie sur Instagram
+  python3 tools/zernio.py auto [--youtube] [--simule]  reprend ce qui vient de sortir sur Instagram (timers tiktok-publish, youtube-publish)
+  python3 tools/zernio.py etat [--youtube]             ce qui a été envoyé
 
-`auto` ne prend que les vidéos sorties sur Instagram APRÈS son premier lancement, une par passage, jamais deux fois la même.
-Suivi : ~/studio-local/tiktok/etat.json. Pauses : ~/studio-local/PAUSE (tout) ou ~/studio-local/tiktok/PAUSE (TikTok seul).
+Sans --youtube : TikTok. `auto` ne prend que les vidéos sorties sur Instagram APRÈS son premier lancement, une par passage,
+jamais deux fois la même. Suivi : ~/studio-local/{tiktok,youtube}/etat.json.
+Pauses : ~/studio-local/PAUSE (tout) ou ~/studio-local/{tiktok,youtube}/PAUSE (un seul réseau).
 """
 import datetime as dt, fcntl, getpass, hashlib, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
@@ -19,7 +20,9 @@ CLE = Path.home() / ".config/zernio.env"
 STUDIO = Path.home() / "studio-local"
 REPO = Path(__file__).resolve().parents[1]
 FF = REPO / "formats/funfacts"
-ETAT = STUDIO / "tiktok/etat.json"
+R = "youtube" if "--youtube" in sys.argv else "tiktok"
+NOM = {"tiktok": "TikTok", "youtube": "YouTube"}[R]
+ETAT = STUDIO / R / "etat.json"
 PARIS = ZoneInfo("Europe/Paris")
 ESSAIS = 3
 
@@ -61,11 +64,11 @@ def appel(methode, chemin, corps=None, idem=None, params=None):
 
 
 def compte():
-    L = [a for a in appel("GET", "/accounts", params={"platform": "tiktok"})["data"] if a["platform"] == "tiktok"]
-    if len(L) != 1: raise Erreur(f"{len(L)} compte TikTok connecté sur Zernio (il en faut exactement un)")
+    L = [a for a in appel("GET", "/accounts", params={"platform": R})["data"] if a["platform"] == R]
+    if len(L) != 1: raise Erreur(f"{len(L)} compte {NOM} connecté sur Zernio (il en faut exactement un)")
     a = L[0]
     if a.get("status") != "connected" or a.get("needsReconnection"):
-        raise Erreur(f"compte TikTok @{a.get('username')} à reconnecter sur zernio.com ({a.get('status')})")
+        raise Erreur(f"compte {NOM} @{a.get('username')} à reconnecter sur zernio.com ({a.get('status')})")
     return a
 
 
@@ -117,28 +120,41 @@ def releve(v):
     return v
 
 
+def titre(ep):
+    """Titre YouTube : l'accroche écrite pour la vidéo, 100 caractères au plus."""
+    t = " ".join((ep.get("titre") or "").replace("<", "").replace(">", "").split())
+    if not t: raise Erreur("titre absent")
+    return t if len(t) <= 100 else t[:99].rsplit(" ", 1)[0] + "…"
+
+
+def options(ep):
+    if R == "youtube":                            # vertical et moins de 3 min : YouTube le classe seul en Short
+        return {"title": titre(ep), "visibility": "public", "madeForKids": False, "containsSyntheticMedia": True, "categoryId": "27"}
+    return {"privacyLevel": "PUBLIC_TO_EVERYONE", "allowComment": True, "allowDuet": True, "allowStitch": True,
+            "contentPreviewConfirmed": True, "expressConsentGiven": True,       # accord de Matis (activation du timer)
+            "videoMadeWithAi": True, "videoCoverTimestampMs": 500}
+
+
 def publie(E, vid, num):
     d = FF / f"ep{num}"; f = d / "build/final.mp4"; ep = json.load(open(d / "episode.json"))
     if ep.get("id") != vid or not f.is_file(): raise Erreur(f"vidéo introuvable pour {vid} (ep{num})")
     v = E["videos"].setdefault(vid, {"ep": num, "essais": 0})
-    if v.get("post_id"): raise Erreur(f"{vid} déjà envoyée sur TikTok")
-    t, a = texte(ep), compte()
+    if v.get("post_id"): raise Erreur(f"{vid} déjà envoyée sur {NOM}")
+    t, opt, a = texte(ep), options(ep), compte()
+    pre = "" if R == "tiktok" else R + "-"        # clés distinctes par réseau
     v["essais"] += 1; sauve(E)
     emp = hashlib.sha256(f.read_bytes()).hexdigest()[:16]
-    url = envoie(f, f"media-{vid[:80]}-{emp}-{v['essais']}")
+    url = envoie(f, f"media-{pre}{vid[:80]}-{emp}-{v['essais']}")
     p = appel("POST", "/posts", {
-        "content": t, "publishNow": True, "externalId": f"funfacts-{vid}", "mediaItems": [{"type": "video", "url": url}],
-        "platforms": [{"platform": "tiktok", "accountId": a["id"], "platformOptions": {
-            "privacyLevel": "PUBLIC_TO_EVERYONE", "allowComment": True, "allowDuet": True, "allowStitch": True,
-            "contentPreviewConfirmed": True, "expressConsentGiven": True,       # accord de Matis (activation du timer)
-            "videoMadeWithAi": True, "videoCoverTimestampMs": 500}}]}, f"post-{vid}")
+        "content": t, "publishNow": True, "externalId": f"funfacts-{pre}{vid}", "mediaItems": [{"type": "video", "url": url}],
+        "platforms": [{"platform": R, "accountId": a["id"], "platformOptions": opt}]}, f"post-{pre}{vid}")
     v.update(post_id=p["id"], compte=a["id"], statut=p.get("status"), envoye_le=maintenant()); v.pop("erreur", None); sauve(E)
-    log(f"TikTok : {vid} (ép. {num}) envoyée à Zernio, post {p['id']}", *(f"⚠ {w}" for w in p.get("warnings") or []))
+    log(f"{NOM} : {vid} (ép. {num}) envoyée à Zernio, post {p['id']}", *(f"⚠ {w}" for w in p.get("warnings") or []))
     for _ in range(20):                           # TikTok traite la vidéo : on attend jusqu'à 5 min
         releve(v); sauve(E)
         if v["statut"] in ("published", "failed", "cancelled"): break
         time.sleep(ATTENTE)
-    log(f"TikTok : {vid} -> {v['statut']} {v.get('url') or ''} {v.get('erreur') or ''}".rstrip())
+    log(f"{NOM} : {vid} -> {v['statut']} {v.get('url') or ''} {v.get('erreur') or ''}".rstrip())
     return v["statut"]
 
 
@@ -146,26 +162,26 @@ ATTENTE = 15
 
 
 def auto(simule=False):
-    if (STUDIO / "PAUSE").exists() or (STUDIO / "tiktok/PAUSE").exists(): return log("TikTok : en pause")
+    if (STUDIO / "PAUSE").exists() or (STUDIO / R / "PAUSE").exists(): return log(f"{NOM} : en pause")
     neuf = not ETAT.exists(); E = charge()
-    if neuf and not simule: sauve(E); log(f"TikTok : activé, seules les sorties Instagram après {E['depuis']} seront reprises")
+    if neuf and not simule: sauve(E); log(f"{NOM} : activé, seules les sorties Instagram après {E['depuis']} seront reprises")
     if not simule:
         for vid, v in E["videos"].items():        # liens et états encore en attente
             if v.get("post_id") and (v.get("statut") in (None, "pending", "processing", "uploading", "scheduled", "publishing") or
                                      (v.get("statut") == "published" and not v.get("url"))):
                 avant = v.get("statut")
                 try: releve(v); sauve(E)
-                except Erreur as e: log(f"TikTok : suivi de {vid} impossible, {e}")
-                if v.get("statut") != avant: log(f"TikTok : {vid} -> {v['statut']} {v.get('url') or ''}")
+                except Erreur as e: log(f"{NOM} : suivi de {vid} impossible, {e}")
+                if v.get("statut") != avant: log(f"{NOM} : {vid} -> {v['statut']} {v.get('url') or ''}")
     dep = dt.datetime.fromisoformat(E["depuis"])
     for q, vid, num in sorties():
         v = E["videos"].get(vid, {})
         if q < dep or v.get("post_id") or v.get("essais", 0) >= ESSAIS: continue
-        if simule: return log(f"simulation : {vid} (ép. {num}) serait publiée sur TikTok")
+        if simule: return log(f"simulation : {vid} (ép. {num}) serait publiée sur {NOM}")
         try: return publie(E, vid, num)
         except (Erreur, OSError, KeyError) as e:
             E["videos"].setdefault(vid, {"ep": num, "essais": 0})["erreur"] = str(e)[:400]; sauve(E)
-            log(f"✗ TikTok : {vid} : {e}"); sys.exit(1)
+            log(f"✗ {NOM} : {vid} : {e}"); sys.exit(1)
     if simule: log("simulation : rien à publier")
 
 
@@ -178,17 +194,17 @@ def main():
         with os.fdopen(fd, "w") as f: f.write(f"ZERNIO_API_KEY={k}\n")
         os.chmod(CLE, 0o600); print(f"clé enregistrée dans {CLE}"); act = "compte"
     if act == "compte":
-        a = compte(); print(f"TikTok connecté : @{a['username']} ({a['status']})"); return
+        a = compte(); print(f"{NOM} connecté : @{a['username']} ({a['status']})"); return
     if act == "etat":
         E = charge(); print("activé depuis", E["depuis"] if ETAT.exists() else "jamais")
         for k, v in E["videos"].items(): print(f"ép. {v['ep']} {k} : {v.get('statut', 'pas envoyée')} {v.get('url') or ''} {v.get('erreur') or ''}")
         return
     if act not in ("post", "auto"): sys.exit(__doc__)
     if act == "auto" and "--simule" in sys.argv: return auto(True)
-    (STUDIO / "tiktok").mkdir(exist_ok=True)
-    with open(STUDIO / "tiktok/.lock", "w") as lk:
+    (STUDIO / R).mkdir(exist_ok=True)
+    with open(STUDIO / R / ".lock", "w") as lk:
         try: fcntl.flock(lk, fcntl.LOCK_EX | fcntl.LOCK_NB)
-        except BlockingIOError: return log("TikTok : déjà en cours")
+        except BlockingIOError: return log(f"{NOM} : déjà en cours")
         if act == "auto": return auto()
         if len(sys.argv) < 3: sys.exit(__doc__)
         x = next((s for s in sorties() if s[1] == sys.argv[2]), None)
