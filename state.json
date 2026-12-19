@@ -1026,6 +1026,13 @@
         "duree_s": 26.7,
         "pret_le": "2026-12-18T20:44:36+01:00",
         "voix": "femme"
+      },
+      {
+        "id": "code-oeuf-premier-chiffre",
+        "ep": "19",
+        "categorie": "objet",
+        "duree_s": 28.0,
+        "pret_le": "2026-12-19T19:32:56+01:00"
       }
     ],
     "echecs": [
