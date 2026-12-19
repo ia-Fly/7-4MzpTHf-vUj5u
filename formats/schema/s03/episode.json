@@ -1,0 +1,19 @@
+{
+ "id": "biceps-levier-sac-5-kg",
+ "theme": "corps",
+ "titre": "Coude plié, tu tiens 5 kg : ton biceps tire 5 kg ou 58 kg ?",
+ "reponse": "Environ 58 kg : le biceps s'accroche à 4 cm du coude alors que le sac pend à 38 cm, il doit donc tirer bien plus fort que le poids porté.",
+ "hypotheses": "Modèle du levier du manuel OpenStax : biceps à 4 cm du coude, centre de l'avant-bras à 16 cm, main à 38 cm ; avant-bras 2,5 kg, sac 5 kg ; bras du haut vertical, bras de levier du biceps supposé constant (4 cm) quel que soit l'angle ; mouvement lent (équilibre à chaque instant), autres muscles ignorés.",
+ "source_nom": "OpenStax College Physics 2e (Rice University), 9.6 Forces and Torques in Muscles and Joints",
+ "source_url": "https://openstax.org/books/college-physics-2e/pages/9-6-forces-and-torques-in-muscles-and-joints",
+ "preuves": ["This means that the biceps muscle is exerting a force 7.38 times the weight supported.", "If this angle changes, the force exerted by the biceps muscle also changes.", "Muscles Exert Bigger Forces Than You Might Think"],
+ "verifs": [
+  {"t": 6, "mesure": "kg", "calcul": "(5*38+2.5*16)/4"},
+  {"t": 2.7, "mesure": "kg", "calcul": "(5*38+2.5*16)/4*sin(pi/4)"},
+  {"t": 6, "mesure": "force", "calcul": "(5*0.38+2.5*0.16)*9.8/0.04"},
+  {"t": 6, "mesure": "levier", "calcul": "38*sin(pi/2)"},
+  {"t": 6, "mesure": "fois", "calcul": "(5*38+2.5*16)/4/5"},
+  {"t": 0, "mesure": "kg", "calcul": "0"}
+ ],
+ "legende": "Coude plié, tu tiens 5 kg : ton biceps tire 5 kg ou 58 kg ? 💪\nPlutôt 58 kg ! Le biceps s'accroche à seulement 4 cm du coude, alors que le sac pend à 38 cm. C'est un levier à l'envers : le muscle perd en force pour gagner en vitesse et en amplitude.\nTu t'attendais à combien ? Dis-le en commentaire 👇\nModèle simplifié : bras de levier du biceps fixe, autres muscles ignorés, valeurs types.\n🤖 Vidéo réalisée avec l'IA\n#lesaviezvous #corpshumain #physique #muscu #science"
+}

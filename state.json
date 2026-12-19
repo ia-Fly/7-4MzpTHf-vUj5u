@@ -1078,6 +1078,13 @@
         "theme": "cuisine",
         "duree_s": 15,
         "pret_le": "2026-12-19T23:22:24+01:00"
+      },
+      {
+        "id": "biceps-levier-sac-5-kg",
+        "ep": "s03",
+        "theme": "corps",
+        "duree_s": 12,
+        "pret_le": "2026-12-19T23:29:18+01:00"
       }
     ]
   },
