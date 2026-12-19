@@ -982,6 +982,13 @@
         "categorie": "objet",
         "duree_s": 27.1,
         "pret_le": "2026-12-18T22:39:39+01:00"
+      },
+      {
+        "id": "congelateur-givre-3-mm",
+        "ep": "16",
+        "categorie": "quotidien",
+        "duree_s": 30.9,
+        "pret_le": "2026-12-19T07:13:57+01:00"
       }
     ],
     "echecs": [
