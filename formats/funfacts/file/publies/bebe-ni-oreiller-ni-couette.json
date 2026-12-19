@@ -1,0 +1,75 @@
+{
+ "id": "bebe-ni-oreiller-ni-couette",
+ "categorie": "famille",
+ "theme": "BÉBÉ",
+ "titre": "Pas d'oreiller ni de couette avant 2 ans",
+ "script": "Pour ton bébé, l'oreiller et la couette, c'est *non*. Jusqu'à *deux ans*, pas de drap, de couverture, de couette ni d'oreiller dans son lit. Il pourrait s'y enfouir et *s'étouffer*. Les tours de lit sont aussi à proscrire, pour la même raison. Le bon couchage : _sur le dos_, à plat, sur un matelas _ferme_, dans une turbulette adaptée à sa taille. C'est la recommandation pour prévenir la mort inattendue du nourrisson. Abonne-toi pour plus de tips. Et la prochaine fois que tu couches un bébé, souviens-toi :",
+ "source_nom": "Sante.fr (service public d'information en santé)",
+ "source_url": "https://www.sante.fr/comment-coucher-votre-bebe-pour-lui-assurer-confort-et-securite",
+ "preuves": [
+  "jusqu'à l'âge de 2 ans, il est essentiel de ne pas utiliser de drap, couverture, couette, oreiller",
+  "Les tours de lit sont également à proscrire",
+  "toujours à plat dos, sur un matelas ferme"
+ ],
+ "legende": "Avant 2 ans : ni oreiller, ni couette, ni couverture dans le lit de bébé 👶\nRisque d'étouffement. Tours de lit à proscrire aussi.\nLe bon couchage : sur le dos, matelas ferme, turbulette adaptée (sante.fr).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#bébé #parents #sommeil #sécurité #lesaviezvous",
+ "hero": {
+  "picto": "lit"
+ },
+ "hud": {
+  "label": "SÉCURITÉ",
+  "etats": [
+   {
+    "phrase": 0,
+    "niveau": 2,
+    "texte": "RISQUE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 5,
+    "texte": "SÛR",
+    "couleur": "menthe"
+   }
+  ]
+ },
+ "accessoires": [
+  {
+   "phrase": 3,
+   "fin": 3,
+   "picto": "croix",
+   "cote": "droite",
+   "couleur": "rouge"
+  }
+ ],
+ "cartes": [
+  {
+   "type": "chiffre",
+   "phrase": 1,
+   "quand": "deux ans",
+   "valeur": "2 ans",
+   "compteur": true,
+   "texte": "NI OREILLER NI COUETTE",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "quand": "sur le dos",
+   "picto": "lit",
+   "texte": "SUR LE DOS",
+   "couleur": "menthe"
+  },
+  {
+   "type": "etude",
+   "phrase": 5,
+   "titre": "SANTE.FR",
+   "coin": "FR",
+   "picto": "document",
+   "texte": "MATELAS FERME",
+   "tampon": "RECOMMANDÉ"
+  }
+ ],
+ "num": 12,
+ "publie_le": "2026-12-19T10:07:08+01:00",
+ "url": "https://www.instagram.com/reel/DhH97aIia0J/"
+}

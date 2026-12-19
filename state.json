@@ -378,6 +378,19 @@
       "url": "https://www.instagram.com/reel/DhHhCzvibNJ/",
       "media_id": "18144162799653054",
       "auto": true
+    },
+    {
+      "date": "2026-12-19",
+      "network": "instagram",
+      "id": "bebe-ni-oreiller-ni-couette",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "12",
+      "duration_s": 26.4,
+      "time": "10:07 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhH97aIia0J/",
+      "media_id": "18192623341417818",
+      "auto": true
     }
   ],
   "votes": {
@@ -955,13 +968,6 @@
   "funfacts_auto": {
     "par_jour": 5,
     "pret": [
-      {
-        "id": "bebe-ni-oreiller-ni-couette",
-        "ep": "12",
-        "categorie": "famille",
-        "duree_s": 26.4,
-        "pret_le": "2026-12-18T11:51:07+01:00"
-      },
       {
         "id": "audition-un-milliard-jeunes",
         "ep": "13",
