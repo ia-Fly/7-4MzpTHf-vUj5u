@@ -365,6 +365,19 @@
       "url": "https://www.instagram.com/reel/DhGhMPqCv_S/",
       "media_id": "18107104835646703",
       "auto": true
+    },
+    {
+      "date": "2026-12-19",
+      "network": "instagram",
+      "id": "distance-securite-2-secondes",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "11",
+      "duration_s": 23.0,
+      "time": "05:54 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhHhCzvibNJ/",
+      "media_id": "18144162799653054",
+      "auto": true
     }
   ],
   "votes": {
@@ -942,13 +955,6 @@
   "funfacts_auto": {
     "par_jour": 5,
     "pret": [
-      {
-        "id": "distance-securite-2-secondes",
-        "ep": "11",
-        "categorie": "voiture",
-        "duree_s": 23.0,
-        "pret_le": "2026-12-18T11:21:27+01:00"
-      },
       {
         "id": "bebe-ni-oreiller-ni-couette",
         "ep": "12",
