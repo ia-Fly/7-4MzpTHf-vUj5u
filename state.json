@@ -404,6 +404,20 @@
       "url": "https://www.instagram.com/reel/DhImAXSCxYg/",
       "media_id": "17981749674170017",
       "auto": true
+    },
+    {
+      "date": "2026-12-19",
+      "network": "instagram",
+      "id": "carre-couleur-tube-dentifrice",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "15",
+      "duration_s": 24.3,
+      "time": "19:25 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhI92OwCHl7/",
+      "media_id": "18158444479545673",
+      "auto": true,
+      "voix": "femme"
     }
   ],
   "votes": {
@@ -981,14 +995,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "carre-couleur-tube-dentifrice",
-        "ep": "15",
-        "categorie": "objet",
-        "duree_s": 24.3,
-        "pret_le": "2026-12-18T22:39:39+01:00",
-        "voix": "femme"
-      },
       {
         "id": "congelateur-givre-3-mm",
         "ep": "16",
