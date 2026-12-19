@@ -418,6 +418,20 @@
       "media_id": "18158444479545673",
       "auto": true,
       "voix": "femme"
+    },
+    {
+      "date": "2026-12-19",
+      "network": "instagram",
+      "id": "congelateur-givre-3-mm",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "16",
+      "duration_s": 27.5,
+      "time": "21:57 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhJPPjsC7aJ/",
+      "media_id": "18020908889969291",
+      "auto": true,
+      "voix": "femme"
     }
   ],
   "votes": {
@@ -995,14 +1009,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "congelateur-givre-3-mm",
-        "ep": "16",
-        "categorie": "quotidien",
-        "duree_s": 27.5,
-        "pret_le": "2026-12-19T07:13:57+01:00",
-        "voix": "femme"
-      },
       {
         "id": "bebe-pleure-2-a-3-heures",
         "ep": "18",
