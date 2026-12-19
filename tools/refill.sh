@@ -1,12 +1,12 @@
 #!/bin/bash
-# Recharge de la file fun facts : si elle passe sous SEUIL, Claude Code (sans écran) écrit des scénarios vérifiés
-# jusqu'à CIBLE, par lots de LOT. Seuls les brouillons qui passent tools/queue_check.py entrent dans la file.
-# AJOUT=60 : ajoute 60 scénarios quel que soit le niveau (lancement hebdomadaire du mercredi soir).
+# Recharge de la file fun facts : quand elle passe sous SEUIL (20), Claude Code (sans écran) écrit PAS (20) scénarios vérifiés,
+# par lots de LOT. Seuls les brouillons qui passent tools/queue_check.py entrent dans la file. Une recharge coupée reprend au passage suivant.
+# AJOUT=N : ajoute N scénarios quel que soit le niveau (à la main ; l'ajout de 60 du mercredi est supprimé depuis le 19/12/2026).
 # ARRÊT DÉFINITIF à MAX (1000) scénarios acceptés au total : compteur = formats/funfacts/file/registre.tsv (1 ligne / scénario).
 # Jamais deux fois le même sujet : liste complète des sujets donnée à l'agent + contrôle de similarité dans queue_check.py.
 # Consigne : formats/funfacts/REFILL.md. Journal : ~/studio-local/logs/refill.log. Pause : ~/studio-local/PAUSE
 set -u
-SEUIL=${SEUIL:-20}; CIBLE=${CIBLE:-60}; LOT=${LOT:-12}; MAXLOTS=${MAXLOTS:-6}; MAX=${MAX:-1000}
+SEUIL=${SEUIL:-20}; PAS=${PAS:-20}; LOT=${LOT:-12}; MAXLOTS=${MAXLOTS:-6}; MAX=${MAX:-1000}
 S=~/studio-local; REPO=$S/repo; F=$REPO/formats/funfacts/file; B=$F/brouillons; REG=$F/registre.tsv
 MARK=$S/.refill_en_cours; LOG=$S/logs/refill.log
 mkdir -p "$S/logs" "$B"; cd "$REPO" || exit 1
@@ -34,14 +34,15 @@ with open(reg, "a") as f:
 PY
 if [ "$(total)" -ge "$MAX" ]; then rm -f "$MARK"; log "STOP : $MAX scénarios atteints, plus aucune écriture"; exit 0; fi
 n=$(python3 tools/queue_check.py --count)
-[ "$n" -lt "$SEUIL" ] && touch "$MARK"
-if [ -n "${AJOUT:-}" ]; then CIBLE=$(( n + AJOUT )); touch "$MARK"; log "ajout hebdo : +$AJOUT (cible $CIBLE)"; fi
+[ "$n" -lt "$SEUIL" ] && [ ! -s "$MARK" ] && echo $(( n + PAS )) > "$MARK"     # le repère garde la cible jusqu'à la fin de la recharge
+if [ -n "${AJOUT:-}" ]; then echo $(( n + AJOUT )) > "$MARK"; log "ajout demandé : +$AJOUT"; fi
 [ -e "$MARK" ] || { log "file : $n scénarios, rien à faire"; exit 0; }
+CIBLE=$(cat "$MARK"); log "recharge : file $n → cible $CIBLE"
 
 for ((i=1; i<=MAXLOTS; i++)); do
   n=$(python3 tools/queue_check.py --count); t=$(total)
   if [ "$t" -ge "$MAX" ]; then rm -f "$MARK"; log "STOP : $MAX scénarios atteints"; break; fi
-  if [ "$n" -ge "$CIBLE" ]; then rm -f "$MARK"; log "file pleine ($n)"; break; fi
+  if [ "$n" -ge "$CIBLE" ]; then rm -f "$MARK"; log "recharge terminée ($n)"; break; fi
   k=$(( CIBLE - n )); [ "$k" -gt "$LOT" ] && k=$LOT; [ "$k" -gt $(( MAX - t )) ] && k=$(( MAX - t ))
   log "lot $i : file $n, total $t/$MAX → écriture de $k scénarios"
   { sed "s/{{N}}/$k/g" formats/funfacts/REFILL.md
