@@ -2,6 +2,7 @@
 # Recharge de la file fun facts : quand elle passe sous SEUIL (20), Claude Code (sans écran) écrit PAS (20) scénarios vérifiés,
 # par lots de LOT. Seuls les brouillons qui passent tools/queue_check.py entrent dans la file. Une recharge coupée reprend au passage suivant.
 # AJOUT=N : ajoute N scénarios quel que soit le niveau (à la main ; l'ajout de 60 du mercredi est supprimé depuis le 19/12/2026).
+# « psycho » (1 vidéo sur 3 dès le 30/12/2026) : sous 5 en file, +10 ; sous 12, le lot est écrit entièrement en psycho.
 # ARRÊT DÉFINITIF à MAX (1000) scénarios acceptés au total : compteur = formats/funfacts/file/registre.tsv (1 ligne / scénario).
 # Jamais deux fois le même sujet : liste complète des sujets donnée à l'agent + contrôle de similarité dans queue_check.py.
 # Consigne : formats/funfacts/REFILL.md. Journal : ~/studio-local/logs/refill.log. Pause : ~/studio-local/PAUSE
@@ -18,6 +19,7 @@ git_l(){ flock 9; git "$@"; local r=$?; flock -u 9; return $r; }
 [ -e "$S/PAUSE" ] && { log "en pause"; exit 0; }
 export PATH="$HOME/.local/bin:$PATH"
 [ -r ~/.config/claude-refill.env ] && { set -a; . ~/.config/claude-refill.env; set +a; }   # CLAUDE_CODE_OAUTH_TOKEN (claude setup-token)
+psycho(){ grep -lE '"categorie": *"psycho"' "$F"/*.json 2>/dev/null | grep -c .; }
 total(){ [ -f "$REG" ] && grep -c . "$REG" || echo 0; }
 
 git_l pull -q --rebase --autostash origin studio || log "⚠ git pull a échoué"
@@ -35,6 +37,7 @@ PY
 if [ "$(total)" -ge "$MAX" ]; then rm -f "$MARK"; log "STOP : $MAX scénarios atteints, plus aucune écriture"; exit 0; fi
 n=$(python3 tools/queue_check.py --count)
 [ "$n" -lt "$SEUIL" ] && [ ! -s "$MARK" ] && echo $(( n + PAS )) > "$MARK"     # le repère garde la cible jusqu'à la fin de la recharge
+[ "$(psycho)" -lt 5 ] && [ ! -s "$MARK" ] && echo $(( n + 10 )) > "$MARK"
 if [ -n "${AJOUT:-}" ]; then echo $(( n + AJOUT )) > "$MARK"; log "ajout demandé : +$AJOUT"; fi
 [ -e "$MARK" ] || { log "file : $n scénarios, rien à faire"; exit 0; }
 CIBLE=$(cat "$MARK"); log "recharge : file $n → cible $CIBLE"
@@ -46,6 +49,7 @@ for ((i=1; i<=MAXLOTS; i++)); do
   k=$(( CIBLE - n )); [ "$k" -gt "$LOT" ] && k=$LOT; [ "$k" -gt $(( MAX - t )) ] && k=$(( MAX - t ))
   log "lot $i : file $n, total $t/$MAX → écriture de $k scénarios"
   { sed "s/{{N}}/$k/g" formats/funfacts/REFILL.md
+    [ "$(psycho)" -lt 12 ] && { echo; echo "## Ce lot : les $k scénarios sont TOUS en catégorie psycho (remplace la répartition du §2). Varie : couple, amitié, cerveau, argent."; }
     echo; echo "## Sujets qui existent déjà : n'en refais AUCUN, même reformulé, même sous un autre angle"
     python3 - <<'PY'
 import json, glob

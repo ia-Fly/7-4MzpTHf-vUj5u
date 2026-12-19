@@ -25,7 +25,6 @@ LOG = STUDIO / "logs/auto_run.log"
 PY = str(STUDIO / "venvs/studio/bin/python")
 PARIS = ZoneInfo("Europe/Paris")
 STOCK = 5                       # vidéos prêtes d'avance
-CATS = ["objet", "quotidien", "voiture", "famille", "probleme", "metiers"]
 TRAILER = "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
 
 
@@ -47,6 +46,7 @@ import contextlib
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from voix_choix import choisir  # noqa: E402
+import rotation
 
 
 @contextlib.contextmanager
@@ -99,14 +99,10 @@ def next_item(S):
     items = sorted(FILE.glob("*.json"))
     if not items: return None
     pub = sorted(PUB.glob("*.json"), key=lambda p: json.load(open(p)).get("publie_le", ""))
-    last = [json.load(open(p)).get("categorie") for p in pub[-1:]] + [x["categorie"] for x in S["funfacts_auto"]["pret"][-1:]]
-    last = last[-1] if last else None
-    order = CATS[CATS.index(last) + 1:] + CATS[:CATS.index(last) + 1] if last in CATS else CATS
-    for c in order:                                    # rotation des catégories
-        meme = [p for p in items if json.load(open(p)).get("categorie") == c]
-        if meme:                                       # le sujet au plus fort potentiel d'abord
-            return max(meme, key=lambda p: json.load(open(p)).get("potentiel", 0))
-    return items[0]
+    pret = S["funfacts_auto"]["pret"]; E = [json.load(open(p)) for p in items]
+    passe = [json.load(open(p)).get("categorie") for p in pub[-12:]] + [x["categorie"] for x in pret]
+    e = rotation.choisir(E, passe, rotation.jour_sortie(dt.datetime.now(PARIS), len(pret)))
+    return items[E.index(e)]
 
 
 def reject(p, why):

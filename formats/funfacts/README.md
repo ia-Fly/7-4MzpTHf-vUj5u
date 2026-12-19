@@ -23,7 +23,7 @@ FROMAGISTAN reste un bonus occasionnel.
   1er commentaire = la source. Puis `media.py rm`.
 
 ## Sujets — rotation (Matis, 17/12/2026)
-Varier les sujets ; jamais deux vidéos de la même catégorie à la suite, toutes les catégories passent sur un lot de 10.
+Varier les sujets ; jamais deux vidéos de la même catégorie à la suite, toutes les catégories passent sur un lot de 10. Dès le 30/12/2026 : 1 vidéo sur 3 en `psycho` (couple, psychologie, argent), voir `tools/rotation.py`.
 1. **Voiture** — entretien, conduite, pièges, fonctionnement (frein, boîte, turbo, pneu…).
 2. **Vie de tous les jours** — santé, argent, maison, sommeil, arnaques.
 3. **Famille / couple** — relations, enfants, psychologie du quotidien.

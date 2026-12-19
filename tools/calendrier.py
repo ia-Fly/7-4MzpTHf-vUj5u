@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Calendrier des 30 prochains jours, toutes séries (lecture seule) : date, sujet, accroche, appel à l'action, statut et script.
   python3 tools/calendrier.py      version texte ; la version web est sur la page d'aperçu (/calendrier), recalculée à chaque visite.
-L'ordre des fun facts suit la règle de auto_run.py (rotation des catégories, meilleur potentiel d'abord) : il peut bouger si la file change."""
+L'ordre des fun facts suit tools/rotation.py (la même règle que auto_run.py) : il peut bouger si la file change."""
 import datetime as dt, html, json, re
 from pathlib import Path
 from zoneinfo import ZoneInfo
+import rotation
 REPO = Path(__file__).resolve().parents[1]; FF = REPO / "formats/funfacts"; PARIS = ZoneInfo("Europe/Paris")
-CATS = ["objet", "quotidien", "voiture", "famille", "probleme", "metiers"]          # même ordre que auto_run.py
 JOURS = ["lun.", "mar.", "mer.", "jeu.", "ven.", "sam.", "dim."]
 SERIES = {"funfacts": "Fun fact", "schema": "Schéma", "pixel": "8-bit"}
 lit = lambda p: json.load(open(p))
@@ -22,14 +22,10 @@ def fiche(e, serie, statut):
 def suite_funfacts(S):
     pret = S.get("funfacts_auto", {}).get("pret", []); out = [fiche(lit(FF / f"ep{x['ep']}/episode.json"), "funfacts", "Prête") for x in pret]
     pub = sorted((lit(p) for p in (FF / "file/publies").glob("*.json")), key=lambda e: e.get("publie_le", ""))
-    last = pret[-1]["categorie"] if pret else pub[-1].get("categorie") if pub else None
-    F = [lit(p) for p in sorted((FF / "file").glob("*.json"))]
+    passe = [e.get("categorie") for e in pub[-12:]] + [x["categorie"] for x in pret]
+    F = [lit(p) for p in sorted((FF / "file").glob("*.json"))]; now = dt.datetime.now(PARIS)
     while F:
-        i = CATS.index(last) + 1 if last in CATS else 0
-        for c in CATS[i:] + CATS[:i]:
-            if m := [e for e in F if e.get("categorie") == c]: e = max(m, key=lambda e: e.get("potentiel", 0)); break
-        else: e = F[0]
-        F.remove(e); last = e.get("categorie"); out.append(fiche(e, "funfacts", "Écrite"))
+        e = rotation.choisir(F, passe, rotation.jour_sortie(now, len(out))); F.remove(e); passe.append(e.get("categorie")); out.append(fiche(e, "funfacts", "Écrite"))
     return out
 
 

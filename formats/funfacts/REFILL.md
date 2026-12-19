@@ -22,7 +22,11 @@ Champs : `id`, `categorie`, `theme` (1–2 mots en MAJUSCULES, affiché en haut)
 `source_url`, `preuves`, `legende`, `accroche`, `potentiel`, `scene` (facultatif), `hero`, `hud` (facultatif), `accessoires` (liste, peut être vide), `cartes`,
 `eclate` (seulement si l'objet existe dans `formats/funfacts/engine/eclates/`).
 
-- **categorie** : `voiture`, `quotidien`, `famille`, `metiers`, `objet` ou `probleme`. Répartis à parts égales sur le lot.
+- **categorie** : `psycho`, `voiture`, `quotidien`, `famille`, `metiers`, `objet` ou `probleme`. Un tiers du lot en `psycho`, le reste à parts égales.
+  `psycho` = couple, amitié, psychologie, cerveau, rapport à l'argent (`famille` = enfants et parents). Pour `psycho` : un comportement que la personne
+  reconnaît chez elle ou dans son couple, expliqué par **une étude précise et citée** (université, revue, institut reconnu comme Gottman, APA, CNRS, Inserm).
+  Le script ne dit pas plus que l'étude : un lien n'est pas une cause, un petit groupe n'est pas « tout le monde ». Interdit : « les hommes sont… », « les femmes sont… »,
+  diagnostic, manipulation, pseudo-science. Si l'étude a été contestée ou non reproduite, change de sujet.
 - **script** : français parlé, tutoiement, **55–75 mots** (≈ 20–25 s ; au-delà, les gens partent). Structure qui marche :
   accroche choc (phrase 0) → révélation → preuve chiffrée avec la source citée → détail concret → le bon réflexe →
   `Abonne-toi pour plus de tips.` (mot pour mot) → relance `Et la prochaine fois que …, souviens-toi :`

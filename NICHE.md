@@ -7,7 +7,7 @@
 - Accroches qui reviennent : le comportement reconnaissable (« Les couples qui durent font souvent une chose que les autres négligent »), la phrase ou le geste utile (« La phrase qui calme une dispute en 5 sec. »), le secret pratique (« Personne ne t'en a jamais parlé », @jb.merov 414 k, 158,1x), le danger banal montré tout de suite (soupe au micro-ondes, @lechimiste_fr 994 k, 23,2x).
 - À ne pas copier : généralités sans source sur « les hommes » et « les femmes ». Nos sujets gardent une étude citée.
 - Ces TikTok animés durent 44 à 70 s, les nôtres environ 30 s.
-- **Rien à changer avant le 30/12** (comparaison en cours).
+- **À partir du 30/12** (accord de Matis, 19/12) : 1 fun fact sur 3 en catégorie « psycho » (couple, psychologie, cerveau, argent), toujours avec une étude citée. Règle : `tools/rotation.py`. Rien ne change avant (comparaison en cours).
 
 ## Schémas (public mondial)
 - Le titre est une question à deux réponses ou contre-intuitive : vélo « pour aller à droite, tourne à gauche ? » 841 k (225x), chaise de bureau à 5 pieds 1,1 M (11,8x), languette de canette 378 k (35,9x), tracteur bloqué 630 k (31,7x), rideau d'air des magasins 677 k (308,8x).

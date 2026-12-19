@@ -10,7 +10,7 @@ Ordre : champ « voix » écrit dans l'épisode > mots du thème et du titre > c
 import json, re, sys, unicodedata
 
 VOIX = ("homme", "femme")
-CATEGORIE = {"famille": "femme", "quotidien": "femme", "objet": "femme", "voiture": "homme", "metiers": "homme", "probleme": "homme"}
+CATEGORIE = {"famille": "femme", "psycho": "femme", "quotidien": "femme", "objet": "femme", "voiture": "homme", "metiers": "homme", "probleme": "homme"}
 MOTS = [                                # premier motif trouvé dans thème + titre (sans accents) ; avant la catégorie
     ("femme", r"couple|amour|bebe|enfant|grossesse|sommeil|dormir|peau|ongulaire|cosmetique|maquillage|cheveux|aide a domicile|infirmier|creche"),
     ("homme", r"incendie|feu d|fumee|secours|defibrillateur|pompier|danger|arnaque|fraude|argent|banque|voiture|autoroute|pneu|volant|moto|chantier|outil"),
