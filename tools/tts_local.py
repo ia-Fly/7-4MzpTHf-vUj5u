@@ -2,7 +2,7 @@
 """Voix locale : script -> WAV 48 kHz (meilleure prise par phrase, recollée et post-traitée).
 
   python3 tools/tts_local.py EPISODE.json OUT.wav [--engine elevenlabs|chatterbox|qwen] [--voix homme|femme] [--takes 6]
-          [--ref voix/ref_matis.wav] [--ref-text "..."] [--set k=v ...] [--tempo 1.0] [--pause 0.28]
+          [--ref VOIX.wav] [--ref-text "..."] [--set k=v ...] [--tempo 1.0] [--pause 0.28]
 
   --voix    voix de la banque ~/studio-local/voix/banque/voix.json (sinon champ "voix" de l'épisode, sinon TTS_VOIX).
             Chaque voix a un identifiant ElevenLabs ET une référence locale : même timbre avec les deux moteurs.

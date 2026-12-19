@@ -9,7 +9,10 @@ FROMAGISTAN reste un bonus occasionnel.
 
 ## Choix figés
 - (Ancien circuit Metricool, remplacé par les timers) Heure de publication (Matis, 28/11/2026) : **aléatoire entre 18:00 et 20:00 à Paris**, plus jamais 19:00 pile. `python3 tools/post_time.py` tire l'heure (minute au hasard) ; utilise ses champs `date` et `publicationDate` tels quels.
-- Voix : **Lucas Doré — Casual Narrator** `ULDw9NhSQODAHXxn70tR`, modèle `eleven_v4`, 1 prise. (Matis l'a choisie le 22/11.)
+- Voix (Matis, 19/12/2026, remplace Lucas Doré et la voix clonée de Matis) : deux voix originales créées avec ElevenLabs, banque
+  `~/studio-local/voix/banque/voix.json` : **homme** (Studio Homme, par défaut) et **femme** (Studio Femme, champ `"voix": "femme"` dans l'épisode).
+  ElevenLabs `eleven_v4` d'abord (API, clé dans `~/.config/elevenlabs.env`, `python3 tools/tts_eleven.py cle|credits`) ; crédits épuisés,
+  clé absente ou panne → relève automatique en local (Qwen) **avec le même timbre** (`TTS_SECOURS`). Le moteur utilisé est noté dans `build/voix.json`.
 - Compte ElevenLabs du connecteur = **gratuit** (10 000 caractères/mois). Script ≤ 480 caractères. Si « Free generations are busy » :
   ne pas relancer en boucle ; musique de repli = `ep01/score` (dans la banque : score.mp3, drone sombre) — à stocker dans assets.
 - Rendu : `planches/style.css` + fonts de `assets/fonts` (Anton, Barlow Condensed, JetBrains Mono, Inter) ; `rf2.py URL video out.mp4 DUR t0 n_fin`

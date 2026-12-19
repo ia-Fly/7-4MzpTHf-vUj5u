@@ -104,6 +104,8 @@ def check(path, ep, seen, offline=False):
         E.append("accroche : un mot fort entre *…* (rouge) ou _…_ (menthe)")
     if ep["potentiel"] not in (1, 2, 3, 4, 5):
         E.append("potentiel : note entière de 1 à 5")
+    if ep.get("voix") not in (None, "homme", "femme"):
+        E.append(f"voix inconnue : {ep.get('voix')}")
     if ep.get("scene") not in (None, "personne", "couple", "groupe", "route"):
         E.append(f"scène inconnue : {ep.get('scene')}")
     p0 = len(re.sub(r"[*_]", "", ph[0]).split()) if ph else 99

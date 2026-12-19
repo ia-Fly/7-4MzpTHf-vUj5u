@@ -45,6 +45,9 @@ def sh(cmd, cwd=REPO, check=True, timeout=None):
 
 import contextlib
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from voix_choix import choisir  # noqa: E402
+
 
 @contextlib.contextmanager
 def glock():
@@ -133,8 +136,9 @@ def prepare():
         n = max([k for k, _ in ep_dirs()] + [0]) + 1
         N = f"{n:02d}"; d = FF / f"ep{N}"; d.mkdir()
         ep = json.load(open(p)); ep["num"] = n
+        ep["voix"], why = choisir(ep)              # homme ou femme selon le sujet
         json.dump(ep, open(d / "episode.json", "w"), ensure_ascii=False, indent=1)
-        log(f"prepare : {p.stem} -> ep{N} ({ep['categorie']})")
+        log(f"prepare : {p.stem} -> ep{N} ({ep['categorie']}, voix {ep['voix']} : {why})")
         try:
             t0 = time.time()
             sh(["make", "-C", str(FF), f"N={N}", f"ep{N}/build/final.mp4"], timeout=3 * 3600)
@@ -204,7 +208,7 @@ def publish():
         S = state(); A = S["funfacts_auto"]              # relu : une fabrication a pu finir pendant l'envoi
         S.setdefault("history", []).append({"date": now.date().isoformat(), "network": "instagram", "id": it["id"],
             "format": "funfacts-local-auto", "series": "FUN FACTS", "ep": it["ep"], "duration_s": it["duree_s"],
-            "time": now.strftime("%H:%M Europe/Paris"), "url": m.group(1), "media_id": m.group(2), "auto": True})
+            "time": now.strftime("%H:%M Europe/Paris"), "url": m.group(1), "media_id": m.group(2), "auto": True, "voix": ep.get("voix")})
         A["pret"] = [x for x in A["pret"] if x["ep"] != it["ep"]]
         ep["publie_le"] = now.isoformat(timespec="seconds"); ep["url"] = m.group(1)
         PUB.mkdir(parents=True, exist_ok=True)

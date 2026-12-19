@@ -44,6 +44,7 @@ Champs : `id`, `categorie`, `theme` (1–2 mots en MAJUSCULES, affiché en haut)
   au regard de la source (pas d'exagération). Ex. `TON CONGÉLO|CONSOMME *+30 %*`.
 - **potentiel** : note honnête de 1 à 5 (« est-ce que je l'enverrais à un ami ? »). 5 = surprenant ET concerne tout le monde ;
   1 = consigne connue ou métier lointain. **N'écris pas de sujet à 1 ou 2** : cherche-en un autre. Les meilleurs passent en premier.
+- **voix** : ne mets rien, elle est choisie automatiquement selon le sujet (`tools/voix_choix.py`). `"homme"` ou `"femme"` seulement si le sujet l'impose.
 - **scene** : décor animé : `personne` (défaut, tient l'objet `hero`), `couple`, `groupe`, `route`.
 - **source** : une page **officielle ou très fiable** (organisme public, ministère, Santé publique France, ameli, INRS,
   ANSES, ADEME, Sécurité routière, service-public, OMS, NHS, CDC, fabricant pour ses propres produits, grand média

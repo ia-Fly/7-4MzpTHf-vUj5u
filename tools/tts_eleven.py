@@ -65,3 +65,29 @@ def genere(texte, voice_id, dest, modele="eleven_v4", episode="?"):
         f.write(json.dumps({"date": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "episode": episode, "name": dest.name,
                             "what": f"voix {voice_id} {modele} (API)", "credits": float(cout or len(texte))}, ensure_ascii=False) + "\n")
     return dest
+
+
+def installe_cle():
+    """python3 tools/tts_eleven.py cle : saisie masquée, écrite en 600. Aucun crédit dépensé."""
+    import getpass, os
+    k = getpass.getpass("Clé API ElevenLabs (rien ne s'affiche) : ").strip()
+    if len(k) < 20: raise SystemExit("clé trop courte, rien n'a été écrit")
+    fd = os.open(CLE, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+    with os.fdopen(fd, "w") as f: f.write(f"ELEVENLABS_API_KEY={k}\n")
+    os.chmod(CLE, 0o600); print(f"clé enregistrée dans {CLE}"); credits()
+
+
+def credits():
+    req = urllib.request.Request("https://api.elevenlabs.io/v1/user/subscription", headers={"xi-api-key": cle()})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r: s = json.load(r)
+        print(f"crédits restants : {s['character_limit'] - s['character_count']} / {s['character_limit']} (offre {s['tier']})")
+    except urllib.error.HTTPError as e:
+        print(f"lecture des crédits impossible (HTTP {e.code}) : clé invalide, ou sans le droit « User : Read »")
+
+
+if __name__ == "__main__":
+    import sys
+    try: {"cle": installe_cle, "credits": credits}[sys.argv[1]]()
+    except (IndexError, KeyError): raise SystemExit("usage : tts_eleven.py cle | credits")
+    except Indispo as e: raise SystemExit(str(e))
