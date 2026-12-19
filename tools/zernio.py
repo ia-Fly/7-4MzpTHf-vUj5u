@@ -31,6 +31,11 @@ class Erreur(Exception):
     pass
 
 
+def dossier(num):
+    """sNN = schéma animé, sinon fun fact."""
+    return REPO / "formats/schema" / num if num.startswith("s") else FF / f"ep{num}"
+
+
 def maintenant(): return dt.datetime.now(PARIS).isoformat(timespec="seconds")
 def log(*a): print(f"{dt.datetime.now(PARIS):%Y-%m-%d %H:%M:%S}", *a, flush=True)
 
@@ -136,7 +141,7 @@ def options(ep):
 
 
 def publie(E, vid, num):
-    d = FF / f"ep{num}"; f = d / "build/final.mp4"; ep = json.load(open(d / "episode.json"))
+    d = dossier(num); f = d / "build/final.mp4"; ep = json.load(open(d / "episode.json"))
     if ep.get("id") != vid or not f.is_file(): raise Erreur(f"vidéo introuvable pour {vid} (ep{num})")
     v = E["videos"].setdefault(vid, {"ep": num, "essais": 0})
     if v.get("post_id"): raise Erreur(f"{vid} déjà envoyée sur {NOM}")

@@ -48,7 +48,7 @@ def ailleurs(reseau):
     """Vues des vidéos envoyées sur TikTok ou YouTube, par sujet."""
     f = STUDIO / reseau / "etat.json"
     V = json.load(open(f))["videos"] if f.exists() else {}
-    ids = {v["post_id"]: (k, v["compte"]) for k, v in V.items() if v.get("post_id")}
+    ids = {v["post_id"]: (k, v["compte"]) for k, v in V.items() if v.get("post_id") and not str(v["ep"]).startswith("s")}
     out = {}
     for c in {c for _, c in ids.values()}:
         cur = None
@@ -76,6 +76,8 @@ def compare(R, cle):
 
 def main():
     now = dt.datetime.now(PARIS); tous = reels()
+    schemas = [x for x in tous if x["format"] == "schema-auto" and x["skip"] and now - x["t"] > MUR]
+    tous = [x for x in tous if x["format"] != "schema-auto"]        # série à part : ne fausse pas la comparaison des fun facts
     R = [x for x in tous if x["t"] >= DEPUIS and now - x["t"] > MUR and x["skip"]]
     C = {t: compare(R, k) for t, k in (("Voix", "voix"), ("Créneau", "creneau"), ("Catégorie", "categorie"))}
     if "--consigne" in sys.argv:
@@ -95,6 +97,7 @@ def main():
     for t, (l, c, assez) in C.items():
         if l: o += ["", f"## {t}"] + l + ["", "→ " + (f"Tendance : {c}." if c else "Pas de vraie différence." if assez else f"Trop tôt pour conclure ({MINI} vidéos minimum de chaque côté).")]
         if l and t == "Voix": o.append("(La voix est choisie selon le sujet : l'écart peut venir du sujet, pas de la voix.)")
+    if schemas: o += ["", "## Schémas animés", f"- {len(schemas)} vidéos depuis le début, {med(schemas, 'vues'):.0f} vues (médiane), {med(schemas, 'skip'):.0f} % partis avant 3 s"]
     o += ["", "## Autres réseaux"]
     for r in ("tiktok", "youtube"):
         nom = {"tiktok": "TikTok", "youtube": "YouTube"}[r]

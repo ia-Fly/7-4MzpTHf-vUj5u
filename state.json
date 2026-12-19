@@ -1060,5 +1060,18 @@
         "erreur": "conteneur créé : 18056854700638857\nErreur API HTTP 400 : Request processing failed (code None/ProcessingFailedError)\n"
       }
     ]
+  },
+  "schema_auto": {
+    "debut": "2026-12-31",
+    "intervalle_jours": 2,
+    "pret": [
+      {
+        "id": "ascenseur-descend-a-vide",
+        "ep": "s01",
+        "theme": "ville",
+        "duree_s": 12,
+        "pret_le": "2026-12-19T23:15:16+01:00"
+      }
+    ]
   }
 }

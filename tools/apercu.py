@@ -3,7 +3,8 @@
 
   python3 tools/apercu.py ADRESSE PORT     (service systemd user : apercu-videos.service, adresse Tailscale uniquement)
 
-Sert seulement final.mp4 / couverture.jpg des épisodes prêts et les essais de voix ~/studio-local/voix/ecoute/*.mp3.
+Sert seulement final.mp4 / couverture.jpg des épisodes prêts les essais de voix ~/studio-local/voix/ecoute/*.mp3
+et les essais vidéo ~/studio-local/essais/a_voir/*.mp4 (+ .jpg du même nom), jamais publiés.
 """
 import datetime as dt, html, http.server, json, os, re, subprocess, sys
 from pathlib import Path
@@ -12,6 +13,8 @@ from zoneinfo import ZoneInfo
 REPO = Path(__file__).resolve().parents[1]
 FF = REPO / "formats/funfacts"
 ECOUTE = Path.home() / "studio-local/voix/ecoute"
+ESSAIS = Path.home() / "studio-local/essais/a_voir"
+SCH = REPO / "formats/schema"
 PARIS = ZoneInfo("Europe/Paris")
 CRENEAUX = (9, 19)
 BILANS = Path.home() / "studio-local/stats/bilans"
@@ -39,11 +42,23 @@ def heures(n):
 
 def page():
     S = etat(); P = S["funfacts_auto"]["pret"]; o = []
+    E = sorted(ESSAIS.glob("*.mp4"), key=lambda f: -f.stat().st_mtime)
+    if E: o.append("<h2>Essais vidéo</h2><p class=h>Pour test seulement : pas dans la file de publication</p>")
+    for f in E:
+        n = html.escape(f.stem)
+        o.append(f'<p>{n.replace("_", " ")}</p><video controls loop playsinline preload=none poster="/essai/{n}.jpg" src="/essai/{n}.mp4"></video>'
+                 f'<p><a href="/essai/{n}.mp4" download>Télécharger</a></p>')
     for x, h in zip(P, heures(len(P))):
         e = x["ep"]; j = json.load(open(FF / f"ep{e}/episode.json"))
         cap = f"{j['legende'].strip()}\n\nSource : {j['source_nom']}"
         o.append(f'<h2>Ép. {e} · {html.escape(j["titre"])}</h2><p class=h>Publication : {h}</p><video controls playsinline preload=none '
                  f'poster="/ep{e}.jpg" src="/ep{e}.mp4"></video><p>{html.escape(cap)}</p><a href="/ep{e}.mp4" download>Télécharger</a>')
+    A = S.get("schema_auto", {}); A = A.get("pret", [])
+    if A: o.append("<h2>Schémas animés à venir</h2><p class=h>Un jour sur deux vers 16 h</p>")
+    for x in A:
+        e = x["ep"]; j = json.load(open(SCH / e / "episode.json"))
+        o.append(f'<h2>{e} · {html.escape(j["titre"])}</h2><video controls loop playsinline preload=none poster="/{e}.jpg" src="/{e}.mp4"></video>'
+                 f'<p>{html.escape(j["legende"].strip())}\n\nSource : {html.escape(j["source_nom"])}</p><a href="/{e}.mp4" download>Télécharger</a>')
     if not P: o.append("<p>Aucune vidéo prête pour l'instant.</p>")
     V = sorted(ECOUTE.glob("*.mp3"))
     if V: o.append("<h2>Essais de voix</h2>" + "".join(f'<p>{html.escape(f.stem.replace("_", " "))}</p><audio controls preload=none src="/voix/{f.name}"></audio>' for f in V))
@@ -73,8 +88,14 @@ class H(http.server.BaseHTTPRequestHandler):
             if any(x["ep"] == m[1] for x in etat()["funfacts_auto"]["pret"]):
                 p = FF / f"ep{m[1]}/build" / ("final.mp4" if m[2] == "mp4" else "couverture.jpg")
             t = "video/mp4" if m[2] == "mp4" else "image/jpeg"
+        elif m := re.fullmatch(r"/(s\d+)\.(mp4|jpg)", n):
+            if any(x["ep"] == m[1] for x in etat().get("schema_auto", {}).get("pret", [])):
+                p = SCH / m[1] / "build" / ("final.mp4" if m[2] == "mp4" else "couverture.jpg")
+            t = "video/mp4" if m[2] == "mp4" else "image/jpeg"
         elif m := re.fullmatch(r"/voix/([\w-]+\.mp3)", n):
             p, t = ECOUTE / m[1], "audio/mpeg"
+        elif m := re.fullmatch(r"/essai/([\w-]+\.(mp4|jpg))", n):
+            p, t = ESSAIS / m[1], "video/mp4" if m[2] == "mp4" else "image/jpeg"
         if not p or not p.is_file(): return self.send_error(404)
         size = p.stat().st_size; a, b = 0, size - 1
         r = re.fullmatch(r"bytes=(\d+)-(\d*)", self.headers.get("Range", ""))

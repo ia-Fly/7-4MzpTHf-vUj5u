@@ -28,7 +28,7 @@ def fetch():
         except SystemExit: continue                                   # un Reel sans statistiques ne bloque pas les autres
         v = {d["name"]: d["values"][0]["value"] for d in ins["data"]}
         h = meta.get(x["id"], {})
-        out.append({"id": x["id"], "sujet": h.get("id"), "voix": h.get("voix"), "titre": (x.get("caption") or "").split("\n")[0][:90], "le": x["timestamp"],
+        out.append({"id": x["id"], "sujet": h.get("id"), "voix": h.get("voix"), "format": h.get("format"), "titre": (x.get("caption") or "").split("\n")[0][:90], "le": x["timestamp"],
                     "duree": h.get("duration_s"), "url": x["permalink"], "vues": v.get("views", 0), "portee": v.get("reach", 0),
                     "regarde_s": round(v.get("ig_reels_avg_watch_time", 0) / 1000, 1), "skip": v.get("reels_skip_rate"),
                     "likes": v.get("likes", 0), "com": v.get("comments", 0), "partages": v.get("shares", 0), "enreg": v.get("saved", 0)})
@@ -43,7 +43,7 @@ def main():
         for x in R: print(f"{x['le'][:16]} {x['vues']:>5} vues  {x['regarde_s']:>5} s  skip {x['skip']} %  {x['partages']} part.  {x['enreg']} enr.  {x['titre'][:60]}")
         return
     lim = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=48)
-    R = [x for x in R if dt.datetime.strptime(x["le"], "%Y-%m-%dT%H:%M:%S%z") < lim and x["le"] >= "2026-11-22" and x["skip"]]
+    R = [x for x in R if dt.datetime.strptime(x["le"], "%Y-%m-%dT%H:%M:%S%z") < lim and x["le"] >= "2026-11-22" and x["skip"] and x["format"] != "schema-auto"]
     if len(R) < 4: return
     R.sort(key=lambda x: x["skip"])
     L = lambda x: f"- « {x['titre']} » : {x['skip']} % partis avant 3 s, {x['regarde_s']} s regardées, {x['vues']} vues, {x['partages']} partages, {x['enreg']} enregistrements"

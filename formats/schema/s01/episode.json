@@ -1,0 +1,17 @@
+{
+ "id": "ascenseur-descend-a-vide",
+ "theme": "ville",
+ "titre": "L'ascenseur descend à vide : le moteur se repose, ou il force ?",
+ "reponse": "Il force : le contrepoids est plus lourd que la cabine vide, il faut donc le remonter, autant qu'en montée pleine.",
+ "hypotheses": "Contrepoids = cabine + 50 % de la charge ; frottements et poids des câbles négligés ; valeurs types.",
+ "source_nom": "TK Elevator (fabricant d'ascenseurs)",
+ "source_url": "https://tkelevator.com/us-en/tools/classroom-on-demand/counterweights.html",
+ "preuves": ["plus part of the passenger load (40 to 50% of its rated load) determines the weight of the counterweights", "travel up and down in the opposite direction from the elevator cab"],
+ "verifs": [
+  {"t": 2, "mesure": "force", "calcul": "(1100-800)*9.8/1000"},
+  {"t": 8, "mesure": "force", "calcul": "(800+8*75-1100)*9.8/1000"},
+  {"t": 8, "mesure": "m", "calcul": "800+8*75"},
+  {"t": 5, "mesure": "ecart", "calcul": "abs(800+4*75-1100)"}
+ ],
+ "legende": "L'ascenseur descend à vide : le moteur se repose, ou il force ? 🛗\nIl force ! Le contrepoids pèse la cabine + environ la moitié de la charge maximale. Cabine vide, c'est lui le plus lourd : il faut le remonter.\nÀ 4 personnes sur 8, tout s'équilibre.\nTu avais la bonne réponse ? Dis-le en commentaire 👇\nValeurs types, frottements ignorés.\n🤖 Vidéo réalisée avec l'IA\n#lesaviezvous #physique #ascenseur #commentcamarche #science"
+}

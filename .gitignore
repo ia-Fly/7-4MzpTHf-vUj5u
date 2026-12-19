@@ -3,3 +3,4 @@ __pycache__/
 out/
 build/
 formats/funfacts/file/brouillons/
+formats/schema/brouillons/
