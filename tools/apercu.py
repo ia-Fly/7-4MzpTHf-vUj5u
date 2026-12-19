@@ -10,6 +10,9 @@ import datetime as dt, html, http.server, json, os, re, subprocess, sys
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import calendrier  # noqa: E402
+
 REPO = Path(__file__).resolve().parents[1]
 FF = REPO / "formats/funfacts"
 ECOUTE = Path.home() / "studio-local/voix/ecoute"
@@ -67,7 +70,7 @@ def page():
     pub = [h for h in S.get("history", []) if h.get("auto") and h.get("url")][-5:][::-1]
     if pub: o.append("<h2>Dernières publiées</h2>" + "".join(f'<p><a href="{html.escape(h["url"])}">Ép. {h["ep"]} · {h["date"]} {h["time"][:5]}</a></p>' for h in pub))
     return (f'<!doctype html><html lang=fr><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">'
-            f"<title>Vidéos à venir</title><style>{CSS}</style><h1>Vidéos à venir ({len(P)})</h1>" + "".join(o)).encode()
+            f"<title>Vidéos à venir</title><style>{CSS}</style><h1>Vidéos à venir ({len(P)})</h1><p><a href=\"/calendrier\">Calendrier des 30 prochains jours</a></p>" + "".join(o)).encode()
 
 
 class H(http.server.BaseHTTPRequestHandler):
@@ -77,8 +80,8 @@ class H(http.server.BaseHTTPRequestHandler):
 
     def envoi(self, corps):
         n = self.path.split("?")[0]
-        if n == "/":
-            b = page(); self.send_response(200)
+        if n in ("/", "/calendrier"):
+            b = page() if n == "/" else calendrier.page(); self.send_response(200)
             for k, v in (("Content-Type", "text/html; charset=utf-8"), ("Content-Length", len(b)), ("Cache-Control", "no-store")): self.send_header(k, str(v))
             self.end_headers()
             if corps: self.wfile.write(b)
