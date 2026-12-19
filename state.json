@@ -1071,6 +1071,13 @@
         "theme": "ville",
         "duree_s": 12,
         "pret_le": "2026-12-19T23:15:16+01:00"
+      },
+      {
+        "id": "pates-feu-fort-cuisson",
+        "ep": "s02",
+        "theme": "cuisine",
+        "duree_s": 15,
+        "pret_le": "2026-12-19T23:22:24+01:00"
       }
     ]
   }

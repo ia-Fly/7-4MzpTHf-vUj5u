@@ -1,0 +1,18 @@
+{
+ "id": "pates-feu-fort-cuisson",
+ "theme": "cuisine",
+ "titre": "Pâtes : tu montes le feu à fond, elles cuisent plus vite, ou pas ?",
+ "reponse": "Pas plus vite : une fois que l'eau bout, elle reste à 100 °C ; le feu en plus ne fait que produire plus de vapeur.",
+ "hypotheses": "Casserole ouverte au niveau de la mer ; 3 L d'eau, 500 g de pâtes à 20 °C (capacité thermique 1,8 kJ/kg/°C) ; chaleur reçue par l'eau 1,2 kW (feu moyen) ou 2,4 kW (feu fort) ; pertes de la casserole fixées à 0,3 kW ; chaleur de vaporisation 2 256 kJ/kg (40,65 kJ/mol) ; retour à l'ébullition accéléré 20 fois.",
+ "source_nom": "Wikipédia (en) : Boiling",
+ "source_url": "https://en.wikipedia.org/wiki/Boiling",
+ "preuves": ["Once boiling has started and provided that boiling remains stable and the pressure is constant, the temperature of the boiling liquid remains constant.", "High elevation cooking generally takes longer since boiling point is a function of atmospheric pressure"],
+ "verifs": [
+  {"t": 8, "mesure": "vap", "calcul": "(2.4-0.3)/2256*60000"},
+  {"t": 13, "mesure": "vap", "calcul": "(1.2-0.3)/2256*60000"},
+  {"t": 8, "mesure": "T", "calcul": "100"},
+  {"t": 3, "mesure": "T", "calcul": "(3*4.18*100+0.5*1.8*20)/(3*4.18+0.5*1.8)+(3-1.6)*20*(1.2-0.3)/(3*4.18+0.5*1.8)"},
+  {"t": 3, "mesure": "chauffe", "calcul": "1.2-0.3"}
+ ],
+ "legende": "Pâtes : tu montes le feu à fond, elles cuisent plus vite, ou pas ? 🍝\nPas plus vite ! Tant que l'eau bout, elle reste bloquée à 100 °C. Le feu en plus ne la rend pas plus chaude : il transforme juste plus d'eau en vapeur. Le feu fort n'aide qu'à faire rebouillir l'eau après avoir mis les pâtes.\nTu laisses le feu à fond, toi ? Dis-le en commentaire 👇\nValeurs types, casserole ouverte au niveau de la mer, pertes simplifiées.\n🤖 Vidéo réalisée avec l'IA\n#lesaviezvous #cuisine #pates #physique #astuce"
+}
