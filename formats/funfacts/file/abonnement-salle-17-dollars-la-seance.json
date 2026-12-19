@@ -1,0 +1,38 @@
+{
+ "id": "abonnement-salle-17-dollars-la-seance",
+ "categorie": "quotidien",
+ "theme": "ARGENT",
+ "titre": "L'abonnement de salle payé pour ne pas y aller",
+ "script": "Ta salle de sport, tu la paies pour *ne pas* y aller. Des économistes ont suivi trois clubs américains. Les abonnés à plus de *soixante-dix dollars* par mois venaient *quatre virgule trois* fois par mois. Soit plus de *dix-sept dollars* la séance, contre _dix_ avec une carte. Le bon réflexe : _choisis la formule_ selon tes vraies séances. Abonne-toi pour plus de tips. Et la prochaine fois que tu renouvelles ton abonnement, souviens-toi :",
+ "source_nom": "DellaVigna & Malmendier · American Economic Review (2006)",
+ "source_url": "https://ideas.repec.org/a/aea/aecrev/v96y2006i3p694-719.html",
+ "preuves": [
+  "flat monthly fee of over $70 attend on average 4.3 times per month",
+  "price per expected visit of more than $17",
+  "they could pay $10 per visit using a 10-visit pass"
+ ],
+ "legende": "Ton abonnement de salle te coûte peut-être bien plus cher par séance que prévu 💸\nÉtude (American Economic Review) : abonnés à plus de 70 $/mois = 4,3 visites/mois, soit plus de 17 $ la séance, contre 10 $ avec une carte de 10 entrées.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#argent #sport #économies #psychologie #lesaviezvous",
+ "accroche": "TA SALLE DE SPORT|*TE COÛTE* PLUS",
+ "potentiel": 5,
+ "scene": "personne",
+ "hero": {
+  "picto": "muscle"
+ },
+ "hud": {
+  "label": "PRIX/SÉANCE",
+  "etats": [
+   {"phrase": 0, "niveau": 2, "texte": "TROP CHER", "couleur": "rouge"},
+   {"phrase": 3, "quand": "dix-sept", "niveau": 1, "texte": "+17 $", "couleur": "rouge"},
+   {"phrase": 4, "niveau": 5, "texte": "AJUSTÉ", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 1, "fin": 1, "picto": "calendrier", "cote": "gauche"},
+  {"phrase": 3, "quand": "carte", "fin": 3, "picto": "argent_billet", "cote": "droite"}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 2, "titre": "AM. ECON. REVIEW", "coin": "3 CLUBS", "picto": "document", "texte": "VISITES PAR MOIS", "tampon": "4,3"},
+  {"type": "comparaison", "phrase": 3, "quand": "carte", "gauche": {"picto": "carte_bancaire", "label": "ABONNÉ : 17 $", "couleur": "rouge"}, "droite": {"picto": "argent_billet", "label": "CARTE : 10 $", "couleur": "menthe"}},
+  {"type": "conseil", "phrase": 4, "quand": "choisis la formule", "picto": "calendrier", "texte": "COMPTE TES SÉANCES", "couleur": "menthe"}
+ ]
+}

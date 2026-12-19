@@ -1,0 +1,39 @@
+{
+ "id": "pneu-neuf-deja-cinq-ans",
+ "categorie": "objet",
+ "theme": "OBJET",
+ "titre": "Ton pneu neuf peut avoir déjà 5 ans",
+ "script": "Ton pneu neuf a peut-être déjà *cinq ans*. Selon Continental, un pneu bien stocké de cinq ans maximum peut être vendu _comme neuf_. Son âge est sur le flanc : les *quatre derniers chiffres* du code, souvent après DOT. Au-delà de *dix ans*, Continental conseille de le remplacer. Le bon réflexe : _lis ce code_ avant de payer. Abonne-toi pour plus de tips. Et la prochaine fois que tu changes tes pneus, souviens-toi :",
+ "source_nom": "Continental (fabricant) · âge des pneus",
+ "source_url": "https://www.continental-tires.com/fr/fr/tire-knowledge/tire-age/",
+ "preuves": [
+  "âgé de 5 ans maximum, peut être vendu comme un pneu neuf",
+  "Les quatre derniers chiffres de la chaîne entière identifient la date de fabrication",
+  "tous les pneus de plus de 10 ans"
+ ],
+ "legende": "Ton pneu « neuf » peut déjà avoir 5 ans 🛞\nSelon Continental, un pneu bien stocké de 5 ans maximum peut être vendu comme neuf. Sa date de fabrication = les 4 derniers chiffres du code sur le flanc (souvent après « DOT »). Au-delà de 10 ans : à remplacer.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#voiture #pneus #astuce #sécuritéroutière #lesaviezvous",
+ "accroche": "TON PNEU NEUF|A *5 ANS* ?",
+ "potentiel": 4,
+ "scene": "personne",
+ "hero": {
+  "picto": "voiture"
+ },
+ "hud": {
+  "label": "ÂGE PNEU",
+  "etats": [
+   {"phrase": 0, "niveau": 3, "texte": "NEUF ?", "couleur": "blanc"},
+   {"phrase": 2, "quand": "quatre derniers chiffres", "niveau": 4, "texte": "DATÉ", "couleur": "menthe"},
+   {"phrase": 3, "quand": "dix ans", "niveau": 1, "texte": "10 ANS MAX", "couleur": "rouge"},
+   {"phrase": 4, "niveau": 5, "texte": "VÉRIFIÉ", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 2, "fin": 2, "picto": "loupe", "cote": "droite"},
+  {"phrase": 3, "fin": 3, "picto": "calendrier", "cote": "gauche", "couleur": "rouge"}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 1, "titre": "CONTINENTAL", "coin": "FABRICANT", "picto": "document", "texte": "5 ANS MAX = NEUF", "tampon": "AUTORISÉ"},
+  {"type": "bulle", "phrase": 2, "quand": "quatre derniers chiffres", "picto": "loupe", "texte": "4 DERNIERS CHIFFRES", "couleur": "blanc"},
+  {"type": "conseil", "phrase": 4, "quand": "lis ce code", "picto": "check", "texte": "LIS LE CODE", "couleur": "menthe"}
+ ]
+}

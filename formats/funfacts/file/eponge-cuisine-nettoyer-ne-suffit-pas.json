@@ -1,0 +1,38 @@
+{
+ "id": "eponge-cuisine-nettoyer-ne-suffit-pas",
+ "categorie": "probleme",
+ "theme": "CUISINE",
+ "titre": "Nettoyer ton éponge de cuisine ne suffit pas",
+ "script": "Nettoyer ton éponge de cuisine ne suffit pas. Des chercheurs ont analysé des éponges usagées au microscope. Ils y ont trouvé jusqu'à *cinquante-quatre milliards* de bactéries par centimètre cube. Et dans les éponges nettoyées régulièrement, deux bactéries proches d'espèces *pathogènes* étaient même plus présentes. Leur conseil : _remplace ton éponge_, par exemple chaque semaine. Abonne-toi pour plus de tips. Et la prochaine fois que tu rinces ton éponge, souviens-toi :",
+ "source_nom": "Scientific Reports (Nature), Cardinale et al., 2017",
+ "source_url": "https://www.nature.com/articles/s41598-017-06055-9",
+ "preuves": [
+  "local densities of up to 5.4",
+  "showed significantly greater proportions in regularly sanitized sponges",
+  "regular (and easily affordable) replacement of kitchen sponges, for example, on a weekly basis"
+ ],
+ "legende": "Ton éponge de cuisine, la nettoyer ne suffit pas 🧽\nÉtude (Scientific Reports, 2017) : jusqu'à 54 milliards de bactéries par cm³, et certaines bactéries proches d'espèces pathogènes plus présentes dans les éponges nettoyées régulièrement. Conseil des chercheurs : la remplacer, par exemple chaque semaine.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#cuisine #hygiène #maison #astuce #lesaviezvous",
+ "accroche": "TON ÉPONGE|*NETTOYÉE* ?",
+ "potentiel": 4,
+ "scene": "personne",
+ "hero": {
+  "picto": "goutte"
+ },
+ "hud": {
+  "label": "BACTÉRIES",
+  "etats": [
+   {"phrase": 0, "niveau": 3, "texte": "PROPRE ?", "couleur": "blanc"},
+   {"phrase": 2, "niveau": 5, "texte": "COLONIE", "couleur": "rouge"},
+   {"phrase": 4, "quand": "remplace", "niveau": 1, "texte": "NEUVE", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 1, "quand": "microscope", "fin": 1, "picto": "loupe", "cote": "droite"},
+  {"phrase": 3, "fin": 3, "picto": "alerte", "cote": "gauche", "couleur": "rouge"}
+ ],
+ "cartes": [
+  {"type": "chiffre", "phrase": 2, "quand": "cinquante-quatre", "valeur": "54 MILLIARDS", "titre": "PAR CM³", "texte": "BACTÉRIES", "couleur": "rouge"},
+  {"type": "etude", "phrase": 3, "titre": "SCIENTIFIC REPORTS", "coin": "2017", "picto": "loupe", "texte": "ÉPONGES NETTOYÉES", "tampon": "PAS MIEUX"},
+  {"type": "conseil", "phrase": 4, "quand": "remplace", "picto": "calendrier", "texte": "CHANGE-LA CHAQUE SEMAINE", "couleur": "menthe"}
+ ]
+}

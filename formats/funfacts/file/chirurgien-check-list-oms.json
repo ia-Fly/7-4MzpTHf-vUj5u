@@ -1,0 +1,38 @@
+{
+ "id": "chirurgien-check-list-oms",
+ "categorie": "metiers",
+ "theme": "CHIRURGIEN",
+ "titre": "La liste à cocher qui sauve des vies au bloc",
+ "script": "Avant de t'opérer, ton chirurgien suit une simple liste à cocher. C'est la check-list de sécurité chirurgicale de l'OMS. Testée sur plus de sept mille patients, elle a fait chuter les décès après une grosse opération de *plus de quarante pour cent*. Et les complications graves d'*un tiers*. Alors si l'équipe te redemande ton nom au bloc, _réponds patiemment_. Abonne-toi pour plus de tips. Et la prochaine fois que tu entres au bloc, souviens-toi :",
+ "source_nom": "Organisation mondiale de la santé (OMS)",
+ "source_url": "https://www.who.int/news/item/11-12-2010-checklist-helps-reduce-surgical-complications-deaths",
+ "preuves": [
+  "Inpatient deaths following major operations fell by more than 40% (from 1.5% to 0.8%)",
+  "a reduction of one third",
+  "7688 patients"
+ ],
+ "legende": "Au bloc, une simple liste à cocher sauve des vies 🩺\nCheck-list de sécurité chirurgicale de l'OMS : sur 7 688 patients, décès après une opération majeure en baisse de plus de 40 % (de 1,5 % à 0,8 %), complications graves en baisse d'un tiers.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#chirurgie #santé #métier #hôpital #lesaviezvous",
+ "accroche": "LA LISTE QUI|*SAUVE* AU BLOC",
+ "potentiel": 4,
+ "scene": "personne",
+ "hero": {
+  "picto": "document"
+ },
+ "hud": {
+  "label": "RISQUE",
+  "etats": [
+   {"phrase": 0, "niveau": 3, "texte": "BLOC", "couleur": "blanc"},
+   {"phrase": 2, "quand": "quarante", "niveau": 1, "texte": "-40 %", "couleur": "menthe"},
+   {"phrase": 3, "niveau": 1, "texte": "-1/3", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 1, "fin": 1, "picto": "check", "cote": "droite", "couleur": "menthe"},
+  {"phrase": 3, "fin": 3, "picto": "coeur", "cote": "gauche"}
+ ],
+ "cartes": [
+  {"type": "chiffre", "phrase": 2, "quand": "quarante", "valeur": "-40 %", "compteur": true, "titre": "OMS", "texte": "DE DÉCÈS", "couleur": "menthe"},
+  {"type": "etude", "phrase": 3, "titre": "OMS", "coin": "7 688 PATIENTS", "picto": "document", "texte": "COMPLICATIONS GRAVES", "tampon": "-1/3"},
+  {"type": "conseil", "phrase": 4, "quand": "réponds patiemment", "picto": "check", "texte": "RÉPONDS PATIEMMENT", "couleur": "menthe"}
+ ]
+}

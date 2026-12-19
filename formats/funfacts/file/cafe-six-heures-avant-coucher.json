@@ -1,0 +1,38 @@
+{
+ "id": "cafe-six-heures-avant-coucher",
+ "categorie": "quotidien",
+ "theme": "SOMMEIL",
+ "titre": "Le café six heures avant de dormir",
+ "script": "Ton café de fin d'après-midi raccourcit ta nuit, sans que tu le sentes. Des chercheurs ont donné l'équivalent de *deux à trois tasses*, six heures avant le coucher. Résultat : plus d'*une heure* de sommeil en moins. Et les participants ne s'en rendaient *même pas compte*. Le bon réflexe : _ton dernier café_ six heures avant de dormir. Abonne-toi pour plus de tips. Et la prochaine fois que tu prends un café l'après-midi, souviens-toi :",
+ "source_nom": "American Academy of Sleep Medicine (Drake et al., 2013)",
+ "source_url": "https://www.sciencedaily.com/releases/2013/11/131114155838.htm",
+ "preuves": [
+  "objectively measured total sleep time was dramatically reduced (more than one hour)",
+  "participants were unaware of this sleep disturbance",
+  "400 mg of caffeine (about 2-3 cups of coffee)"
+ ],
+ "legende": "Ton café de 17 h peut te coûter plus d'une heure de sommeil ☕\nÉtude (Académie américaine de médecine du sommeil) : 400 mg de caféine 6 h avant le coucher = plus d'1 h de sommeil en moins… sans que les participants s'en rendent compte.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#sommeil #café #santé #astuce #lesaviezvous",
+ "accroche": "TON CAFÉ DE 17 H|*VOLE* TA NUIT",
+ "potentiel": 5,
+ "scene": "personne",
+ "hero": {
+  "picto": "cafe"
+ },
+ "hud": {
+  "label": "SOMMEIL",
+  "etats": [
+   {"phrase": 0, "niveau": 4, "texte": "NORMAL ?", "couleur": "blanc"},
+   {"phrase": 2, "niveau": 2, "texte": "-1 H", "couleur": "rouge"},
+   {"phrase": 4, "niveau": 5, "texte": "PROTÉGÉ", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 2, "fin": 3, "picto": "lit", "cote": "droite"},
+  {"phrase": 4, "fin": 4, "picto": "horloge", "cote": "gauche"}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 1, "titre": "AASM", "coin": "6 H AVANT", "picto": "document", "texte": "2 À 3 TASSES", "tampon": "TESTÉ"},
+  {"type": "chiffre", "phrase": 2, "quand": "une heure", "valeur": "-1 H", "titre": "SOMMEIL MESURÉ", "texte": "PAR NUIT", "couleur": "rouge"},
+  {"type": "conseil", "phrase": 4, "quand": "dernier café", "picto": "horloge", "texte": "6 H AVANT DE DORMIR", "couleur": "menthe"}
+ ]
+}
