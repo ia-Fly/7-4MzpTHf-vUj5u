@@ -1,0 +1,23 @@
+{
+ "id": "agrafeuse-enclume-plie-pattes",
+ "theme": "bureau",
+ "titre": "Qui plie les pattes de l'agrafe ?",
+ "reponse": "La lame pousse l'agrafe de tête hors de la barrette, ses pattes traversent les feuilles puis glissent dans les deux rainures courbes de l'enclume, la petite plaque sous le papier, qui les replient vers le centre.",
+ "hypotheses": "Agrafeuse de bureau simplifiée, coupe au niveau de l'agrafe de tête, enclume en position « permanente » (pattes repliées vers l'intérieur), dimensions en unités arbitraires.",
+ "source_nom": "Wikipedia (en), « Stapler »",
+ "source_url": "https://en.wikipedia.org/wiki/Stapler",
+ "preuves": [
+  "driving a thin metal staple through the sheets and folding the ends",
+  "The stapling plate is known as the anvil",
+  "the legs of the staple are folded toward the center of the crossbar"
+ ],
+ "verifs": [
+  {"t": 0, "mesure": "m", "calcul": "0.75"},
+  {"t": 5.0, "mesure": "yc", "calcul": "0.25+0.75"},
+  {"t": 9.9, "mesure": "yc", "calcul": "0.25+0.04"},
+  {"t": 9.9, "mesure": "b", "calcul": "0.75-(0.25+0.04+0.03)"},
+  {"t": 9.9, "mesure": "d", "calcul": "0.25+2*0.04"},
+  {"t": 12.8, "mesure": "av", "calcul": "1"}
+ ],
+ "legende": "Qui plie les pattes de l'agrafe ? 📎\nTa main fournit la force, mais c'est l'enclume qui donne la forme : cette petite plaque sous le papier a deux rainures courbes. La lame pousse l'agrafe à travers les feuilles, chaque pointe glisse dans sa rainure et se replie vers le centre. Un ressort avance ensuite l'agrafe suivante.\nTu avais déjà remarqué que l'enclume se tourne pour plier les pattes vers l'extérieur ? 👇\nMécanisme simplifié.\n🤖 Vidéo réalisée avec l'IA\n#lesaviezvous #pixelart #8bit #agrafeuse #commentcamarche"
+}

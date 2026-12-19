@@ -1099,6 +1099,13 @@
         "theme": "maison",
         "duree_s": 14,
         "pret_le": "2026-12-19T23:27:31+01:00"
+      },
+      {
+        "id": "agrafeuse-enclume-plie-pattes",
+        "ep": "p02",
+        "theme": "bureau",
+        "duree_s": 14,
+        "pret_le": "2026-12-19T23:47:09+01:00"
       }
     ]
   }
