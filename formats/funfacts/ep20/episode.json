@@ -78,5 +78,7 @@
  ],
  "accroche": "NE *LAVE JAMAIS*|TON POULET",
  "potentiel": 5,
- "scene": "personne"
+ "scene": "personne",
+ "num": 20,
+ "voix": "femme"
 }

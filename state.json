@@ -1039,6 +1039,13 @@
         "categorie": "objet",
         "duree_s": 28.0,
         "pret_le": "2026-12-19T19:32:56+01:00"
+      },
+      {
+        "id": "poulet-cru-ne-pas-laver",
+        "ep": "20",
+        "categorie": "quotidien",
+        "duree_s": 29.7,
+        "pret_le": "2026-12-19T22:12:48+01:00"
       }
     ],
     "echecs": [
