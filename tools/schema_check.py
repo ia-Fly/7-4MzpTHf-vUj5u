@@ -13,7 +13,7 @@ sys.path[:0] = [str(REPO / "tools"), str(REPO / "formats/schema/engine")]
 import queue_check as qc  # noqa: E402
 from son import TYPES  # noqa: E402
 import moteur  # noqa: E402
-THEMES = ["ville", "cuisine", "corps", "transport", "nature", "maison", "loisirs", "objet"]
+THEMES = {"schema": ["ville", "cuisine", "corps", "transport", "nature", "maison", "loisirs", "objet"], "pixel": ["maison", "bureau", "cuisine", "voiture", "loisirs", "outils"]}
 INTERDIT = r"\b(fetch|XMLHttpRequest|WebSocket|EventSource|Worker|import|require|eval|Function|constructor|document|window|globalThis|self|top|parent|location|navigator|localStorage|indexedDB|setTimeout|setInterval|requestAnimationFrame|Date|performance|Image)\b|Math\.random|__\w+|\\u|\\x"
 OPS = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul, ast.Div: operator.truediv, ast.Pow: operator.pow, ast.USub: operator.neg}
 FCT = {"abs": abs, "min": min, "max": max, "sqrt": math.sqrt, "exp": math.exp, "log": math.log, "sin": math.sin, "cos": math.cos, "tan": math.tan}
@@ -34,12 +34,13 @@ def fiche(d, E, P, offline):
         if not E.get(k): P.append(f"champ manquant : {k}")
     if P: return
     if not re.fullmatch(r"[a-z0-9-]{3,60}", E["id"]): P.append("id : minuscules, chiffres et tirets")
-    if E["theme"] not in THEMES: P.append(f"theme inconnu, choisir parmi {THEMES}")
+    T_ = THEMES[moteur.engine(d).parent.name]
+    if E["theme"] not in T_: P.append(f"theme inconnu, choisir parmi {T_}")
     if len(E["titre"]) > 95: P.append("titre > 95 caractères")
     L = E["legende"]
     if not 120 <= len(L) <= 1500: P.append("légende : 120 à 1500 caractères")
     if "IA" not in L or "#lesaviezvous" not in L: P.append("légende : mention « 🤖 Vidéo réalisée avec l'IA » et #lesaviezvous obligatoires")
-    for f in glob.glob(str(REPO / "formats/schema/s[0-9]*/episode.json")) + glob.glob(str(REPO / "formats/schema/refuses/*.json")):
+    for f in [x for s in ("schema", "pixel") for m in ("[sp][0-9]*/episode.json", "refuses/*.json") for x in glob.glob(str(REPO / "formats" / s / m))]:
         if Path(f).parent.resolve() == d: continue
         o = json.load(open(f))
         if o["id"] == E["id"] or qc.jac(qc.words(o["titre"]), qc.words(E["titre"])) > .5: P.append(f"doublon de « {o['titre']} »")
@@ -63,7 +64,7 @@ async def scene(d, E, P):
         if err: P.extend("JS : " + e for e in err); return
         async def img(t): await p.evaluate(f"render({t})"); return Image.open(io.BytesIO(await p.screenshot(type="png"))).convert("RGB")
         g = lambda i: np.asarray(i.convert("L").resize((270, 480)), float)
-        T, sons, courbes, fin = await p.evaluate("[SUJET.duree, SUJET.sons||[], SUJET.courbes.map(g=>[g.min||0,g.max,...g.reperes]), SUJET.titre.length]")
+        T, sons, courbes, fin = await p.evaluate("[SUJET.duree, SUJET.sons||[], (SUJET.courbes||[]).map(g=>[g.min||0,g.max,...g.reperes]), SUJET.titre.length]")
         if not 10 <= T <= 16: P.append("duree : 10 à 16 s")
         if fin > 2: P.append("titre : 2 lignes au plus")
         for s in sons:

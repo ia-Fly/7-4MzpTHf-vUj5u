@@ -32,8 +32,9 @@ class Erreur(Exception):
 
 
 def dossier(num):
-    """sNN = schéma animé, sinon fun fact."""
-    return REPO / "formats/schema" / num if num.startswith("s") else FF / f"ep{num}"
+    """sNN = schéma animé, pNN = 8-bit, sinon fun fact."""
+    s = {"s": "schema", "p": "pixel"}.get(num[0])
+    return REPO / "formats" / s / num if s else FF / f"ep{num}"
 
 
 def maintenant(): return dt.datetime.now(PARIS).isoformat(timespec="seconds")

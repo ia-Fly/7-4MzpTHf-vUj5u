@@ -43,7 +43,7 @@ def main():
         for x in R: print(f"{x['le'][:16]} {x['vues']:>5} vues  {x['regarde_s']:>5} s  skip {x['skip']} %  {x['partages']} part.  {x['enreg']} enr.  {x['titre'][:60]}")
         return
     lim = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=48)
-    R = [x for x in R if dt.datetime.strptime(x["le"], "%Y-%m-%dT%H:%M:%S%z") < lim and x["le"] >= "2026-11-22" and x["skip"] and x["format"] != "schema-auto"]
+    R = [x for x in R if dt.datetime.strptime(x["le"], "%Y-%m-%dT%H:%M:%S%z") < lim and x["le"] >= "2026-11-22" and x["skip"] and x["format"] not in ("schema-auto", "pixel-auto")]
     if len(R) < 4: return
     R.sort(key=lambda x: x["skip"])
     L = lambda x: f"- « {x['titre']} » : {x['skip']} % partis avant 3 s, {x['regarde_s']} s regardées, {x['vues']} vues, {x['partages']} partages, {x['enreg']} enregistrements"

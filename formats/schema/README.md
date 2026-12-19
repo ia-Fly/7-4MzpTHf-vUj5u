@@ -1,7 +1,7 @@
 # Format SCHÉMAS ANIMÉS (Matis, 19/12/2026) — en plus des fun facts
 
 Une question en titre, une petite simulation vraie, le calcul et deux courbes en direct. 10 à 16 s, boucle parfaite, sans voix, fond blanc.
-**Cadence : 1 jour sur 2 vers 16 h** (15:45 + 0 à 30 min), automatique, première sortie le 31/12/2026 (`state.json > schema_auto`). TikTok et YouTube suivent.
+**Cadence : 1 jour sur 2 vers 16 h, sauf le mardi (réservé au 8-bit, `formats/pixel`)** (15:45 + 0 à 30 min), automatique, première sortie le 31/12/2026 (`state.json > schema_auto`). TikTok et YouTube suivent.
 **Sujets variés** : rotation de 8 thèmes (ville, cuisine, corps, transport, nature, maison, loisirs, objet).
 
 - `sNN/` : `sujet.js` (simulation + dessin) et `episode.json` (source, preuves, calculs refaits, légende). Modèle : `s01`.

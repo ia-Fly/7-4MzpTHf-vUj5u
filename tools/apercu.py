@@ -14,7 +14,6 @@ REPO = Path(__file__).resolve().parents[1]
 FF = REPO / "formats/funfacts"
 ECOUTE = Path.home() / "studio-local/voix/ecoute"
 ESSAIS = Path.home() / "studio-local/essais/a_voir"
-SCH = REPO / "formats/schema"
 PARIS = ZoneInfo("Europe/Paris")
 CRENEAUX = (9, 19)
 BILANS = Path.home() / "studio-local/stats/bilans"
@@ -53,12 +52,13 @@ def page():
         cap = f"{j['legende'].strip()}\n\nSource : {j['source_nom']}"
         o.append(f'<h2>Ép. {e} · {html.escape(j["titre"])}</h2><p class=h>Publication : {h}</p><video controls playsinline preload=none '
                  f'poster="/ep{e}.jpg" src="/ep{e}.mp4"></video><p>{html.escape(cap)}</p><a href="/ep{e}.mp4" download>Télécharger</a>')
-    A = S.get("schema_auto", {}); A = A.get("pret", [])
-    if A: o.append("<h2>Schémas animés à venir</h2><p class=h>Un jour sur deux vers 16 h</p>")
-    for x in A:
-        e = x["ep"]; j = json.load(open(SCH / e / "episode.json"))
-        o.append(f'<h2>{e} · {html.escape(j["titre"])}</h2><video controls loop playsinline preload=none poster="/{e}.jpg" src="/{e}.mp4"></video>'
-                 f'<p>{html.escape(j["legende"].strip())}\n\nSource : {html.escape(j["source_nom"])}</p><a href="/{e}.mp4" download>Télécharger</a>')
+    for serie, nom, quand in (("schema", "Schémas animés à venir", "Un jour sur deux vers 16 h, sauf le mardi"), ("pixel", "8-bit à venir", "Le mardi vers 16 h")):
+        A = S.get(f"{serie}_auto", {}).get("pret", [])
+        if A: o.append(f"<h2>{nom}</h2><p class=h>{quand}</p>")
+        for x in A:
+            e = x["ep"]; j = json.load(open(REPO / "formats" / serie / e / "episode.json"))
+            o.append(f'<h2>{e} · {html.escape(j["titre"])}</h2><video controls loop playsinline preload=none poster="/{e}.jpg" src="/{e}.mp4"></video>'
+                     f'<p>{html.escape(j["legende"].strip())}\n\nSource : {html.escape(j["source_nom"])}</p><a href="/{e}.mp4" download>Télécharger</a>')
     if not P: o.append("<p>Aucune vidéo prête pour l'instant.</p>")
     V = sorted(ECOUTE.glob("*.mp3"))
     if V: o.append("<h2>Essais de voix</h2>" + "".join(f'<p>{html.escape(f.stem.replace("_", " "))}</p><audio controls preload=none src="/voix/{f.name}"></audio>' for f in V))
@@ -88,9 +88,10 @@ class H(http.server.BaseHTTPRequestHandler):
             if any(x["ep"] == m[1] for x in etat()["funfacts_auto"]["pret"]):
                 p = FF / f"ep{m[1]}/build" / ("final.mp4" if m[2] == "mp4" else "couverture.jpg")
             t = "video/mp4" if m[2] == "mp4" else "image/jpeg"
-        elif m := re.fullmatch(r"/(s\d+)\.(mp4|jpg)", n):
-            if any(x["ep"] == m[1] for x in etat().get("schema_auto", {}).get("pret", [])):
-                p = SCH / m[1] / "build" / ("final.mp4" if m[2] == "mp4" else "couverture.jpg")
+        elif m := re.fullmatch(r"/([sp]\d+)\.(mp4|jpg)", n):
+            serie = "schema" if m[1][0] == "s" else "pixel"
+            if any(x["ep"] == m[1] for x in etat().get(f"{serie}_auto", {}).get("pret", [])):
+                p = REPO / "formats" / serie / m[1] / "build" / ("final.mp4" if m[2] == "mp4" else "couverture.jpg")
             t = "video/mp4" if m[2] == "mp4" else "image/jpeg"
         elif m := re.fullmatch(r"/voix/([\w-]+\.mp3)", n):
             p, t = ECOUTE / m[1], "audio/mpeg"

@@ -1,0 +1,17 @@
+{
+ "id": "cle-ouvre-serrure-goupilles",
+ "theme": "maison",
+ "titre": "Comment une clé ouvre une serrure ?",
+ "reponse": "Les crans de la clé soulèvent chaque goupille à la hauteur exacte où sa séparation tombe au bord du barillet : plus rien ne le bloque, il tourne.",
+ "hypotheses": "Serrure à 5 goupilles simplifiée, vue en coupe, dimensions en unités arbitraires.",
+ "source_nom": "Wikipédia, « Serrure à goupilles »",
+ "source_url": "https://fr.wikipedia.org/wiki/Serrure_%C3%A0_goupilles",
+ "preuves": ["tous les crans de la clef alignent les goupilles à la limite du barillet et du cylindre pour que ce dernier puisse tourner"],
+ "verifs": [
+  {"t": 4.2, "mesure": "haut1", "calcul": "-0.5+1+0.30"},
+  {"t": 4.2, "mesure": "haut3", "calcul": "-0.5+1+0.38"},
+  {"t": 8.8, "mesure": "haut1", "calcul": "1"},
+  {"t": 8.8, "mesure": "haut3", "calcul": "1"}
+ ],
+ "legende": "Comment une clé ouvre une serrure ? 🔑\nSans clé, les goupilles dépassent et bloquent le barillet. Chaque cran de la bonne clé les soulève pile à la bonne hauteur : tout s'aligne, et ça tourne.\nUn seul cran faux, et ça reste bloqué.\nQuel objet tu veux voir de l'intérieur ? Dis-le en commentaire 👇\nMécanisme simplifié.\n🤖 Vidéo réalisée avec l'IA\n#lesaviezvous #pixelart #8bit #serrure #commentcamarche"
+}
