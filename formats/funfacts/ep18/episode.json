@@ -18,17 +18,62 @@
  "hud": {
   "label": "TENSION",
   "etats": [
-   {"phrase": 0, "niveau": 4, "texte": "PLEURS", "couleur": "rouge"},
-   {"phrase": 1, "niveau": 2, "texte": "NORMAL", "couleur": "menthe"},
-   {"phrase": 4, "niveau": 1, "texte": "SOUTIEN", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 4,
+    "texte": "PLEURS",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 1,
+    "niveau": 2,
+    "texte": "NORMAL",
+    "couleur": "menthe"
+   },
+   {
+    "phrase": 4,
+    "niveau": 1,
+    "texte": "SOUTIEN",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 3, "quand": "lumière", "fin": 3, "picto": "lune", "cote": "droite"}
+  {
+   "phrase": 3,
+   "quand": "lumière",
+   "fin": 3,
+   "picto": "lune",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "chiffre", "phrase": 1, "quand": "normal", "valeur": "3 h", "compteur": true, "titre": "ASSURANCE MALADIE", "texte": "PLEURS/JOUR : NORMAL", "couleur": "menthe"},
-  {"type": "conseil", "phrase": 4, "quand": "aider", "picto": "groupe", "texte": "FAIS-TOI AIDER", "couleur": "menthe"},
-  {"type": "conseil", "phrase": 5, "quand": "jamais", "picto": "alerte", "texte": "NE JAMAIS SECOUER", "couleur": "rouge"}
- ]
+  {
+   "type": "chiffre",
+   "phrase": 1,
+   "quand": "normal",
+   "valeur": "3 h",
+   "compteur": true,
+   "titre": "ASSURANCE MALADIE",
+   "texte": "PLEURS/JOUR : NORMAL",
+   "couleur": "menthe"
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "quand": "aider",
+   "picto": "groupe",
+   "texte": "FAIS-TOI AIDER",
+   "couleur": "menthe"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "jamais",
+   "picto": "alerte",
+   "texte": "NE JAMAIS SECOUER",
+   "couleur": "rouge"
+  }
+ ],
+ "num": 18
 }
