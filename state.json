@@ -995,6 +995,13 @@
         "categorie": "quotidien",
         "duree_s": 30.9,
         "pret_le": "2026-12-19T07:13:57+01:00"
+      },
+      {
+        "id": "ecouteurs-volant-interdits",
+        "ep": "17",
+        "categorie": "voiture",
+        "duree_s": 31.1,
+        "pret_le": "2026-12-19T10:45:36+01:00"
       }
     ],
     "echecs": [
