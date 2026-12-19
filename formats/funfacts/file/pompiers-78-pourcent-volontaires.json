@@ -16,11 +16,46 @@
   "picto": "bouclier"
  },
  "accessoires": [
-  {"phrase": 0, "quand": "métier", "fin": 1, "picto": "personne", "cote": "gauche"}
+  {
+   "phrase": 0,
+   "quand": "métier",
+   "fin": 1,
+   "picto": "personne",
+   "cote": "gauche"
+  }
  ],
  "cartes": [
-  {"type": "jauge", "phrase": 1, "quand": "volontaires", "valeur": "78 %", "texte": "VOLONTAIRES"},
-  {"type": "comparaison", "phrase": 3, "gauche": {"picto": "groupe", "label": "17 % PROS", "couleur": "blanc"}, "droite": {"picto": "bouclier", "label": "5 % MILITAIRES", "couleur": "blanc"}},
-  {"type": "chiffre", "phrase": 4, "valeur": "4,7 M", "compteur": true, "texte": "INTERVENTIONS EN 2024", "couleur": "rouge"}
- ]
+  {
+   "type": "jauge",
+   "phrase": 1,
+   "quand": "volontaires",
+   "valeur": "78 %",
+   "texte": "VOLONTAIRES"
+  },
+  {
+   "type": "comparaison",
+   "phrase": 3,
+   "gauche": {
+    "picto": "groupe",
+    "label": "17 % PROS",
+    "couleur": "blanc"
+   },
+   "droite": {
+    "picto": "bouclier",
+    "label": "5 % MILITAIRES",
+    "couleur": "blanc"
+   }
+  },
+  {
+   "type": "chiffre",
+   "phrase": 4,
+   "valeur": "4,7 M",
+   "compteur": true,
+   "texte": "INTERVENTIONS EN 2024",
+   "couleur": "rouge"
+  }
+ ],
+ "accroche": "TON POMPIER A UN|*AUTRE MÉTIER*",
+ "potentiel": 4,
+ "scene": "personne"
 }

@@ -17,14 +17,50 @@
  "hud": {
   "label": "RISQUE",
   "etats": [
-   {"phrase": 0, "niveau": 4, "texte": "ROUTE", "couleur": "rouge"},
-   {"phrase": 4, "niveau": 2, "texte": "MAÎTRISÉ", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 4,
+    "texte": "ROUTE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 2,
+    "texte": "MAÎTRISÉ",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [],
  "cartes": [
-  {"type": "chiffre", "phrase": 1, "quand": "trente pour cent", "valeur": "30 %", "compteur": true, "titre": "INRS", "texte": "DES ACCIDENTS MORTELS", "couleur": "rouge"},
-  {"type": "etude", "phrase": 3, "titre": "INRS", "coin": "FR", "picto": "document", "texte": "1RE CAUSE DE DÉCÈS", "tampon": "LA ROUTE"},
-  {"type": "conseil", "phrase": 4, "picto": "horloge", "texte": "PARS PLUS TÔT", "couleur": "menthe"}
- ]
+  {
+   "type": "chiffre",
+   "phrase": 1,
+   "quand": "trente pour cent",
+   "valeur": "30 %",
+   "compteur": true,
+   "titre": "INRS",
+   "texte": "DES ACCIDENTS MORTELS",
+   "couleur": "rouge"
+  },
+  {
+   "type": "etude",
+   "phrase": 3,
+   "titre": "INRS",
+   "coin": "FR",
+   "picto": "document",
+   "texte": "1RE CAUSE DE DÉCÈS",
+   "tampon": "LA ROUTE"
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "picto": "horloge",
+   "texte": "PARS PLUS TÔT",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "AU TRAVAIL, ÇA|*TUE* LE PLUS",
+ "potentiel": 2,
+ "scene": "route"
 }

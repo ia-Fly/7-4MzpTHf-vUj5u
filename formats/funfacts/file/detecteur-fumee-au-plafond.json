@@ -68,5 +68,8 @@
    "texte": "TESTE-LE",
    "couleur": "menthe"
   }
- ]
+ ],
+ "accroche": "DÉTECTEUR :|*MAL PLACÉ* ?",
+ "potentiel": 2,
+ "scene": "personne"
 }

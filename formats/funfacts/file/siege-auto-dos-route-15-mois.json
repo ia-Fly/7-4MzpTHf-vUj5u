@@ -12,20 +12,71 @@
   "norme R129"
  ],
  "legende": "Avec un siège auto à la norme R129, bébé voyage dos à la route jusqu'à 15 mois minimum 👶\nLes sièges sont classés selon la taille de l'enfant, plus selon son poids.\nVérifie l'étiquette de ton siège.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#siègeauto #bébé #parents #sécuritéroutière #lesaviezvous",
- "hero": {"picto": "voiture"},
+ "hero": {
+  "picto": "voiture"
+ },
  "hud": {
   "label": "PROTECTION",
   "etats": [
-   {"phrase": 0, "niveau": 2, "texte": "À VÉRIFIER", "couleur": "rouge"},
-   {"phrase": 4, "niveau": 5, "texte": "PROTÉGÉ", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 2,
+    "texte": "À VÉRIFIER",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 5,
+    "texte": "PROTÉGÉ",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 0, "quand": "bébé", "fin": 0, "picto": "personne", "cote": "gauche"}
+  {
+   "phrase": 0,
+   "quand": "bébé",
+   "fin": 0,
+   "picto": "personne",
+   "cote": "gauche"
+  }
  ],
  "cartes": [
-  {"type": "etude", "phrase": 1, "titre": "NORME R129", "coin": "UE", "picto": "document", "texte": "DOS À LA ROUTE", "tampon": "OBLIGATOIRE"},
-  {"type": "chiffre", "phrase": 2, "quand": "quinze", "valeur": "15 mois", "compteur": true, "texte": "DOS À LA ROUTE", "couleur": "menthe"},
-  {"type": "comparaison", "phrase": 3, "quand": "poids", "gauche": {"picto": "balance", "label": "POIDS", "couleur": "rouge"}, "droite": {"picto": "personne", "label": "TAILLE", "couleur": "menthe"}}
- ]
+  {
+   "type": "etude",
+   "phrase": 1,
+   "titre": "NORME R129",
+   "coin": "UE",
+   "picto": "document",
+   "texte": "DOS À LA ROUTE",
+   "tampon": "OBLIGATOIRE"
+  },
+  {
+   "type": "chiffre",
+   "phrase": 2,
+   "quand": "quinze",
+   "valeur": "15 mois",
+   "compteur": true,
+   "texte": "DOS À LA ROUTE",
+   "couleur": "menthe"
+  },
+  {
+   "type": "comparaison",
+   "phrase": 3,
+   "quand": "poids",
+   "gauche": {
+    "picto": "balance",
+    "label": "POIDS",
+    "couleur": "rouge"
+   },
+   "droite": {
+    "picto": "personne",
+    "label": "TAILLE",
+    "couleur": "menthe"
+   }
+  }
+ ],
+ "accroche": "DOS À LA ROUTE|JUSQU'À *15 MOIS*",
+ "potentiel": 2,
+ "scene": "personne"
 }

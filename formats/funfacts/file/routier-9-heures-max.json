@@ -70,5 +70,8 @@
    "texte": "CHAQUE TRAJET",
    "tampon": "CONTRÔLÉ"
   }
- ]
+ ],
+ "accroche": "*9 HEURES* MAX|AU VOLANT",
+ "potentiel": 2,
+ "scene": "route"
 }

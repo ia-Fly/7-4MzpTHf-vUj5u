@@ -12,20 +12,64 @@
   "identifiés au seul moyen d'une application de reconnaissance de champignons"
  ],
  "legende": "Ne mange jamais un champignon identifié seulement avec une appli 🍄\nPrès de 500 intoxications rapportées aux centres antipoison en septembre 2026 (Anses). Au moindre doute : pharmacien ou association de mycologie.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#champignons #cueillette #santé #prévention #lesaviezvous",
- "hero": {"picto": "telephone"},
+ "hero": {
+  "picto": "telephone"
+ },
  "hud": {
   "label": "RISQUE",
   "etats": [
-   {"phrase": 0, "niveau": 5, "texte": "APPLI SEULE", "couleur": "rouge"},
-   {"phrase": 5, "niveau": 1, "texte": "VÉRIFIÉ", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 5,
+    "texte": "APPLI SEULE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 5,
+    "niveau": 1,
+    "texte": "VÉRIFIÉ",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 3, "quand": "toxique", "fin": 3, "picto": "alerte", "cote": "droite"}
+  {
+   "phrase": 3,
+   "quand": "toxique",
+   "fin": 3,
+   "picto": "alerte",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "bulle", "phrase": 1, "quand": "erronées", "picto": "telephone", "texte": "IDENTIFICATION FAUSSE", "couleur": "rouge"},
-  {"type": "chiffre", "phrase": 2, "quand": "cinq", "valeur": "500", "compteur": true, "titre": "SERVICE PUBLIC", "texte": "INTOXICATIONS EN SEPT.", "couleur": "rouge"},
-  {"type": "conseil", "phrase": 5, "quand": "pharmacien", "picto": "loupe", "texte": "DEMANDE AU PHARMACIEN", "couleur": "menthe"}
- ]
+  {
+   "type": "bulle",
+   "phrase": 1,
+   "quand": "erronées",
+   "picto": "telephone",
+   "texte": "IDENTIFICATION FAUSSE",
+   "couleur": "rouge"
+  },
+  {
+   "type": "chiffre",
+   "phrase": 2,
+   "quand": "cinq",
+   "valeur": "500",
+   "compteur": true,
+   "titre": "SERVICE PUBLIC",
+   "texte": "INTOXICATIONS EN SEPT.",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "pharmacien",
+   "picto": "loupe",
+   "texte": "DEMANDE AU PHARMACIEN",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "CETTE APPLI PEUT|T'*EMPOISONNER*",
+ "potentiel": 4,
+ "scene": "personne"
 }

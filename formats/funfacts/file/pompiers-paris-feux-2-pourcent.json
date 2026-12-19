@@ -52,5 +52,8 @@
    "texte": "18 / 112 : URGENCES",
    "couleur": "menthe"
   }
- ]
+ ],
+ "accroche": "POMPIERS : LE FEU,|C'EST *2 %*",
+ "potentiel": 5,
+ "scene": "personne"
 }

@@ -12,21 +12,70 @@
   "Atteintes graves de la langue et des muqueuses"
  ],
  "legende": "Un nid de chenilles processionnaires vide reste urticant pendant plusieurs années 🐛\nLeurs millions de poils peuvent causer des atteintes graves de la langue chez les chiens (ARS Île-de-France).\nNe touche jamais un nid.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#nature #chien #prévention #santé #lesaviezvous",
- "hero": {"picto": "alerte"},
+ "hero": {
+  "picto": "alerte"
+ },
  "hud": {
   "label": "DANGER",
   "etats": [
-   {"phrase": 0, "niveau": 3, "texte": "INVISIBLE", "couleur": "blanc"},
-   {"phrase": 3, "niveau": 5, "texte": "DES ANNÉES", "couleur": "rouge"},
-   {"phrase": 5, "niveau": 1, "texte": "ÉVITÉ", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 3,
+    "texte": "INVISIBLE",
+    "couleur": "blanc"
+   },
+   {
+    "phrase": 3,
+    "niveau": 5,
+    "texte": "DES ANNÉES",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 5,
+    "niveau": 1,
+    "texte": "ÉVITÉ",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 4, "quand": "chiens", "fin": 4, "picto": "coeur", "cote": "droite", "couleur": "rouge"}
+  {
+   "phrase": 4,
+   "quand": "chiens",
+   "fin": 4,
+   "picto": "coeur",
+   "cote": "droite",
+   "couleur": "rouge"
+  }
  ],
  "cartes": [
-  {"type": "bulle", "phrase": 1, "quand": "millions", "picto": "loupe", "texte": "DES MILLIONS DE POILS", "couleur": "rouge"},
-  {"type": "etude", "phrase": 3, "titre": "ARS ÎLE-DE-FRANCE", "coin": "FR", "picto": "document", "texte": "NIDS VIDES", "tampon": "PLUSIEURS ANS"},
-  {"type": "conseil", "phrase": 5, "quand": "ne touche jamais", "picto": "croix", "texte": "NE TOUCHE JAMAIS", "couleur": "menthe"}
- ]
+  {
+   "type": "bulle",
+   "phrase": 1,
+   "quand": "millions",
+   "picto": "loupe",
+   "texte": "DES MILLIONS DE POILS",
+   "couleur": "rouge"
+  },
+  {
+   "type": "etude",
+   "phrase": 3,
+   "titre": "ARS ÎLE-DE-FRANCE",
+   "coin": "FR",
+   "picto": "document",
+   "texte": "NIDS VIDES",
+   "tampon": "PLUSIEURS ANS"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "ne touche jamais",
+   "picto": "croix",
+   "texte": "NE TOUCHE JAMAIS",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "NID VIDE,|*DANGER* QUAND MÊME",
+ "potentiel": 3,
+ "scene": "personne"
 }

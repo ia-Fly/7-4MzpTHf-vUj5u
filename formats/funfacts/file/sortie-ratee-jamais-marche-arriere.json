@@ -12,20 +12,62 @@
   "Ne doublez pas le véhicule qui se trouve devant vous"
  ],
  "legende": "Sortie ratée sur l'autoroute ? Jamais de marche arrière sur la bande d'arrêt d'urgence 🚗\nNi demi-tour au péage : continue jusqu'à la sortie suivante.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#voiture #autoroute #codedelaroute #sécuritéroutière #lesaviezvous",
- "hero": {"picto": "voiture"},
+ "hero": {
+  "picto": "voiture"
+ },
  "hud": {
   "label": "RISQUE",
   "etats": [
-   {"phrase": 1, "niveau": 5, "texte": "MARCHE ARRIÈRE", "couleur": "rouge"},
-   {"phrase": 4, "niveau": 1, "texte": "ON CONTINUE", "couleur": "menthe"}
+   {
+    "phrase": 1,
+    "niveau": 5,
+    "texte": "MARCHE ARRIÈRE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 1,
+    "texte": "ON CONTINUE",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 5, "quand": "contresens", "fin": 5, "picto": "alerte", "cote": "gauche"}
+  {
+   "phrase": 5,
+   "quand": "contresens",
+   "fin": 5,
+   "picto": "alerte",
+   "cote": "gauche"
+  }
  ],
  "cartes": [
-  {"type": "etude", "phrase": 2, "titre": "VINCI AUTOROUTES", "coin": "FR", "picto": "document", "texte": "MARCHE ARRIÈRE SUR BAU", "tampon": "JAMAIS"},
-  {"type": "bulle", "phrase": 3, "picto": "croix", "texte": "PAS DE DEMI-TOUR", "couleur": "rouge"},
-  {"type": "conseil", "phrase": 4, "quand": "prochaine", "picto": "cible", "texte": "PROCHAINE SORTIE", "couleur": "menthe"}
- ]
+  {
+   "type": "etude",
+   "phrase": 2,
+   "titre": "VINCI AUTOROUTES",
+   "coin": "FR",
+   "picto": "document",
+   "texte": "MARCHE ARRIÈRE SUR BAU",
+   "tampon": "JAMAIS"
+  },
+  {
+   "type": "bulle",
+   "phrase": 3,
+   "picto": "croix",
+   "texte": "PAS DE DEMI-TOUR",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "quand": "prochaine",
+   "picto": "cible",
+   "texte": "PROCHAINE SORTIE",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "SORTIE RATÉE ?|*NE RECULE PAS*",
+ "potentiel": 3,
+ "scene": "route"
 }

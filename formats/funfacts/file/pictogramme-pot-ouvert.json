@@ -18,17 +18,62 @@
  "hud": {
   "label": "PRODUIT",
   "etats": [
-   {"phrase": 0, "niveau": 3, "texte": "OUVERT", "couleur": "blanc"},
-   {"phrase": 3, "niveau": 5, "texte": "12 MOIS MAX", "couleur": "rouge"},
-   {"phrase": 5, "niveau": 1, "texte": "DATÉ", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 3,
+    "texte": "OUVERT",
+    "couleur": "blanc"
+   },
+   {
+    "phrase": 3,
+    "niveau": 5,
+    "texte": "12 MOIS MAX",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 5,
+    "niveau": 1,
+    "texte": "DATÉ",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 5, "quand": "date", "fin": 5, "picto": "stylo", "cote": "droite"}
+  {
+   "phrase": 5,
+   "quand": "date",
+   "fin": 5,
+   "picto": "stylo",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "bulle", "phrase": 1, "picto": "flacon", "texte": "APRÈS OUVERTURE", "couleur": "blanc"},
-  {"type": "chiffre", "phrase": 3, "quand": "douze", "valeur": "12 M", "compteur": true, "titre": "ANSM", "texte": "MOIS APRÈS OUVERTURE", "couleur": "rouge"},
-  {"type": "conseil", "phrase": 5, "picto": "calendrier", "texte": "NOTE LA DATE", "couleur": "menthe"}
- ]
+  {
+   "type": "bulle",
+   "phrase": 1,
+   "picto": "flacon",
+   "texte": "APRÈS OUVERTURE",
+   "couleur": "blanc"
+  },
+  {
+   "type": "chiffre",
+   "phrase": 3,
+   "quand": "douze",
+   "valeur": "12 M",
+   "compteur": true,
+   "titre": "ANSM",
+   "texte": "MOIS APRÈS OUVERTURE",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "picto": "calendrier",
+   "texte": "NOTE LA DATE",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "CE PETIT POT|A UN *SENS*",
+ "potentiel": 5,
+ "scene": "personne"
 }

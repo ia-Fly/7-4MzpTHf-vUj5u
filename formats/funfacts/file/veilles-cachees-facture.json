@@ -66,5 +66,8 @@
    "texte": "DÉBRANCHE",
    "couleur": "menthe"
   }
- ]
+ ],
+ "accroche": "TA TÉLÉ ÉTEINTE|*TE COÛTE*",
+ "potentiel": 4,
+ "scene": "personne"
 }

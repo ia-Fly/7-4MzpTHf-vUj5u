@@ -18,17 +18,61 @@
  "hud": {
   "label": "RISQUE",
   "etats": [
-   {"phrase": 0, "niveau": 4, "texte": "PLAT OUBLIÉ", "couleur": "rouge"},
-   {"phrase": 4, "niveau": 1, "texte": "AU FRIGO", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 4,
+    "texte": "PLAT OUBLIÉ",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 1,
+    "texte": "AU FRIGO",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 1, "fin": 1, "picto": "horloge", "cote": "droite"},
-  {"phrase": 2, "fin": 3, "picto": "thermometre", "cote": "gauche"}
+  {
+   "phrase": 1,
+   "fin": 1,
+   "picto": "horloge",
+   "cote": "droite"
+  },
+  {
+   "phrase": 2,
+   "fin": 3,
+   "picto": "thermometre",
+   "cote": "gauche"
+  }
  ],
  "cartes": [
-  {"type": "chiffre", "phrase": 1, "quand": "deux heures", "valeur": "2 h", "compteur": true, "titre": "MIN. AGRICULTURE", "texte": "MAX AVANT LE FRIGO", "couleur": "rouge"},
-  {"type": "bulle", "phrase": 3, "picto": "alerte", "texte": "INTOXICATION", "couleur": "rouge"},
-  {"type": "conseil", "phrase": 4, "picto": "check", "texte": "PETITES BOÎTES", "couleur": "menthe"}
- ]
+  {
+   "type": "chiffre",
+   "phrase": 1,
+   "quand": "deux heures",
+   "valeur": "2 h",
+   "compteur": true,
+   "titre": "MIN. AGRICULTURE",
+   "texte": "MAX AVANT LE FRIGO",
+   "couleur": "rouge"
+  },
+  {
+   "type": "bulle",
+   "phrase": 3,
+   "picto": "alerte",
+   "texte": "INTOXICATION",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "picto": "check",
+   "texte": "PETITES BOÎTES",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "TES RESTES :|*2 HEURES* MAX",
+ "potentiel": 4,
+ "scene": "personne"
 }

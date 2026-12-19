@@ -12,20 +12,65 @@
   "la bactérie Listeria monocytogenes"
  ],
  "legende": "Les frigos vendus depuis 2002 ont une pastille qui indique si la zone la plus froide est bien sous 4 °C ❄️\nLa bonne température : entre 0 et 4 °C au point le plus froid (Santé.fr).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#objet #cuisine #frigo #astuce #lesaviezvous",
- "hero": {"picto": "thermometre"},
+ "hero": {
+  "picto": "thermometre"
+ },
  "hud": {
   "label": "FRIGO",
   "etats": [
-   {"phrase": 0, "niveau": 3, "texte": "INCONNU", "couleur": "blanc"},
-   {"phrase": 4, "niveau": 5, "texte": "SOUS 4 °C", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 3,
+    "texte": "INCONNU",
+    "couleur": "blanc"
+   },
+   {
+    "phrase": 4,
+    "niveau": 5,
+    "texte": "SOUS 4 °C",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 3, "quand": "Listeria", "fin": 3, "picto": "alerte", "cote": "droite", "couleur": "rouge"}
+  {
+   "phrase": 3,
+   "quand": "Listeria",
+   "fin": 3,
+   "picto": "alerte",
+   "cote": "droite",
+   "couleur": "rouge"
+  }
  ],
  "cartes": [
-  {"type": "bulle", "phrase": 1, "quand": "quatre degrés", "picto": "check", "texte": "PASTILLE : OK < 4 °C", "couleur": "menthe"},
-  {"type": "chiffre", "phrase": 2, "quand": "quatre degrés", "valeur": "4 °C", "compteur": true, "titre": "SANTÉ.FR", "texte": "AU POINT LE PLUS FROID", "couleur": "blanc"},
-  {"type": "conseil", "phrase": 4, "quand": "thermomètre", "picto": "thermometre", "texte": "AJOUTE UN THERMOMÈTRE", "couleur": "menthe"}
- ]
+  {
+   "type": "bulle",
+   "phrase": 1,
+   "quand": "quatre degrés",
+   "picto": "check",
+   "texte": "PASTILLE : OK < 4 °C",
+   "couleur": "menthe"
+  },
+  {
+   "type": "chiffre",
+   "phrase": 2,
+   "quand": "quatre degrés",
+   "valeur": "4 °C",
+   "compteur": true,
+   "titre": "SANTÉ.FR",
+   "texte": "AU POINT LE PLUS FROID",
+   "couleur": "blanc"
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "quand": "thermomètre",
+   "picto": "thermometre",
+   "texte": "AJOUTE UN THERMOMÈTRE",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "LA PASTILLE CACHÉE|DE TON *FRIGO*",
+ "potentiel": 5,
+ "scene": "personne"
 }

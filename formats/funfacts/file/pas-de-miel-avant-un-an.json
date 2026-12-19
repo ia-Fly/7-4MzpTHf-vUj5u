@@ -18,16 +18,56 @@
  "hud": {
   "label": "BÉBÉ",
   "etats": [
-   {"phrase": 0, "niveau": 4, "texte": "RISQUE", "couleur": "rouge"},
-   {"phrase": 4, "niveau": 1, "texte": "PROTÉGÉ", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 4,
+    "texte": "RISQUE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 1,
+    "texte": "PROTÉGÉ",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 0, "fin": 0, "picto": "croix", "cote": "droite", "couleur": "rouge"}
+  {
+   "phrase": 0,
+   "fin": 0,
+   "picto": "croix",
+   "cote": "droite",
+   "couleur": "rouge"
+  }
  ],
  "cartes": [
-  {"type": "bulle", "phrase": 1, "quand": "botulisme", "picto": "loupe", "texte": "SPORES DE BOTULISME", "couleur": "rouge"},
-  {"type": "etude", "phrase": 4, "titre": "AFSSA / ANSES", "coin": "FR", "picto": "document", "texte": "PAS DE MIEL < 1 AN", "tampon": "DÉCONSEILLÉ"},
-  {"type": "conseil", "phrase": 5, "picto": "croix", "texte": "PAS SUR LA TÉTINE", "couleur": "menthe"}
- ]
+  {
+   "type": "bulle",
+   "phrase": 1,
+   "quand": "botulisme",
+   "picto": "loupe",
+   "texte": "SPORES DE BOTULISME",
+   "couleur": "rouge"
+  },
+  {
+   "type": "etude",
+   "phrase": 4,
+   "titre": "AFSSA / ANSES",
+   "coin": "FR",
+   "picto": "document",
+   "texte": "PAS DE MIEL < 1 AN",
+   "tampon": "DÉCONSEILLÉ"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "picto": "croix",
+   "texte": "PAS SUR LA TÉTINE",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "DU MIEL À BÉBÉ ?|*JAMAIS* AVANT 1 AN",
+ "potentiel": 2,
+ "scene": "personne"
 }

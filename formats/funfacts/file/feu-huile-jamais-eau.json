@@ -75,5 +75,8 @@
    "texte": "TOURNESOL : IL FUME",
    "couleur": "rouge"
   }
- ]
+ ],
+ "accroche": "HUILE EN FEU :|*JAMAIS D'EAU*",
+ "potentiel": 3,
+ "scene": "personne"
 }

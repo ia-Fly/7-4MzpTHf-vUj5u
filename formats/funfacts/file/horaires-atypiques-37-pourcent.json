@@ -16,11 +16,39 @@
   "picto": "horloge"
  },
  "accessoires": [
-  {"phrase": 3, "fin": 4, "picto": "lune", "cote": "droite"}
+  {
+   "phrase": 3,
+   "fin": 4,
+   "picto": "lune",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "jauge", "phrase": 1, "valeur": "37 %", "texte": "HORAIRES STANDARDS"},
-  {"type": "chiffre", "phrase": 3, "quand": "vingt pour cent", "valeur": "20 %", "compteur": true, "titre": "INRS", "texte": "TRAVAILLENT DE NUIT", "couleur": "rouge"},
-  {"type": "conseil", "phrase": 5, "picto": "lit", "texte": "PROTÈGE TON SOMMEIL", "couleur": "menthe"}
- ]
+  {
+   "type": "jauge",
+   "phrase": 1,
+   "valeur": "37 %",
+   "texte": "HORAIRES STANDARDS"
+  },
+  {
+   "type": "chiffre",
+   "phrase": 3,
+   "quand": "vingt pour cent",
+   "valeur": "20 %",
+   "compteur": true,
+   "titre": "INRS",
+   "texte": "TRAVAILLENT DE NUIT",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "picto": "lit",
+   "texte": "PROTÈGE TON SOMMEIL",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "HORAIRES NORMAUX :|*37 %* DES GENS",
+ "potentiel": 2,
+ "scene": "groupe"
 }

@@ -12,11 +12,45 @@
   "gâteaux secs, ou encore des boîtes de conserve"
  ],
  "legende": "« À consommer de préférence avant » (DDM) ≠ « à consommer jusqu'au » (DLC) 🍪\nUne fois la DDM passée, le produit ne présente pas de danger : il peut juste perdre en goût ou en texture.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#antigaspi #cuisine #alimentation #astuce #lesaviezvous",
- "hero": {"picto": "assiette"},
+ "hero": {
+  "picto": "assiette"
+ },
  "accessoires": [],
  "cartes": [
-  {"type": "comparaison", "phrase": 2, "quand": "DDM", "gauche": {"picto": "calendrier", "label": "DLC : LIMITE", "couleur": "rouge"}, "droite": {"picto": "calendrier", "label": "DDM : INDICATIVE", "couleur": "menthe"}},
-  {"type": "etude", "phrase": 3, "titre": "MIN. AGRICULTURE", "coin": "FR", "picto": "document", "texte": "DDM DÉPASSÉE", "tampon": "SANS DANGER"},
-  {"type": "conseil", "phrase": 5, "quand": "lis", "picto": "loupe", "texte": "LIS LA MENTION", "couleur": "menthe"}
- ]
+  {
+   "type": "comparaison",
+   "phrase": 2,
+   "quand": "DDM",
+   "gauche": {
+    "picto": "calendrier",
+    "label": "DLC : LIMITE",
+    "couleur": "rouge"
+   },
+   "droite": {
+    "picto": "calendrier",
+    "label": "DDM : INDICATIVE",
+    "couleur": "menthe"
+   }
+  },
+  {
+   "type": "etude",
+   "phrase": 3,
+   "titre": "MIN. AGRICULTURE",
+   "coin": "FR",
+   "picto": "document",
+   "texte": "DDM DÉPASSÉE",
+   "tampon": "SANS DANGER"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "lis",
+   "picto": "loupe",
+   "texte": "LIS LA MENTION",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "NE LE *JETTE PAS*|TROP VITE",
+ "potentiel": 4,
+ "scene": "personne"
 }

@@ -12,20 +12,64 @@
   "vérifier la pression de vos pneus une fois par mois"
  ],
  "legende": "La pression des pneus se vérifie à froid : moins de 2 km parcourus 🚗\nEn roulant, les pneus chauffent et la pression grimpe, la mesure est faussée.\nContrôle une fois par mois (Michelin).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#voiture #pneus #entretien #astuce #lesaviezvous",
- "hero": {"picto": "voiture"},
+ "hero": {
+  "picto": "voiture"
+ },
  "hud": {
   "label": "MESURE",
   "etats": [
-   {"phrase": 0, "niveau": 2, "texte": "FAUSSÉE", "couleur": "rouge"},
-   {"phrase": 2, "quand": "froid", "niveau": 5, "texte": "JUSTE", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 2,
+    "texte": "FAUSSÉE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 2,
+    "quand": "froid",
+    "niveau": 5,
+    "texte": "JUSTE",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 1, "quand": "chauffent", "fin": 1, "picto": "thermometre", "cote": "droite"}
+  {
+   "phrase": 1,
+   "quand": "chauffent",
+   "fin": 1,
+   "picto": "thermometre",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "chiffre", "phrase": 2, "quand": "moins de deux", "valeur": "2 km", "compteur": true, "titre": "MICHELIN", "texte": "MAXIMUM AVANT MESURE", "couleur": "menthe"},
-  {"type": "bulle", "phrase": 3, "picto": "goutte", "texte": "IL PERD DE L'AIR", "couleur": "rouge"},
-  {"type": "conseil", "phrase": 5, "quand": "une fois par mois", "picto": "calendrier", "texte": "1 FOIS PAR MOIS", "couleur": "menthe"}
- ]
+  {
+   "type": "chiffre",
+   "phrase": 2,
+   "quand": "moins de deux",
+   "valeur": "2 km",
+   "compteur": true,
+   "titre": "MICHELIN",
+   "texte": "MAXIMUM AVANT MESURE",
+   "couleur": "menthe"
+  },
+  {
+   "type": "bulle",
+   "phrase": 3,
+   "picto": "goutte",
+   "texte": "IL PERD DE L'AIR",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "une fois par mois",
+   "picto": "calendrier",
+   "texte": "1 FOIS PAR MOIS",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "TU GONFLES TES|PNEUS *TROP TARD*",
+ "potentiel": 4,
+ "scene": "route"
 }

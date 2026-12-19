@@ -18,17 +18,63 @@
  "hud": {
   "label": "USURE",
   "etats": [
-   {"phrase": 0, "niveau": 2, "texte": "À SURVEILLER", "couleur": "blanc"},
-   {"phrase": 2, "niveau": 5, "texte": "LIMITE", "couleur": "rouge"},
-   {"phrase": 6, "niveau": 1, "texte": "CONTRÔLÉ", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 2,
+    "texte": "À SURVEILLER",
+    "couleur": "blanc"
+   },
+   {
+    "phrase": 2,
+    "niveau": 5,
+    "texte": "LIMITE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 6,
+    "niveau": 1,
+    "texte": "CONTRÔLÉ",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 5, "quand": "flanc", "fin": 5, "picto": "loupe", "cote": "droite"}
+  {
+   "phrase": 5,
+   "quand": "flanc",
+   "fin": 5,
+   "picto": "loupe",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "etude", "phrase": 1, "titre": "MICHELIN", "coin": "FAB", "picto": "loupe", "texte": "INDICATEURS D'USURE", "tampon": "REPÈRES"},
-  {"type": "chiffre", "phrase": 3, "valeur": "1,6 mm", "compteur": true, "texte": "LIMITE LÉGALE", "couleur": "rouge"},
-  {"type": "conseil", "phrase": 6, "quand": "repères", "picto": "oeil", "texte": "VÉRIFIE LES REPÈRES", "couleur": "menthe"}
- ]
+  {
+   "type": "etude",
+   "phrase": 1,
+   "titre": "MICHELIN",
+   "coin": "FAB",
+   "picto": "loupe",
+   "texte": "INDICATEURS D'USURE",
+   "tampon": "REPÈRES"
+  },
+  {
+   "type": "chiffre",
+   "phrase": 3,
+   "valeur": "1,6 mm",
+   "compteur": true,
+   "texte": "LIMITE LÉGALE",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 6,
+   "quand": "repères",
+   "picto": "oeil",
+   "texte": "VÉRIFIE LES REPÈRES",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "TES PNEUS CACHENT|UN *SIGNAL*",
+ "potentiel": 4,
+ "scene": "route"
 }

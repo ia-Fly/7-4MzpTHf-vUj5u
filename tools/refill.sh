@@ -53,6 +53,8 @@ for p in sorted(glob.glob("formats/funfacts/file/*.json") + glob.glob("formats/f
     try: e = json.load(open(p)); print(f"- {e.get('titre') or e.get('id')}")
     except Exception: pass
 PY
+    echo; echo "## Résultats réels de nos Reels (plus de 48 h) : inspire-toi des premiers, évite le style des derniers"
+    timeout 300 python3 tools/ig_stats.py --resume 2>/dev/null || echo "(statistiques indisponibles)"
   } > "$S/logs/refill_prompt.md"
   timeout 3h claude -p "$(cat "$S/logs/refill_prompt.md")" \
     --allowedTools "Read" "Glob" "Grep" "WebSearch" "WebFetch" \

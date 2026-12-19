@@ -12,20 +12,63 @@
   "59 % des conducteurs disent toutefois ne pas l'appliquer systématiquement"
  ],
  "legende": "43 véhicules d'intervention heurtés sur le réseau VINCI Autoroutes depuis début 2026 🚧\nLe corridor de sécurité est obligatoire depuis 2018, mais 59 % des conducteurs ne l'appliquent pas systématiquement.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#autoroute #métier #sécuritéroutière #corridordesécurité #lesaviezvous",
- "hero": {"picto": "personne"},
+ "hero": {
+  "picto": "personne"
+ },
  "hud": {
   "label": "DANGER",
   "etats": [
-   {"phrase": 0, "niveau": 5, "texte": "SUR LA BAU", "couleur": "rouge"},
-   {"phrase": 4, "niveau": 2, "texte": "CORRIDOR", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 5,
+    "texte": "SUR LA BAU",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 2,
+    "texte": "CORRIDOR",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 0, "quand": "fourgon", "fin": 0, "picto": "voiture", "cote": "droite"}
+  {
+   "phrase": 0,
+   "quand": "fourgon",
+   "fin": 0,
+   "picto": "voiture",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "chiffre", "phrase": 1, "quand": "quarante-trois", "valeur": "43", "compteur": true, "titre": "VINCI AUTOROUTES", "texte": "HEURTS EN 2026", "couleur": "rouge"},
-  {"type": "etude", "phrase": 2, "titre": "CODE DE LA ROUTE", "coin": "FR", "picto": "document", "texte": "CORRIDOR DE SÉCURITÉ", "tampon": "DEPUIS 2018"},
-  {"type": "jauge", "phrase": 3, "valeur": "59 %", "texte": "NE L'APPLIQUENT PAS"}
- ]
+  {
+   "type": "chiffre",
+   "phrase": 1,
+   "quand": "quarante-trois",
+   "valeur": "43",
+   "compteur": true,
+   "titre": "VINCI AUTOROUTES",
+   "texte": "HEURTS EN 2026",
+   "couleur": "rouge"
+  },
+  {
+   "type": "etude",
+   "phrase": 2,
+   "titre": "CODE DE LA ROUTE",
+   "coin": "FR",
+   "picto": "document",
+   "texte": "CORRIDOR DE SÉCURITÉ",
+   "tampon": "DEPUIS 2018"
+  },
+  {
+   "type": "jauge",
+   "phrase": 3,
+   "valeur": "59 %",
+   "texte": "NE L'APPLIQUENT PAS"
+  }
+ ],
+ "accroche": "CE FOURGON SE FAIT|*PERCUTER*",
+ "potentiel": 2,
+ "scene": "route"
 }

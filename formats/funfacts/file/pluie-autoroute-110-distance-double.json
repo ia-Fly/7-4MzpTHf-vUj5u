@@ -12,21 +12,78 @@
   "allumez vos feux de croisement"
  ],
  "legende": "Sous la pluie, sur autoroute, c'est 110 km/h maximum, pas 130 🌧️\nSur chaussée mouillée, la distance d'arrêt est multipliée par deux.\nAllonge tes distances et allume tes feux de croisement.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#voiture #autoroute #pluie #sécuritéroutière #lesaviezvous",
- "hero": {"picto": "voiture"},
+ "hero": {
+  "picto": "voiture"
+ },
  "hud": {
   "label": "ADHÉRENCE",
   "etats": [
-   {"phrase": 0, "niveau": 2, "texte": "RÉDUITE", "couleur": "rouge"},
-   {"phrase": 3, "quand": "aquaplaning", "niveau": 1, "texte": "AQUAPLANING", "couleur": "rouge"},
-   {"phrase": 4, "niveau": 4, "texte": "MAÎTRISÉE", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 2,
+    "texte": "RÉDUITE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 3,
+    "quand": "aquaplaning",
+    "niveau": 1,
+    "texte": "AQUAPLANING",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 4,
+    "texte": "MAÎTRISÉE",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 0, "quand": "pluie", "fin": 1, "picto": "goutte", "cote": "droite"}
+  {
+   "phrase": 0,
+   "quand": "pluie",
+   "fin": 1,
+   "picto": "goutte",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "chiffre", "phrase": 1, "quand": "cent dix", "valeur": "110", "compteur": true, "titre": "LIMITE SOUS LA PLUIE", "texte": "KM/H SUR AUTOROUTE", "couleur": "menthe"},
-  {"type": "comparaison", "phrase": 2, "quand": "multipliée", "gauche": {"picto": "soleil", "label": "SEC : ×1", "couleur": "blanc"}, "droite": {"picto": "goutte", "label": "MOUILLÉ : ×2", "couleur": "rouge"}},
-  {"type": "conseil", "phrase": 4, "quand": "allonge", "picto": "voiture", "texte": "ALLONGE TES DISTANCES", "couleur": "menthe"}
- ]
+  {
+   "type": "chiffre",
+   "phrase": 1,
+   "quand": "cent dix",
+   "valeur": "110",
+   "compteur": true,
+   "titre": "LIMITE SOUS LA PLUIE",
+   "texte": "KM/H SUR AUTOROUTE",
+   "couleur": "menthe"
+  },
+  {
+   "type": "comparaison",
+   "phrase": 2,
+   "quand": "multipliée",
+   "gauche": {
+    "picto": "soleil",
+    "label": "SEC : ×1",
+    "couleur": "blanc"
+   },
+   "droite": {
+    "picto": "goutte",
+    "label": "MOUILLÉ : ×2",
+    "couleur": "rouge"
+   }
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "quand": "allonge",
+   "picto": "voiture",
+   "texte": "ALLONGE TES DISTANCES",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "SOUS LA PLUIE :|*110* MAX",
+ "potentiel": 2,
+ "scene": "route"
 }

@@ -1,4 +1,4 @@
-# Format FUN FACTS (depuis le 22/11/2026) — format principal, 1 vidéo tous les 2 jours à une heure aléatoire entre 18:00 et 20:00 (Paris)
+# Format FUN FACTS (depuis le 22/11/2026) — format principal, 2 vidéos par jour vers 9 h et 19 h (Paris)
 
 Demande de Matis : vidéos style graphique « Omertà » (fond sombre quadrillé, pictos line-art blancs, HUD mono en haut,
 gros sous-titres Barlow Condensed avec mot-clé rouge #FF4B2B, menthe #5EF5B4 pour le positif), sur des fun facts qui
@@ -8,7 +8,7 @@ ElevenLabs pour voix, musique de fond, bruitages. **La voix doit dominer et êtr
 FROMAGISTAN reste un bonus occasionnel.
 
 ## Choix figés
-- Heure de publication (Matis, 28/11/2026) : **aléatoire entre 18:00 et 20:00 à Paris**, plus jamais 19:00 pile. `python3 tools/post_time.py` tire l'heure (minute au hasard) ; utilise ses champs `date` et `publicationDate` tels quels.
+- (Ancien circuit Metricool, remplacé par les timers) Heure de publication (Matis, 28/11/2026) : **aléatoire entre 18:00 et 20:00 à Paris**, plus jamais 19:00 pile. `python3 tools/post_time.py` tire l'heure (minute au hasard) ; utilise ses champs `date` et `publicationDate` tels quels.
 - Voix : **Lucas Doré — Casual Narrator** `ULDw9NhSQODAHXxn70tR`, modèle `eleven_v4`, 1 prise. (Matis l'a choisie le 22/11.)
 - Compte ElevenLabs du connecteur = **gratuit** (10 000 caractères/mois). Script ≤ 480 caractères. Si « Free generations are busy » :
   ne pas relancer en boucle ; musique de repli = `ep01/score` (dans la banque : score.mp3, drone sombre) — à stocker dans assets.
@@ -31,8 +31,21 @@ Varier les sujets ; jamais deux vidéos de la même catégorie à la suite, tout
 **Vue éclatée** : dès que le sujet est un objet ou une mécanique, montrer son fonctionnement en **plan éclaté**
 (pièces en line-art blanc qui s'écartent, légendes, la pièce clé en rouge #FF4B2B), puis les pièces se ré-assemblent
 pour boucler. Toujours une source fiable, comme avant.
-Cadence cible via API : 5 vidéos/jour au départ (Matis, 18/12/2026 ; vers 0 h, 5 h, 10 h, 15 h, 20 h + 0 à 60 min au hasard), +2 par lot de 10 si la moyenne de vues à 48 h baisse de moins de 15 %
+**Cadence (Matis, 19/12/2026) : 2 vidéos/jour, vers 9 h et 19 h, + 0 à 60 min au hasard** (timer `funfacts-publish` ; `par_jour` = 4 n'est qu'un plafond de sécurité). Remplace les 5/jour du 18/12.
+Ancienne règle : Cadence cible via API : 5 vidéos/jour au départ (Matis, 18/12/2026 ; vers 0 h, 5 h, 10 h, 15 h, 20 h + 0 à 60 min au hasard), +2 par lot de 10 si la moyenne de vues à 48 h baisse de moins de 15 %
 (15–30 % = on garde, > 30 % = −2).
+
+## Règles de rétention (analyse du 19/12/2026, 26 Reels)
+- **Le départ avant 3 s décide de la diffusion** : fun facts à 27–50 % de départs = 1 423 à 1 715 vues (ép. 02–05) ; à 54–72 % = 145 à 196 vues
+  (ép. 06, 07, 10, 11, 12). Exceptions : ép. 01 (42 %, 213 vues) et ép. 09 (45 %, 116 vues). Petit échantillon : à revérifier tous les 10 Reels.
+- **La 1re phrase passe avant l'animation** (2e passe sur les 26 vidéos) : l'animation du début est peu liée aux vues (corrélation 0,16), les départs avant 3 s le sont (−0,77).
+  Énigme ou tension qui vise « toi », jamais une consigne ni une statistique mondiale.
+- **Jamais d'icône seule** : décor animé obligatoire (`engine/scenes.js` : personne, couple, groupe, route) et titre `accroche` complet dès l'image 0.
+- `tools/accroche_check.py` refuse une ouverture figée (< 8 % de l'image qui change en 3 s) et tout blanc de voix > 1 s.
+- Voix : l'étendue mélodique entre dans le choix des prises (ép. 02–05, voix ElevenLabs : 11–16 demi-tons ; ép. 09–13, voix locale : 5–7 ; mesuré sur les trames où la voix domine).
+- Compteurs : jamais une valeur fausse à l'écran (l'ép. 12 affichait « 0ans »).
+- Carte d'abonnement compacte : la scène reste visible. Scripts de 55–75 mots.
+- `potentiel` (1–5) : dans chaque catégorie, le meilleur sujet sort en premier. `tools/ig_stats.py --resume` alimente chaque recharge.
 
 ## Structure qui marche (ép. 01)
 Accroche choc 0-3 s (« Le signe n°1… ce n'est pas X ») → révélation (carte rouge) → preuve/chiffre (carte étude) → exemples concrets animés

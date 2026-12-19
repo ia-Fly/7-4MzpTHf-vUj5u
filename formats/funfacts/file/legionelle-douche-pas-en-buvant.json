@@ -12,20 +12,70 @@
   "ne s'attrape pas en buvant"
  ],
  "legende": "La légionellose s'attrape en respirant les gouttelettes de la douche, pas en buvant l'eau 🚿\nLes légionelles prolifèrent entre 25 et 45 °C, dans l'eau stagnante et le tartre (ARS).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#santé #maison #douche #prévention #lesaviezvous",
- "hero": {"picto": "goutte"},
+ "hero": {
+  "picto": "goutte"
+ },
  "hud": {
   "label": "RISQUE",
   "etats": [
-   {"phrase": 2, "niveau": 4, "texte": "EAU TIÈDE", "couleur": "rouge"},
-   {"phrase": 5, "niveau": 1, "texte": "MAÎTRISÉ", "couleur": "menthe"}
+   {
+    "phrase": 2,
+    "niveau": 4,
+    "texte": "EAU TIÈDE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 5,
+    "niveau": 1,
+    "texte": "MAÎTRISÉ",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 4, "quand": "buvant", "fin": 4, "picto": "verre", "cote": "droite", "couleur": "menthe"}
+  {
+   "phrase": 4,
+   "quand": "buvant",
+   "fin": 4,
+   "picto": "verre",
+   "cote": "droite",
+   "couleur": "menthe"
+  }
  ],
  "cartes": [
-  {"type": "comparaison", "phrase": 2, "quand": "vingt-cinq", "gauche": {"picto": "thermometre", "label": "25 °C", "couleur": "rouge"}, "droite": {"picto": "thermometre", "label": "45 °C", "couleur": "rouge"}},
-  {"type": "bulle", "phrase": 3, "quand": "gouttelettes", "picto": "goutte", "texte": "GOUTTELETTES", "couleur": "rouge"},
-  {"type": "conseil", "phrase": 5, "quand": "détartre", "picto": "brosse", "texte": "DÉTARTRE LE POMMEAU", "couleur": "menthe"}
- ]
+  {
+   "type": "comparaison",
+   "phrase": 2,
+   "quand": "vingt-cinq",
+   "gauche": {
+    "picto": "thermometre",
+    "label": "25 °C",
+    "couleur": "rouge"
+   },
+   "droite": {
+    "picto": "thermometre",
+    "label": "45 °C",
+    "couleur": "rouge"
+   }
+  },
+  {
+   "type": "bulle",
+   "phrase": 3,
+   "quand": "gouttelettes",
+   "picto": "goutte",
+   "texte": "GOUTTELETTES",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "détartre",
+   "picto": "brosse",
+   "texte": "DÉTARTRE LE POMMEAU",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "TA DOUCHE PEUT|TE RENDRE *MALADE*",
+ "potentiel": 4,
+ "scene": "personne"
 }

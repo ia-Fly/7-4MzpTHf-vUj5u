@@ -28,7 +28,7 @@ $(B)/timing.json: $(B)/voix.wav $(EP)/episode.json
 $(B)/timeline.json: $(EP)/episode.json $(B)/timing.json $(ENG)/build_timeline.py
 	$(PY) $(ENG)/build_timeline.py $(EP)/episode.json $(B)/timing.json $@
 
-$(B)/video.mp4: $(B)/timeline.json $(ENG)/scene.js $(ENG)/scene.html $(ENG)/style.css
+$(B)/video.mp4: $(B)/timeline.json $(ENG)/scene.js $(ENG)/scenes.js $(ENG)/scene.html $(ENG)/style.css
 	$(PY) $(ENG)/render.py $< $@
 
 $(B)/mix.wav: $(B)/timeline.json $(B)/voix.wav $(MUSIC)

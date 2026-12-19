@@ -12,13 +12,48 @@
   "ajouter vous-même le symbole sur votre emballage"
  ],
  "legende": "Le petit ℮ à côté du poids sur tes paquets 📦\nIl montre que la quantité a été mesurée et contrôlée selon les règles de l'UE. Il doit faire au moins 3 mm de haut.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#objet #consommation #emballage #astuce #lesaviezvous",
- "hero": {"picto": "loupe"},
+ "hero": {
+  "picto": "loupe"
+ },
  "accessoires": [
-  {"phrase": 2, "quand": "mesurée", "fin": 2, "picto": "balance", "cote": "droite"}
+  {
+   "phrase": 2,
+   "quand": "mesurée",
+   "fin": 2,
+   "picto": "balance",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "etude", "phrase": 2, "quand": "mesurée", "titre": "UNION EUROPÉENNE", "coin": "UE", "picto": "document", "texte": "QUANTITÉ MESURÉE", "tampon": "CONTRÔLÉE"},
-  {"type": "chiffre", "phrase": 3, "quand": "trois millimètres", "valeur": "3 mm", "compteur": true, "texte": "HAUTEUR MINIMUM", "couleur": "blanc"},
-  {"type": "conseil", "phrase": 5, "quand": "gage", "picto": "check", "texte": "GAGE DE CONTRÔLE", "couleur": "menthe"}
- ]
+  {
+   "type": "etude",
+   "phrase": 2,
+   "quand": "mesurée",
+   "titre": "UNION EUROPÉENNE",
+   "coin": "UE",
+   "picto": "document",
+   "texte": "QUANTITÉ MESURÉE",
+   "tampon": "CONTRÔLÉE"
+  },
+  {
+   "type": "chiffre",
+   "phrase": 3,
+   "quand": "trois millimètres",
+   "valeur": "3 mm",
+   "compteur": true,
+   "texte": "HAUTEUR MINIMUM",
+   "couleur": "blanc"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "gage",
+   "picto": "check",
+   "texte": "GAGE DE CONTRÔLE",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "CE PETIT « *E* »|VEUT DIRE QUOI ?",
+ "potentiel": 5,
+ "scene": "personne"
 }

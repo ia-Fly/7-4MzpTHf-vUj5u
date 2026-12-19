@@ -94,6 +94,12 @@ def nombres(ws):
     return out
 
 
+def scene_de(ep):
+    """Décor : champ `scene` du scénario, sinon déduit du picto principal."""
+    if ep.get("scene"): return ep["scene"]
+    return {"voiture": "route", "couple": "couple", "groupe": "groupe"}.get(ep.get("hero", {}).get("picto"), "personne")
+
+
 def main():
     ep = json.load(open(sys.argv[1])); tm = json.load(open(sys.argv[2])); out = sys.argv[3]
     words, ph = tm["mots"], tm["phrases"]
@@ -201,6 +207,30 @@ def main():
         cam.append({"t": round(max(0.0, p["a"] - 0.2), 3), "x": s[0], "y": s[1], "s": s[2]})
     cam[0]["t"] = 0.0
 
+    # --- accroche (3 premières secondes) : titre complet dès l'image 0, zoom arrière immédiat, choc sur le mot rouge
+    fin0 = ph[0]["b"]
+    reds = [w["a"] for w in words if w["phrase"] == 0 and w["c"]]
+    choc = round(min(max(reds[0] if reds else fin0 * 0.6, 0.7), max(0.7, fin0 - 0.2)), 3)
+    if not ep.get("eclate"):
+        cam = [{"t": 0.0, "x": 560, "y": 850, "s": 1.25}, {"t": 0.04, "x": 540, "y": 900, "s": 1.0}] + \
+              ([{"t": round(max(0.95, choc - 0.1), 3), "x": 580, "y": 880, "s": 1.2}] if choc + 0.5 < ph[1]["a"] else []) + cam[1:]
+    acr = None
+    if ep.get("accroche"):
+        acr, c = [], ""
+        for line in ep["accroche"].upper().split("|"):
+            L = []
+            for tok in line.split():
+                if tok.startswith("*"): c = "r"
+                if tok.startswith("_"): c = "g"
+                L.append({"t": tok.strip("*_") if not re.search(r"[*_][.,!?…]+$", tok) else re.sub(r"[*_]", "", tok), "c": c})
+                if re.search(r"[*_][.,!?…]*$", tok): c = ""
+            acr.append(L)
+    acr_b = round(min([ph[1]["a"]] + [k["a"] for k in cards]), 3)
+
+    if acr:                                                  # les accessoires attendent que le titre soit parti
+        for x in acc: x["a"] = max(x["a"], acr_b)
+        acc = [x for x in acc if x["b"] - x["a"] > 0.5]
+
     # --- vue éclatée : l'objet (engine/eclates/<objet>.json) remplace le héros ; fenêtres où il s'éclate
     ecl = None
     if ep.get("eclate"):
@@ -244,7 +274,8 @@ def main():
         trans.append({"t": t0, "k": "wipe" if len(trans) % 2 == 0 else "flash"})
 
     # --- bruitages (lus par mix.py)
-    fx = []
+    fx = [{"t": 0.0, "k": "thump", "f": 60}, {"t": 0.0, "k": "whoosh", "g": 0.09},      # la 1re demi-seconde frappe
+          {"t": choc, "k": "thump", "f": 75}, {"t": round(choc + 0.02, 3), "k": "pop", "f": 700}]
     for tr in trans:
         fx.append({"t": tr["t"] - 0.06, "k": "whoosh", "g": 0.05})
     if ecl:
@@ -279,7 +310,7 @@ def main():
 
     tl = {"num": ep["num"], "theme": ep["theme"], "dur": DUR, "loop_t": LOOP_T, "fps": 30,
           "hero": ep.get("hero", {}), "caps": caps, "cards": cards, "acc": acc, "hud": hud, "cam": cam, "fx": fx, "trans": trans, "eclate": ecl,
-          "phrases": ph}
+          "phrases": ph, "choc": choc, "fin0": fin0, "accroche": acr, "acr_b": acr_b, "scene": scene_de(ep)}
     json.dump(tl, open(out, "w"), ensure_ascii=False, indent=1)
     print(f"timeline : {DUR}s, {len(caps)} sous-titres, {len(cards)} cartes, {len(acc)} accessoires, {len(fx)} bruitages")
 

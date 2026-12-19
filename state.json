@@ -979,42 +979,42 @@
     "regle": "une voix par personne, chacune dit au moins une petite phrase dans l'épisode où elle apparaît ; eleven_v4, une prise"
   },
   "funfacts_auto": {
-    "par_jour": 5,
+    "par_jour": 4,
     "pret": [
-      {
-        "id": "aide-domicile-accidents",
-        "ep": "14",
-        "categorie": "metiers",
-        "duree_s": 37.2,
-        "pret_le": "2026-12-18T20:44:36+01:00"
-      },
       {
         "id": "carre-couleur-tube-dentifrice",
         "ep": "15",
         "categorie": "objet",
-        "duree_s": 27.1,
+        "duree_s": 28.2,
         "pret_le": "2026-12-18T22:39:39+01:00"
       },
       {
         "id": "congelateur-givre-3-mm",
         "ep": "16",
         "categorie": "quotidien",
-        "duree_s": 30.9,
+        "duree_s": 31.3,
         "pret_le": "2026-12-19T07:13:57+01:00"
-      },
-      {
-        "id": "ecouteurs-volant-interdits",
-        "ep": "17",
-        "categorie": "voiture",
-        "duree_s": 31.1,
-        "pret_le": "2026-12-19T10:45:36+01:00"
       },
       {
         "id": "bebe-pleure-2-a-3-heures",
         "ep": "18",
         "categorie": "famille",
-        "duree_s": 30.3,
+        "duree_s": 31.6,
         "pret_le": "2026-12-19T16:43:39+01:00"
+      },
+      {
+        "id": "ecouteurs-volant-interdits",
+        "ep": "17",
+        "categorie": "voiture",
+        "duree_s": 36.4,
+        "pret_le": "2026-12-19T10:45:36+01:00"
+      },
+      {
+        "id": "aide-domicile-accidents",
+        "ep": "14",
+        "categorie": "metiers",
+        "duree_s": 33.9,
+        "pret_le": "2026-12-18T20:44:36+01:00"
       }
     ],
     "echecs": [

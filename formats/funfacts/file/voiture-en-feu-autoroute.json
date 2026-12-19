@@ -12,20 +12,68 @@
   "par le côté opposé à la circulation et placez-les en sécurité derrière la glissière"
  ],
  "legende": "Voiture en feu sur l'autoroute : n'essaie pas d'éteindre toi-même 🔥\nFeux de détresse, tout le monde sort côté opposé à la circulation, derrière la glissière, puis appel depuis une borne (tous les 2 km).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#voiture #autoroute #sécuritéroutière #incendie #lesaviezvous",
- "hero": {"picto": "voiture"},
+ "hero": {
+  "picto": "voiture"
+ },
  "hud": {
   "label": "DANGER",
   "etats": [
-   {"phrase": 0, "niveau": 5, "texte": "FEU", "couleur": "rouge"},
-   {"phrase": 4, "niveau": 2, "texte": "À L'ABRI", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 5,
+    "texte": "FEU",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 2,
+    "texte": "À L'ABRI",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 2, "picto": "alerte", "cote": "droite"}
+  {
+   "phrase": 2,
+   "picto": "alerte",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "comparaison", "phrase": 1, "quand": "mécanique", "gauche": {"picto": "thermometre", "label": "MÉCANIQUE", "couleur": "rouge"}, "droite": {"picto": "ampoule", "label": "ÉLECTRIQUE", "couleur": "rouge"}},
-  {"type": "conseil", "phrase": 4, "quand": "glissière", "picto": "bouclier", "texte": "DERRIÈRE LA GLISSIÈRE", "couleur": "menthe"},
-  {"type": "chiffre", "phrase": 5, "quand": "deux", "valeur": "2 km", "compteur": true, "texte": "ENTRE DEUX BORNES", "couleur": "menthe"}
- ]
+  {
+   "type": "comparaison",
+   "phrase": 1,
+   "quand": "mécanique",
+   "gauche": {
+    "picto": "thermometre",
+    "label": "MÉCANIQUE",
+    "couleur": "rouge"
+   },
+   "droite": {
+    "picto": "ampoule",
+    "label": "ÉLECTRIQUE",
+    "couleur": "rouge"
+   }
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "quand": "glissière",
+   "picto": "bouclier",
+   "texte": "DERRIÈRE LA GLISSIÈRE",
+   "couleur": "menthe"
+  },
+  {
+   "type": "chiffre",
+   "phrase": 5,
+   "quand": "deux",
+   "valeur": "2 km",
+   "compteur": true,
+   "texte": "ENTRE DEUX BORNES",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "VOITURE EN FEU ?|*N'ÉTEINS PAS*",
+ "potentiel": 4,
+ "scene": "route"
 }

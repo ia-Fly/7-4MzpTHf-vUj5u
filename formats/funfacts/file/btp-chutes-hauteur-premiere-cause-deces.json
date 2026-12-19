@@ -12,21 +12,72 @@
   "Environ 18 % des accidents de travail avec arrêt surviennent dans le BTP"
  ],
  "legende": "Dans le BTP, les chutes de hauteur sont la 1re cause de décès au travail 🏗️\nTous secteurs confondus, c'est la 2e cause d'accidents mortels après la route (INRS).\nLa priorité : les protections collectives.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#métier #BTP #chantier #sécuritéautravail #lesaviezvous",
- "hero": {"picto": "personne"},
+ "hero": {
+  "picto": "personne"
+ },
  "hud": {
   "label": "RISQUE",
   "etats": [
-   {"phrase": 0, "niveau": 3, "texte": "INVISIBLE", "couleur": "blanc"},
-   {"phrase": 1, "niveau": 5, "texte": "MORTEL", "couleur": "rouge"},
-   {"phrase": 4, "niveau": 2, "texte": "PROTÉGÉ", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 3,
+    "texte": "INVISIBLE",
+    "couleur": "blanc"
+   },
+   {
+    "phrase": 1,
+    "niveau": 5,
+    "texte": "MORTEL",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 2,
+    "texte": "PROTÉGÉ",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 1, "quand": "chutes", "fin": 1, "picto": "graphe_baisse", "cote": "droite", "couleur": "rouge"}
+  {
+   "phrase": 1,
+   "quand": "chutes",
+   "fin": 1,
+   "picto": "graphe_baisse",
+   "cote": "droite",
+   "couleur": "rouge"
+  }
  ],
  "cartes": [
-  {"type": "etude", "phrase": 1, "titre": "BTP", "coin": "INRS", "picto": "document", "texte": "CHUTES DE HAUTEUR", "tampon": "1RE CAUSE"},
-  {"type": "chiffre", "phrase": 3, "quand": "dix-huit", "valeur": "18 %", "compteur": true, "titre": "INRS", "texte": "DES ACCIDENTS", "couleur": "rouge"},
-  {"type": "conseil", "phrase": 4, "quand": "protections collectives", "picto": "bouclier", "texte": "PROTECTION COLLECTIVE", "couleur": "menthe"}
- ]
+  {
+   "type": "etude",
+   "phrase": 1,
+   "titre": "BTP",
+   "coin": "INRS",
+   "picto": "document",
+   "texte": "CHUTES DE HAUTEUR",
+   "tampon": "1RE CAUSE"
+  },
+  {
+   "type": "chiffre",
+   "phrase": 3,
+   "quand": "dix-huit",
+   "valeur": "18 %",
+   "compteur": true,
+   "titre": "INRS",
+   "texte": "DES ACCIDENTS",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "quand": "protections collectives",
+   "picto": "bouclier",
+   "texte": "PROTECTION COLLECTIVE",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "LE VRAI *TUEUR*|DES CHANTIERS",
+ "potentiel": 2,
+ "scene": "personne"
 }

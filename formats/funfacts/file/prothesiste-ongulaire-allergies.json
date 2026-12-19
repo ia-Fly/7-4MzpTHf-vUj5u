@@ -12,21 +12,71 @@
   "captage à la source des substances volatiles et des poussières"
  ],
  "legende": "Prothésiste ongulaire : les allergies causent 75 % des maladies professionnelles du secteur 💅\nRésines, colles, dissolvants et vernis peuvent provoquer des réactions cutanées ou respiratoires (INRS).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#métier #ongles #beauté #santéautravail #lesaviezvous",
- "hero": {"picto": "flacon"},
+ "hero": {
+  "picto": "flacon"
+ },
  "hud": {
   "label": "EXPOSITION",
   "etats": [
-   {"phrase": 0, "niveau": 3, "texte": "CACHÉE", "couleur": "blanc"},
-   {"phrase": 2, "niveau": 5, "texte": "FORTE", "couleur": "rouge"},
-   {"phrase": 4, "niveau": 2, "texte": "RÉDUITE", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 3,
+    "texte": "CACHÉE",
+    "couleur": "blanc"
+   },
+   {
+    "phrase": 2,
+    "niveau": 5,
+    "texte": "FORTE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 2,
+    "texte": "RÉDUITE",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 1, "quand": "respiratoires", "fin": 1, "picto": "alerte", "cote": "droite", "couleur": "rouge"}
+  {
+   "phrase": 1,
+   "quand": "respiratoires",
+   "fin": 1,
+   "picto": "alerte",
+   "cote": "droite",
+   "couleur": "rouge"
+  }
  ],
  "cartes": [
-  {"type": "chiffre", "phrase": 2, "quand": "soixante-quinze", "valeur": "75 %", "compteur": true, "titre": "INRS", "texte": "DES MALADIES PRO", "couleur": "rouge"},
-  {"type": "bulle", "phrase": 3, "quand": "dermatite", "picto": "personne", "texte": "DERMATITE DE CONTACT", "couleur": "rouge"},
-  {"type": "conseil", "phrase": 4, "quand": "gants", "picto": "bouclier", "texte": "CAPTAGE + GANTS", "couleur": "menthe"}
- ]
+  {
+   "type": "chiffre",
+   "phrase": 2,
+   "quand": "soixante-quinze",
+   "valeur": "75 %",
+   "compteur": true,
+   "titre": "INRS",
+   "texte": "DES MALADIES PRO",
+   "couleur": "rouge"
+  },
+  {
+   "type": "bulle",
+   "phrase": 3,
+   "quand": "dermatite",
+   "picto": "personne",
+   "texte": "DERMATITE DE CONTACT",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "quand": "gants",
+   "picto": "bouclier",
+   "texte": "CAPTAGE + GANTS",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "LE *RISQUE CACHÉ*|DES FAUX ONGLES",
+ "potentiel": 3,
+ "scene": "personne"
 }

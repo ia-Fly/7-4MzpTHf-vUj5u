@@ -12,20 +12,65 @@
   "une dose de 1 mSv par an est atteinte"
  ],
  "legende": "Pilotes et hôtesses sont davantage exposés au rayonnement cosmique ✈️\nDose annuelle moyenne : plus de 2 mSv (données allemandes, OFSP). Dès 1 mSv/an, ils sont considérés comme professionnellement exposés.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#aviation #métier #pilote #hôtessedelair #lesaviezvous",
- "hero": {"picto": "personne"},
+ "hero": {
+  "picto": "personne"
+ },
  "hud": {
   "label": "RAYONNEMENT",
   "etats": [
-   {"phrase": 1, "niveau": 4, "texte": "ALTITUDE", "couleur": "rouge"},
-   {"phrase": 4, "niveau": 2, "texte": "SURVEILLÉ", "couleur": "menthe"}
+   {
+    "phrase": 1,
+    "niveau": 4,
+    "texte": "ALTITUDE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 2,
+    "texte": "SURVEILLÉ",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 1, "quand": "cosmique", "fin": 1, "picto": "soleil", "cote": "droite"}
+  {
+   "phrase": 1,
+   "quand": "cosmique",
+   "fin": 1,
+   "picto": "soleil",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "chiffre", "phrase": 2, "quand": "deux", "valeur": "2 mSv", "compteur": true, "titre": "OFSP · SUISSE", "texte": "PAR AN EN MOYENNE", "couleur": "rouge"},
-  {"type": "etude", "phrase": 3, "titre": "RADIOPROTECTION", "coin": "CH", "picto": "document", "texte": "SEUIL : 1 MSV / AN", "tampon": "EXPOSÉ"},
-  {"type": "bulle", "phrase": 4, "quand": "calculées", "picto": "ecran", "texte": "DOSE CALCULÉE", "couleur": "blanc"}
- ]
+  {
+   "type": "chiffre",
+   "phrase": 2,
+   "quand": "deux",
+   "valeur": "2 mSv",
+   "compteur": true,
+   "titre": "OFSP · SUISSE",
+   "texte": "PAR AN EN MOYENNE",
+   "couleur": "rouge"
+  },
+  {
+   "type": "etude",
+   "phrase": 3,
+   "titre": "RADIOPROTECTION",
+   "coin": "CH",
+   "picto": "document",
+   "texte": "SEUIL : 1 MSV / AN",
+   "tampon": "EXPOSÉ"
+  },
+  {
+   "type": "bulle",
+   "phrase": 4,
+   "quand": "calculées",
+   "picto": "ecran",
+   "texte": "DOSE CALCULÉE",
+   "couleur": "blanc"
+  }
+ ],
+ "accroche": "PILOTES : EXPOSÉS|AUX *RADIATIONS*",
+ "potentiel": 4,
+ "scene": "personne"
 }

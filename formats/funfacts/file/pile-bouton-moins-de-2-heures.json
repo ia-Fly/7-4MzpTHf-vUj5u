@@ -12,21 +12,70 @@
   "une pile bouton même déchargée reste dangereuse"
  ],
  "legende": "Une pile bouton avalée par un enfant peut causer des complications graves en moins de 2 heures 🔋\nMême déchargée, elle reste dangereuse (Santé.fr).\nRange-les hors de portée, et au moindre doute : le 15.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#parents #enfants #sécurité #maison #lesaviezvous",
- "hero": {"picto": "horloge"},
+ "hero": {
+  "picto": "horloge"
+ },
  "hud": {
   "label": "URGENCE",
   "etats": [
-   {"phrase": 0, "niveau": 3, "texte": "CACHÉE", "couleur": "blanc"},
-   {"phrase": 3, "niveau": 5, "texte": "< 2 HEURES", "couleur": "rouge"},
-   {"phrase": 5, "niveau": 1, "texte": "ÉVITÉE", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 3,
+    "texte": "CACHÉE",
+    "couleur": "blanc"
+   },
+   {
+    "phrase": 3,
+    "niveau": 5,
+    "texte": "< 2 HEURES",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 5,
+    "niveau": 1,
+    "texte": "ÉVITÉE",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 1, "quand": "télécommandes", "fin": 1, "picto": "telephone", "cote": "droite"}
+  {
+   "phrase": 1,
+   "quand": "télécommandes",
+   "fin": 1,
+   "picto": "telephone",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "chiffre", "phrase": 3, "quand": "moins de deux heures", "valeur": "2 h", "compteur": true, "titre": "SANTÉ.FR", "texte": "DÉLAI DE COMPLICATION", "couleur": "rouge"},
-  {"type": "bulle", "phrase": 4, "quand": "déchargée", "picto": "alerte", "texte": "MÊME DÉCHARGÉE", "couleur": "rouge"},
-  {"type": "conseil", "phrase": 5, "quand": "appelle le quinze", "picto": "telephone", "texte": "APPELLE LE 15", "couleur": "menthe"}
- ]
+  {
+   "type": "chiffre",
+   "phrase": 3,
+   "quand": "moins de deux heures",
+   "valeur": "2 h",
+   "compteur": true,
+   "titre": "SANTÉ.FR",
+   "texte": "DÉLAI DE COMPLICATION",
+   "couleur": "rouge"
+  },
+  {
+   "type": "bulle",
+   "phrase": 4,
+   "quand": "déchargée",
+   "picto": "alerte",
+   "texte": "MÊME DÉCHARGÉE",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "appelle le quinze",
+   "picto": "telephone",
+   "texte": "APPELLE LE 15",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "LA PILE LA PLUS|*DANGEREUSE*",
+ "potentiel": 4,
+ "scene": "personne"
 }

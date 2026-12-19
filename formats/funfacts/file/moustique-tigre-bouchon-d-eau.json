@@ -18,16 +18,58 @@
  "hud": {
   "label": "PONTE",
   "etats": [
-   {"phrase": 0, "niveau": 4, "texte": "POSSIBLE", "couleur": "rouge"},
-   {"phrase": 4, "niveau": 1, "texte": "BLOQUÉE", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 4,
+    "texte": "POSSIBLE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 1,
+    "texte": "BLOQUÉE",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 3, "quand": "pluie", "fin": 3, "picto": "maison", "cote": "gauche"}
+  {
+   "phrase": 3,
+   "quand": "pluie",
+   "fin": 3,
+   "picto": "maison",
+   "cote": "gauche"
+  }
  ],
  "cartes": [
-  {"type": "etude", "phrase": 1, "titre": "ARS", "coin": "FR", "picto": "goutte", "texte": "PETITES QUANTITÉS", "tampon": "D'EAU"},
-  {"type": "chiffre", "phrase": 2, "quand": "deux", "valeur": "200", "compteur": true, "texte": "ŒUFS / 15 JOURS", "couleur": "rouge"},
-  {"type": "conseil", "phrase": 4, "quand": "vide", "picto": "calendrier", "texte": "VIDE 1 FOIS/SEMAINE", "couleur": "menthe"}
- ]
+  {
+   "type": "etude",
+   "phrase": 1,
+   "titre": "ARS",
+   "coin": "FR",
+   "picto": "goutte",
+   "texte": "PETITES QUANTITÉS",
+   "tampon": "D'EAU"
+  },
+  {
+   "type": "chiffre",
+   "phrase": 2,
+   "quand": "deux",
+   "valeur": "200",
+   "compteur": true,
+   "texte": "ŒUFS / 15 JOURS",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "quand": "vide",
+   "picto": "calendrier",
+   "texte": "VIDE 1 FOIS/SEMAINE",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "UN *BOUCHON D'EAU*|LUI SUFFIT",
+ "potentiel": 4,
+ "scene": "personne"
 }

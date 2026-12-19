@@ -18,16 +18,57 @@
  "hud": {
   "label": "ÉQUIPEMENT",
   "etats": [
-   {"phrase": 0, "niveau": 2, "texte": "INCERTAIN", "couleur": "rouge"},
-   {"phrase": 4, "niveau": 5, "texte": "CONFORME", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 2,
+    "texte": "INCERTAIN",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 5,
+    "texte": "CONFORME",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 1, "fin": 1, "picto": "calendrier", "cote": "droite"}
+  {
+   "phrase": 1,
+   "fin": 1,
+   "picto": "calendrier",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "chiffre", "phrase": 1, "quand": "trente-quatre", "valeur": "34", "compteur": true, "titre": "SERVICE PUBLIC", "texte": "DÉPARTEMENTS", "couleur": "rouge"},
-  {"type": "etude", "phrase": 2, "titre": "SERVICE PUBLIC", "coin": "FR", "picto": "document", "texte": "LOGO 3PMSF", "tampon": "SEUL ADMIS"},
-  {"type": "conseil", "phrase": 4, "picto": "loupe", "texte": "VÉRIFIE LE FLANC", "couleur": "menthe"}
- ]
+  {
+   "type": "chiffre",
+   "phrase": 1,
+   "quand": "trente-quatre",
+   "valeur": "34",
+   "compteur": true,
+   "titre": "SERVICE PUBLIC",
+   "texte": "DÉPARTEMENTS",
+   "couleur": "rouge"
+  },
+  {
+   "type": "etude",
+   "phrase": 2,
+   "titre": "SERVICE PUBLIC",
+   "coin": "FR",
+   "picto": "document",
+   "texte": "LOGO 3PMSF",
+   "tampon": "SEUL ADMIS"
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "picto": "loupe",
+   "texte": "VÉRIFIE LE FLANC",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "TES 4 SAISONS NE|*SUFFISENT PAS* ?",
+ "potentiel": 3,
+ "scene": "route"
 }

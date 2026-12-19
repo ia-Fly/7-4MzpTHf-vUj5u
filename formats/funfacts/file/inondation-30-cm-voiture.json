@@ -18,16 +18,55 @@
  "hud": {
   "label": "RISQUE",
   "etats": [
-   {"phrase": 0, "niveau": 5, "texte": "EMPORTÉE", "couleur": "rouge"},
-   {"phrase": 4, "niveau": 1, "texte": "À L'ABRI", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 5,
+    "texte": "EMPORTÉE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 1,
+    "texte": "À L'ABRI",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 0, "fin": 2, "picto": "goutte", "cote": "gauche"}
+  {
+   "phrase": 0,
+   "fin": 2,
+   "picto": "goutte",
+   "cote": "gauche"
+  }
  ],
  "cartes": [
-  {"type": "chiffre", "phrase": 1, "quand": "trente", "valeur": "30 cm", "compteur": true, "titre": "GÉORISQUES", "texte": "D'EAU SUFFISENT", "couleur": "rouge"},
-  {"type": "bulle", "phrase": 3, "picto": "voiture", "texte": "PAS DE VOITURE", "couleur": "rouge"},
-  {"type": "conseil", "phrase": 4, "picto": "maison", "texte": "RESTE À L'ABRI", "couleur": "menthe"}
- ]
+  {
+   "type": "chiffre",
+   "phrase": 1,
+   "quand": "trente",
+   "valeur": "30 cm",
+   "compteur": true,
+   "titre": "GÉORISQUES",
+   "texte": "D'EAU SUFFISENT",
+   "couleur": "rouge"
+  },
+  {
+   "type": "bulle",
+   "phrase": 3,
+   "picto": "voiture",
+   "texte": "PAS DE VOITURE",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "picto": "maison",
+   "texte": "RESTE À L'ABRI",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "*30 CM* D'EAU|T'EMPORTENT",
+ "potentiel": 5,
+ "scene": "route"
 }

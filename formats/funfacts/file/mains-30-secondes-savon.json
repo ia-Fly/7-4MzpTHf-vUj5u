@@ -18,16 +18,65 @@
  "hud": {
   "label": "PROPRETÉ",
   "etats": [
-   {"phrase": 0, "niveau": 1, "texte": "INSUFFISANT", "couleur": "rouge"},
-   {"phrase": 2, "niveau": 5, "texte": "PROPRE", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 1,
+    "texte": "INSUFFISANT",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 2,
+    "niveau": 5,
+    "texte": "PROPRE",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 6, "quand": "hydroalcoolique", "fin": 6, "picto": "flacon", "cote": "droite"}
+  {
+   "phrase": 6,
+   "quand": "hydroalcoolique",
+   "fin": 6,
+   "picto": "flacon",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "comparaison", "phrase": 0, "quand": "eau", "gauche": {"picto": "goutte", "label": "EAU SEULE", "couleur": "rouge"}, "droite": {"picto": "check", "label": "EAU + SAVON", "couleur": "menthe"}},
-  {"type": "chiffre", "phrase": 2, "quand": "trente", "valeur": "30 s", "compteur": true, "titre": "SANTÉ.FR", "texte": "AU SAVON", "couleur": "menthe"},
-  {"type": "conseil", "phrase": 3, "quand": "ongles", "picto": "check", "texte": "ONGLES + POIGNETS", "couleur": "menthe"}
- ]
+  {
+   "type": "comparaison",
+   "phrase": 0,
+   "quand": "eau",
+   "gauche": {
+    "picto": "goutte",
+    "label": "EAU SEULE",
+    "couleur": "rouge"
+   },
+   "droite": {
+    "picto": "check",
+    "label": "EAU + SAVON",
+    "couleur": "menthe"
+   }
+  },
+  {
+   "type": "chiffre",
+   "phrase": 2,
+   "quand": "trente",
+   "valeur": "30 s",
+   "compteur": true,
+   "titre": "SANTÉ.FR",
+   "texte": "AU SAVON",
+   "couleur": "menthe"
+  },
+  {
+   "type": "conseil",
+   "phrase": 3,
+   "quand": "ongles",
+   "picto": "check",
+   "texte": "ONGLES + POIGNETS",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "TES MAINS SONT|ENCORE *SALES*",
+ "potentiel": 3,
+ "scene": "personne"
 }

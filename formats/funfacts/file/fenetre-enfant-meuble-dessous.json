@@ -12,20 +12,63 @@
   "les risques de chutes par la fenêtre augmentent"
  ],
  "legende": "Chutes de fenêtre : dans plus de la moitié des cas, un meuble se trouvait sous l'ouverture 🪟\nChaque année, plusieurs dizaines d'enfants tombent d'une fenêtre ou d'un balcon (Santé publique France).\nÉloigne les meubles des fenêtres.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#parents #enfants #sécurité #maison #lesaviezvous",
- "hero": {"picto": "maison"},
+ "hero": {
+  "picto": "maison"
+ },
  "hud": {
   "label": "RISQUE",
   "etats": [
-   {"phrase": 0, "niveau": 4, "texte": "ÉLEVÉ", "couleur": "rouge"},
-   {"phrase": 5, "niveau": 1, "texte": "RÉDUIT", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 4,
+    "texte": "ÉLEVÉ",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 5,
+    "niveau": 1,
+    "texte": "RÉDUIT",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 4, "quand": "beaux jours", "fin": 4, "picto": "soleil", "cote": "droite"}
+  {
+   "phrase": 4,
+   "quand": "beaux jours",
+   "fin": 4,
+   "picto": "soleil",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "bulle", "phrase": 1, "quand": "dizaines", "picto": "groupe", "texte": "DES DIZAINES PAR AN", "couleur": "rouge"},
-  {"type": "etude", "phrase": 3, "titre": "SANTÉ PUBLIQUE FR", "coin": "FR", "picto": "document", "texte": "MEUBLE SOUS LA FENÊTRE", "tampon": "+ DE 1 CAS / 2"},
-  {"type": "conseil", "phrase": 5, "quand": "éloigne", "picto": "maison", "texte": "ÉLOIGNE LES MEUBLES", "couleur": "menthe"}
- ]
+  {
+   "type": "bulle",
+   "phrase": 1,
+   "quand": "dizaines",
+   "picto": "groupe",
+   "texte": "DES DIZAINES PAR AN",
+   "couleur": "rouge"
+  },
+  {
+   "type": "etude",
+   "phrase": 3,
+   "titre": "SANTÉ PUBLIQUE FR",
+   "coin": "FR",
+   "picto": "document",
+   "texte": "MEUBLE SOUS LA FENÊTRE",
+   "tampon": "+ DE 1 CAS / 2"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "éloigne",
+   "picto": "maison",
+   "texte": "ÉLOIGNE LES MEUBLES",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "LE MEUBLE|*DANGEREUX*",
+ "potentiel": 3,
+ "scene": "personne"
 }

@@ -18,16 +18,58 @@
  "hud": {
   "label": "ÉCRAN",
   "etats": [
-   {"phrase": 0, "niveau": 4, "texte": "TROP TÔT", "couleur": "rouge"},
-   {"phrase": 5, "niveau": 1, "texte": "JEU", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 4,
+    "texte": "TROP TÔT",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 5,
+    "niveau": 1,
+    "texte": "JEU",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 2, "quand": "smartphone", "fin": 2, "picto": "telephone", "cote": "gauche", "barre": true}
+  {
+   "phrase": 2,
+   "quand": "smartphone",
+   "fin": 2,
+   "picto": "telephone",
+   "cote": "gauche",
+   "barre": true
+  }
  ],
  "cartes": [
-  {"type": "etude", "phrase": 1, "titre": "SANTÉ.FR", "coin": "FR", "picto": "ecran", "texte": "PAS D'ÉCRAN", "tampon": "AVANT 3 ANS"},
-  {"type": "chiffre", "phrase": 4, "valeur": "1 h", "compteur": true, "texte": "MAX/JOUR DE 3 À 5 ANS", "couleur": "rouge"},
-  {"type": "conseil", "phrase": 5, "quand": "jeu", "picto": "groupe", "texte": "JOUE AVEC LUI", "couleur": "menthe"}
- ]
+  {
+   "type": "etude",
+   "phrase": 1,
+   "titre": "SANTÉ.FR",
+   "coin": "FR",
+   "picto": "ecran",
+   "texte": "PAS D'ÉCRAN",
+   "tampon": "AVANT 3 ANS"
+  },
+  {
+   "type": "chiffre",
+   "phrase": 4,
+   "valeur": "1 h",
+   "compteur": true,
+   "texte": "MAX/JOUR DE 3 À 5 ANS",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "jeu",
+   "picto": "groupe",
+   "texte": "JOUE AVEC LUI",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "*ZÉRO ÉCRAN*|AVANT 3 ANS",
+ "potentiel": 2,
+ "scene": "personne"
 }

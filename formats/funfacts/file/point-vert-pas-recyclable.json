@@ -16,11 +16,42 @@
   "picto": "loupe"
  },
  "accessoires": [
-  {"phrase": 2, "quand": "cotisation", "fin": 2, "picto": "euro", "cote": "droite"}
+  {
+   "phrase": 2,
+   "quand": "cotisation",
+   "fin": 2,
+   "picto": "euro",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "bulle", "phrase": 1, "quand": "idée", "picto": "alerte", "texte": "IDÉE REÇUE", "couleur": "rouge"},
-  {"type": "etude", "phrase": 2, "titre": "INC", "coin": "FR", "picto": "document", "texte": "POINT VERT", "tampon": "≠ RECYCLABLE"},
-  {"type": "conseil", "phrase": 4, "quand": "Triman", "picto": "check", "texte": "CHERCHE LE TRIMAN", "couleur": "menthe"}
- ]
+  {
+   "type": "bulle",
+   "phrase": 1,
+   "quand": "idée",
+   "picto": "alerte",
+   "texte": "IDÉE REÇUE",
+   "couleur": "rouge"
+  },
+  {
+   "type": "etude",
+   "phrase": 2,
+   "titre": "INC",
+   "coin": "FR",
+   "picto": "document",
+   "texte": "POINT VERT",
+   "tampon": "≠ RECYCLABLE"
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "quand": "Triman",
+   "picto": "check",
+   "texte": "CHERCHE LE TRIMAN",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "CE LOGO NE DIT PAS|« *RECYCLABLE* »",
+ "potentiel": 5,
+ "scene": "personne"
 }

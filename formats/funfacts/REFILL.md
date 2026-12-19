@@ -19,17 +19,32 @@ pas de git, pas de publication, aucun fichier hors de `formats/funfacts/file/bro
 Fichier `formats/funfacts/file/brouillons/<id>.json`, `id` en minuscules-avec-tirets (3–60 caractères), identique au nom du fichier.
 
 Champs : `id`, `categorie`, `theme` (1–2 mots en MAJUSCULES, affiché en haut), `titre`, `script`, `source_nom`,
-`source_url`, `preuves`, `legende`, `hero`, `hud` (facultatif), `accessoires` (liste, peut être vide), `cartes`,
+`source_url`, `preuves`, `legende`, `accroche`, `potentiel`, `scene` (facultatif), `hero`, `hud` (facultatif), `accessoires` (liste, peut être vide), `cartes`,
 `eclate` (seulement si l'objet existe dans `formats/funfacts/engine/eclates/`).
 
 - **categorie** : `voiture`, `quotidien`, `famille`, `metiers`, `objet` ou `probleme`. Répartis à parts égales sur le lot.
-- **script** : français parlé, tutoiement, 70–100 mots (≈ 30 s). Structure qui marche :
+- **script** : français parlé, tutoiement, **55–75 mots** (≈ 20–25 s ; au-delà, les gens partent). Structure qui marche :
   accroche choc (phrase 0) → révélation → preuve chiffrée avec la source citée → détail concret → le bon réflexe →
   `Abonne-toi pour plus de tips.` (mot pour mot) → relance `Et la prochaine fois que …, souviens-toi :`
   qui doit **reboucler grammaticalement sur la phrase 0** (la vidéo tourne en boucle).
   Mots en rouge : `*mot*` (danger, erreur, chiffre choc). Mots en vert : `_mot_` (le bon geste). Peu, mais bien choisis.
   Nombres **en lettres** dans le script (la voix les lit mieux) ; ils s'affichent en chiffres tout seuls.
   Attention : chaque « . », « ? » ou « ! » termine une phrase. Les index de phrase (0, 1, 2…) en dépendent.
+- **1re phrase (la plus importante de toute la vidéo)** : la moitié des gens partent avant 3 s. 12 mots maximum, elle parle de
+  **« toi »** et d'un geste ou d'un objet que la personne a tous les jours, avec une contradiction ou une conséquence surprenante.
+  Bon : « Te rincer la bouche après le brossage, c'est une erreur. » « Plus il y a de témoins, moins chacun réagit. »
+  Mauvais (71 % de départs) : « Presque un adulte sur trois ne bouge pas assez » : une statistique ou un conseil de santé que tout le monde connaît.
+  **Interdit en 1re phrase** (Reels à 54–72 % de départs, tous sous 200 vues) : la consigne qui donne déjà la réponse
+  (« …, c'est interdit », « …, c'est non »), la statistique mondiale (« un adulte sur trois… »), l'ordre (« regarde le centre »).
+  **À viser** (27–41 % de départs) : un mécanisme caché de ton cerveau, de ton argent, de ton couple, de ton corps ou d'un objet,
+  avec la réponse gardée pour la phrase 1 ou 2. Ex. « Les billets que tu as déjà retirés, ton cerveau les croit dépensés. »
+  Au moins la moitié du lot sur psychologie, argent, couple, sommeil ou objet à secret ; une règle de sécurité seulement si elle surprend.
+- **accroche** : titre géant affiché dès la première image, lu sans le son. 1 ou 2 lignes séparées par `|`, 22 caractères max par
+  ligne (viser 10–16), un mot fort entre `*…*`. Il donne envie de savoir la suite sans répéter mot à mot la voix, et **reste vrai**
+  au regard de la source (pas d'exagération). Ex. `TON CONGÉLO|CONSOMME *+30 %*`.
+- **potentiel** : note honnête de 1 à 5 (« est-ce que je l'enverrais à un ami ? »). 5 = surprenant ET concerne tout le monde ;
+  1 = consigne connue ou métier lointain. **N'écris pas de sujet à 1 ou 2** : cherche-en un autre. Les meilleurs passent en premier.
+- **scene** : décor animé : `personne` (défaut, tient l'objet `hero`), `couple`, `groupe`, `route`.
 - **source** : une page **officielle ou très fiable** (organisme public, ministère, Santé publique France, ameli, INRS,
   ANSES, ADEME, Sécurité routière, service-public, OMS, NHS, CDC, fabricant pour ses propres produits, grand média
   de vérification). **Pas de blog, forum, réseau social ni site d'assurance-marketing si un organisme officiel existe.**

@@ -12,21 +12,77 @@
   "a smile or wink"
  ],
  "legende": "Le secret des couples qui durent : répondre aux petits appels de l'autre 💬\nAprès 6 ans, les couples encore mariés y répondaient 86 % du temps, contre 33 % pour ceux qui ont divorcé (Gottman).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#couple #amour #relation #psychologie #lesaviezvous",
- "hero": {"picto": "couple"},
+ "hero": {
+  "picto": "couple"
+ },
  "hud": {
   "label": "LIEN",
   "etats": [
-   {"phrase": 0, "niveau": 3, "texte": "FRAGILE", "couleur": "blanc"},
-   {"phrase": 3, "quand": "divorcé", "niveau": 1, "texte": "RUPTURE", "couleur": "rouge"},
-   {"phrase": 5, "niveau": 5, "texte": "SOLIDE", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 3,
+    "texte": "FRAGILE",
+    "couleur": "blanc"
+   },
+   {
+    "phrase": 3,
+    "quand": "divorcé",
+    "niveau": 1,
+    "texte": "RUPTURE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 5,
+    "niveau": 5,
+    "texte": "SOLIDE",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 1, "quand": "sourire", "fin": 1, "picto": "bulle", "cote": "droite"}
+  {
+   "phrase": 1,
+   "quand": "sourire",
+   "fin": 1,
+   "picto": "bulle",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "comparaison", "phrase": 3, "quand": "divorcé", "gauche": {"picto": "coeur", "label": "MARIÉS : 86 %", "couleur": "menthe"}, "droite": {"picto": "coeur_brise", "label": "DIVORCÉS : 33 %", "couleur": "rouge"}},
-  {"type": "etude", "phrase": 2, "titre": "GOTTMAN", "coin": "6 ANS", "picto": "document", "texte": "RÉPONSE AUX APPELS", "tampon": "86 %"},
-  {"type": "conseil", "phrase": 5, "quand": "lève les yeux", "picto": "oeil", "texte": "LÈVE LES YEUX", "couleur": "menthe"}
- ]
+  {
+   "type": "comparaison",
+   "phrase": 3,
+   "quand": "divorcé",
+   "gauche": {
+    "picto": "coeur",
+    "label": "MARIÉS : 86 %",
+    "couleur": "menthe"
+   },
+   "droite": {
+    "picto": "coeur_brise",
+    "label": "DIVORCÉS : 33 %",
+    "couleur": "rouge"
+   }
+  },
+  {
+   "type": "etude",
+   "phrase": 2,
+   "titre": "GOTTMAN",
+   "coin": "6 ANS",
+   "picto": "document",
+   "texte": "RÉPONSE AUX APPELS",
+   "tampon": "86 %"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "lève les yeux",
+   "picto": "oeil",
+   "texte": "LÈVE LES YEUX",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "LES COUPLES QUI|_DURENT_ FONT ÇA",
+ "potentiel": 5,
+ "scene": "couple"
 }

@@ -8,7 +8,7 @@
                                         archive le scénario dans file/publies/, met à jour state.json, commit + push.
   python3 tools/auto_run.py status      file, prêtes, publiées aujourd'hui, plafond.
 
-Plafond par jour : state.json > funfacts_auto.par_jour (5 au départ). Pause : créer le fichier ~/studio-local/PAUSE.
+Plafond par jour : state.json > funfacts_auto.par_jour (plafond de sécurité ; la cadence vient du timer funfacts-publish). Pause : créer le fichier ~/studio-local/PAUSE.
 Journal : ~/studio-local/logs/auto_run.log
 """
 import datetime as dt, fcntl, json, os, re, shutil, subprocess, sys, time
@@ -100,9 +100,9 @@ def next_item(S):
     last = last[-1] if last else None
     order = CATS[CATS.index(last) + 1:] + CATS[:CATS.index(last) + 1] if last in CATS else CATS
     for c in order:                                    # rotation des catégories
-        for p in items:
-            if json.load(open(p)).get("categorie") == c:
-                return p
+        meme = [p for p in items if json.load(open(p)).get("categorie") == c]
+        if meme:                                       # le sujet au plus fort potentiel d'abord
+            return max(meme, key=lambda p: json.load(open(p)).get("potentiel", 0))
     return items[0]
 
 
@@ -142,6 +142,8 @@ def prepare():
                                        "from script_utils import clean;print(clean(json.load(open(sys.argv[1]))['script']))", str(d / "episode.json")]).stdout.strip()
             sh([PY, "tools/check_video.py", str(b / "final.mp4"), str(b / "planche.jpg")], timeout=600)
             sh([PY, "tools/loop_check.py", str(b / "final.mp4")], timeout=600)
+            r = sh([PY, "tools/accroche_check.py", str(b / "final.mp4"), str(b / "voix_seule.wav")], timeout=600)
+            log("  " + r.stdout.strip())
             r = sh([PY, "tools/asr_check.py", str(b / "voix_seule.wav"), txt, "--lang", "fr"], check=False, timeout=1800)
             (b / "asr_voix.txt").write_text(r.stdout)
             m = re.search(r"score ([\d.]+)", r.stdout)
@@ -182,9 +184,13 @@ def publish():
         sys.exit(1)
     cap = f"{leg}\n\nSource : {src}"
     capf = d / "build/legende.txt"; capf.write_text(cap)
-    r = sh([sys.executable, "tools/ig_publish.py", "post", str(d / "build/final.mp4"), "--caption-file", str(capf),
-            "--thumb-ms", "500"], check=False, timeout=1800)
-    log("publish :", r.stdout.strip().replace("\n", " | "), r.stderr.strip()[-300:])
+    for essai in range(3):
+        r = sh([sys.executable, "tools/ig_publish.py", "post", str(d / "build/final.mp4"), "--caption-file", str(capf),
+                "--thumb-ms", "0"], check=False, timeout=600)
+        log("publish :", r.stdout.strip().replace("\n", " | "), r.stderr.strip()[-300:])
+        # nouvel essai seulement si l'échec a eu lieu AVANT la mise en ligne (sinon risque de doublon)
+        if r.returncode == 0 or "traitement Meta : OK" in r.stdout or essai == 2: break
+        time.sleep(90)
     m = re.search(r"publié : (\S+) \| media id (\d+)", r.stdout)
     if not m:
         with glock():

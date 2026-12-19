@@ -18,16 +18,57 @@
  "hud": {
   "label": "VISIBILITÉ",
   "etats": [
-   {"phrase": 0, "niveau": 1, "texte": "INVISIBLE", "couleur": "rouge"},
-   {"phrase": 5, "niveau": 5, "texte": "SIGNALÉ", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 1,
+    "texte": "INVISIBLE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 5,
+    "niveau": 5,
+    "texte": "SIGNALÉ",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 2, "quand": "détresse", "fin": 3, "picto": "alerte", "cote": "droite"}
+  {
+   "phrase": 2,
+   "quand": "détresse",
+   "fin": 3,
+   "picto": "alerte",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "etude", "phrase": 2, "titre": "SERVICE-PUBLIC.FR", "coin": "FR", "picto": "document", "texte": "TRIANGLE À 30 M", "tampon": "OBLIGATOIRE"},
-  {"type": "chiffre", "phrase": 4, "valeur": "135 €", "compteur": true, "texte": "SANS GILET", "couleur": "rouge"},
-  {"type": "conseil", "phrase": 5, "quand": "gilet", "picto": "check", "texte": "GILET PUIS TRIANGLE", "couleur": "menthe"}
- ]
+  {
+   "type": "etude",
+   "phrase": 2,
+   "titre": "SERVICE-PUBLIC.FR",
+   "coin": "FR",
+   "picto": "document",
+   "texte": "TRIANGLE À 30 M",
+   "tampon": "OBLIGATOIRE"
+  },
+  {
+   "type": "chiffre",
+   "phrase": 4,
+   "valeur": "135 €",
+   "compteur": true,
+   "texte": "SANS GILET",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "gilet",
+   "picto": "check",
+   "texte": "GILET PUIS TRIANGLE",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "TON TRIANGLE EST|*TROP PRÈS*",
+ "potentiel": 3,
+ "scene": "route"
 }

@@ -18,16 +18,56 @@
  "hud": {
   "label": "RISQUE",
   "etats": [
-   {"phrase": 0, "niveau": 4, "texte": "TIQUE", "couleur": "rouge"},
-   {"phrase": 4, "niveau": 1, "texte": "RETIRÉE", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 4,
+    "texte": "TIQUE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 1,
+    "texte": "RETIRÉE",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 0, "quand": "heure", "fin": 1, "picto": "horloge", "cote": "gauche"}
+  {
+   "phrase": 0,
+   "quand": "heure",
+   "fin": 1,
+   "picto": "horloge",
+   "cote": "gauche"
+  }
  ],
  "cartes": [
-  {"type": "chiffre", "phrase": 1, "quand": "vingt", "valeur": "24 h", "compteur": true, "titre": "ASSURANCE MALADIE", "texte": "POUR LA RETIRER", "couleur": "rouge"},
-  {"type": "conseil", "phrase": 3, "picto": "check", "texte": "TIRE-TIQUE", "couleur": "menthe"},
-  {"type": "bulle", "phrase": 5, "picto": "calendrier", "texte": "SURVEILLE 1 MOIS", "couleur": "blanc"}
- ]
+  {
+   "type": "chiffre",
+   "phrase": 1,
+   "quand": "vingt",
+   "valeur": "24 h",
+   "compteur": true,
+   "titre": "ASSURANCE MALADIE",
+   "texte": "POUR LA RETIRER",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 3,
+   "picto": "check",
+   "texte": "TIRE-TIQUE",
+   "couleur": "menthe"
+  },
+  {
+   "type": "bulle",
+   "phrase": 5,
+   "picto": "calendrier",
+   "texte": "SURVEILLE 1 MOIS",
+   "couleur": "blanc"
+  }
+ ],
+ "accroche": "UNE TIQUE ?|*CHAQUE HEURE* COMPTE",
+ "potentiel": 4,
+ "scene": "personne"
 }

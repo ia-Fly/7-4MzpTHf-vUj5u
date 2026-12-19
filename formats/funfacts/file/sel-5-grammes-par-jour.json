@@ -12,21 +12,78 @@
   "un peu moins d'une cuillère à café"
  ],
  "legende": "Maximum recommandé par l'OMS : moins de 5 g de sel par jour, soit un peu moins d'une cuillère à café 🧂\nEn moyenne, les adultes dans le monde en consomment 11 g.\nLe sel se cache surtout dans les aliments transformés.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#santé #alimentation #sel #nutrition #lesaviezvous",
- "hero": {"picto": "assiette"},
+ "hero": {
+  "picto": "assiette"
+ },
  "hud": {
   "label": "SEL",
   "etats": [
-   {"phrase": 0, "niveau": 3, "texte": "LIMITE", "couleur": "blanc"},
-   {"phrase": 2, "quand": "onze", "niveau": 5, "texte": "×2", "couleur": "rouge"},
-   {"phrase": 5, "niveau": 2, "texte": "MAÎTRISÉ", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 3,
+    "texte": "LIMITE",
+    "couleur": "blanc"
+   },
+   {
+    "phrase": 2,
+    "quand": "onze",
+    "niveau": 5,
+    "texte": "×2",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 5,
+    "niveau": 2,
+    "texte": "MAÎTRISÉ",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 4, "quand": "transformés", "fin": 4, "picto": "alerte", "cote": "droite"}
+  {
+   "phrase": 4,
+   "quand": "transformés",
+   "fin": 4,
+   "picto": "alerte",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "chiffre", "phrase": 1, "quand": "cinq grammes", "valeur": "5 g", "compteur": true, "titre": "OMS", "texte": "MAXIMUM PAR JOUR", "couleur": "menthe"},
-  {"type": "comparaison", "phrase": 2, "quand": "onze", "gauche": {"picto": "check", "label": "OMS : 5 G", "couleur": "menthe"}, "droite": {"picto": "assiette", "label": "RÉEL : 11 G", "couleur": "rouge"}},
-  {"type": "conseil", "phrase": 5, "quand": "goûte", "picto": "loupe", "texte": "GOÛTE AVANT DE SALER", "couleur": "menthe"}
- ]
+  {
+   "type": "chiffre",
+   "phrase": 1,
+   "quand": "cinq grammes",
+   "valeur": "5 g",
+   "compteur": true,
+   "titre": "OMS",
+   "texte": "MAXIMUM PAR JOUR",
+   "couleur": "menthe"
+  },
+  {
+   "type": "comparaison",
+   "phrase": 2,
+   "quand": "onze",
+   "gauche": {
+    "picto": "check",
+    "label": "OMS : 5 G",
+    "couleur": "menthe"
+   },
+   "droite": {
+    "picto": "assiette",
+    "label": "RÉEL : 11 G",
+    "couleur": "rouge"
+   }
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "goûte",
+   "picto": "loupe",
+   "texte": "GOÛTE AVANT DE SALER",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "ON MANGE *2 FOIS*|TROP DE SEL",
+ "potentiel": 3,
+ "scene": "personne"
 }

@@ -74,5 +74,8 @@
    "texte": "DÉTECTEUR DE CO",
    "couleur": "menthe"
   }
- ]
+ ],
+ "accroche": "CE GAZ N'A|*AUCUNE ODEUR*",
+ "potentiel": 4,
+ "scene": "personne"
 }

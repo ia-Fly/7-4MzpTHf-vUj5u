@@ -18,16 +18,57 @@
  "hud": {
   "label": "DANGER",
   "etats": [
-   {"phrase": 0, "niveau": 3, "texte": "IGNORÉ", "couleur": "rouge"},
-   {"phrase": 4, "niveau": 1, "texte": "COMPRIS", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 3,
+    "texte": "IGNORÉ",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 1,
+    "texte": "COMPRIS",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 2, "fin": 3, "picto": "alerte", "cote": "droite", "couleur": "rouge"}
+  {
+   "phrase": 2,
+   "fin": 3,
+   "picto": "alerte",
+   "cote": "droite",
+   "couleur": "rouge"
+  }
  ],
  "cartes": [
-  {"type": "chiffre", "phrase": 1, "quand": "neuf", "valeur": "9", "compteur": true, "titre": "SANTÉ.FR", "texte": "PICTOS DE DANGER", "couleur": "rouge"},
-  {"type": "bulle", "phrase": 3, "quand": "cancer", "picto": "alerte", "texte": "CANCER, FERTILITÉ", "couleur": "rouge"},
-  {"type": "conseil", "phrase": 4, "picto": "loupe", "texte": "LIS L'ÉTIQUETTE", "couleur": "menthe"}
- ]
+  {
+   "type": "chiffre",
+   "phrase": 1,
+   "quand": "neuf",
+   "valeur": "9",
+   "compteur": true,
+   "titre": "SANTÉ.FR",
+   "texte": "PICTOS DE DANGER",
+   "couleur": "rouge"
+  },
+  {
+   "type": "bulle",
+   "phrase": 3,
+   "quand": "cancer",
+   "picto": "alerte",
+   "texte": "CANCER, FERTILITÉ",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "picto": "loupe",
+   "texte": "LIS L'ÉTIQUETTE",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "CE LOSANGE|T'*AVERTIT*",
+ "potentiel": 3,
+ "scene": "personne"
 }

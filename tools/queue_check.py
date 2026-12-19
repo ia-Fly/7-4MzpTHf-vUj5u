@@ -5,7 +5,7 @@
   python3 tools/queue_check.py F.json [...]    ces fichiers
   options : --offline (ne télécharge pas les sources)  --count (affiche seulement la taille de la file)
 
-Contrôles : champs obligatoires, catégorie connue, longueur (70–100 mots ≈ 26–36 s), phrase d'abonnement, relance finale
+Contrôles : champs obligatoires, catégorie connue, longueur (50–100 mots ; viser 55–75), accroche et potentiel, phrase d'abonnement, relance finale
 « souviens-toi : », pictos et objets éclatés existants, repères (phrase / quand) présents dans le script, doublons
 (id, titre, titres ou scripts trop proches, même source + même preuve) avec tout ce qui a déjà existé, et SOURCE : la page répond et contient chaque mot-preuve (`preuves`).
 Code retour 0 si tout est bon, 1 sinon. Les pages téléchargées sont gardées en cache (~/studio-local/cache/sources).
@@ -84,7 +84,7 @@ def same_subject(a, b):
 
 def check(path, ep, seen, offline=False):
     E = []
-    for k in ("id", "categorie", "theme", "titre", "script", "source_nom", "source_url", "legende", "hero", "preuves"):
+    for k in ("id", "categorie", "theme", "titre", "script", "source_nom", "source_url", "legende", "hero", "preuves", "accroche", "potentiel"):
         if not ep.get(k):
             E.append(f"champ manquant : {k}")
     if E:
@@ -95,8 +95,20 @@ def check(path, ep, seen, offline=False):
         E.append("id invalide ou différent du nom de fichier")
     ph = phrases_of(ep["script"])
     nw = len(re.sub(r"[*_]", "", ep["script"]).split())
-    if not 70 <= nw <= 100:
-        E.append(f"longueur {nw} mots (attendu 70–100)")
+    if not 50 <= nw <= 100:
+        E.append(f"longueur {nw} mots (attendu 50–100)")
+    acr = [re.sub(r"[*_]", "", l).strip() for l in str(ep["accroche"]).split("|")]
+    if not 1 <= len(acr) <= 2 or any(not 3 <= len(l) <= 22 for l in acr):
+        E.append("accroche : 1 ou 2 lignes séparées par « | », 22 caractères maximum par ligne")
+    if not re.search(r"\*[^*]+\*|_[^_]+_", str(ep["accroche"])):
+        E.append("accroche : un mot fort entre *…* (rouge) ou _…_ (menthe)")
+    if ep["potentiel"] not in (1, 2, 3, 4, 5):
+        E.append("potentiel : note entière de 1 à 5")
+    if ep.get("scene") not in (None, "personne", "couple", "groupe", "route"):
+        E.append(f"scène inconnue : {ep.get('scene')}")
+    p0 = len(re.sub(r"[*_]", "", ph[0]).split()) if ph else 99
+    if p0 > 20:
+        E.append(f"1re phrase trop longue ({p0} mots, 20 maximum ; viser 12)")
     if ep["script"].count("*") % 2 or ep["script"].count("_") % 2:
         E.append("balisage * ou _ non fermé")
     if not any("abonne-toi pour plus de tips" in p.lower() for p in ph):

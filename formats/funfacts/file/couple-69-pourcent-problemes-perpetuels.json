@@ -12,13 +12,43 @@
   "fundamental differences in your personalities"
  ],
  "legende": "69 % des conflits de couple portent sur des problèmes perpétuels 💬\nSelon l'Institut Gottman, tous les couples en ont : l'important, c'est d'en parler avec humour et affection, pas de les « régler ».\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#couple #relation #amour #psychologie #lesaviezvous",
- "hero": {"picto": "couple"},
+ "hero": {
+  "picto": "couple"
+ },
  "accessoires": [
-  {"phrase": 0, "quand": "dispute", "fin": 1, "picto": "coeur_brise", "cote": "droite"}
+  {
+   "phrase": 0,
+   "quand": "dispute",
+   "fin": 1,
+   "picto": "coeur_brise",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "jauge", "phrase": 2, "quand": "soixante-neuf", "valeur": "69 %", "texte": "CONFLITS PERPÉTUELS"},
-  {"type": "bulle", "phrase": 4, "picto": "couple", "texte": "TOUS LES COUPLES", "couleur": "blanc"},
-  {"type": "conseil", "phrase": 5, "quand": "parler", "picto": "bulle", "texte": "EN PARLER, PAS RÉGLER", "couleur": "menthe"}
- ]
+  {
+   "type": "jauge",
+   "phrase": 2,
+   "quand": "soixante-neuf",
+   "valeur": "69 %",
+   "texte": "CONFLITS PERPÉTUELS"
+  },
+  {
+   "type": "bulle",
+   "phrase": 4,
+   "picto": "couple",
+   "texte": "TOUS LES COUPLES",
+   "couleur": "blanc"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "parler",
+   "picto": "bulle",
+   "texte": "EN PARLER, PAS RÉGLER",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "*69 %* DES DISPUTES|SANS SOLUTION",
+ "potentiel": 5,
+ "scene": "couple"
 }

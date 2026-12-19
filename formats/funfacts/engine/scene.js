@@ -32,8 +32,8 @@ function cardHTML(c, k) {
     case 'etude':
       return `<div class="box"><div class="hd"><span><b>${esc(c.titre || '')}</b></span><span>${esc(c.coin || '')}</span></div>
         <svg viewBox="0 0 900 480" style="display:block;width:100%;height:480px"><g transform="translate(450 235) scale(2.1)" style="color:#E8E5DB">${PIC[c.picto || 'document']}</g>
-        ${c.tampon ? `<g id="stamp${k}"><g transform="translate(560 360) rotate(-12)"><rect x="-120" y="-38" width="240" height="76" fill="none" stroke="#FF4B2B" stroke-width="6"/>
-        <text y="16" text-anchor="middle" font-family="JB Mono" font-weight="700" font-size="36" letter-spacing="4" fill="#FF4B2B">${esc(c.tampon)}</text></g></g>` : ''}</svg>
+        ${c.tampon ? `<g id="stamp${k}"><g transform="translate(560 360) rotate(-12)"><rect x="-120" y="-38" width="240" height="76" fill="#0E0F13" fill-opacity="0.92" stroke="#FF4B2B" stroke-width="6"/>
+        <text y="16" text-anchor="middle" font-family="JB Mono" font-weight="700" font-size="${Math.min(36, (216 / String(c.tampon).length - 4) / 0.6).toFixed(1)}" letter-spacing="4" fill="#FF4B2B">${esc(c.tampon)}</text></g></g>` : ''}</svg>
         <div class="ft">${esc(c.texte || '')}</div></div>`;
     case 'chiffre':
       return `<div class="box"><div class="hd"><span><b>${esc(c.titre || 'LE CHIFFRE')}</b></span><span>${esc(c.coin || '')}</span></div>
@@ -52,9 +52,9 @@ function cardHTML(c, k) {
     case 'conseil':
       return `<div class="chip" style="color:${C}"><div class="in">${pic(c.picto || 'check', 'vide')}<span>${esc(c.texte || '')}</span></div></div>`;
     case 'abonnement':
-      return `<div class="box" id="sub" style="position:relative;left:0;right:0;top:0;margin:90px 60px 0">
+      return `<div class="box" id="sub" >
         <div class="av" style="color:#E8E5DB">${pic(c.picto, 'vide')}</div>
-        <div class="nm">@situation.douteuse</div><div class="ds">1 TIP UTILE · TOUS LES 2 JOURS</div>
+        <div class="tx"><div class="nm">@situation.douteuse</div><div class="ds">DES FAITS VÉRIFIÉS, CHAQUE JOUR</div></div>
         <div id="btn">S'ABONNER</div></div>`;
   }
   return '';
@@ -74,6 +74,7 @@ function build() {
   $('acc').innerHTML = TL.acc.map((a, k) => `<g id="acc${k}" opacity="0"><g style="color:${col(a.couleur)}">${PIC[a.picto]}</g>
      <g id="accx${k}" opacity="0"><path d="M-80 -80 L80 80 M80 -80 L-80 80" stroke="#FF4B2B" stroke-width="16" stroke-linecap="round"/></g></g>`).join('');
   if (TL.eclate) buildEclate();
+  if (TL.accroche) $('acr').innerHTML = TL.accroche.map(l => `<div class="l"><span>${l.map(w => w.c ? `<b class="${w.c}">${esc(w.t)}</b>` : esc(w.t)).join(' ')}</span></div>`).join('');
   $('cards').innerHTML = TL.cards.map((c, k) => `<div class="card" id="card${k}">${cardHTML(c, k)}</div>`).join('');
 }
 
@@ -169,10 +170,12 @@ function hudAt(t) {
 function countTo(txt, k) {
   const m = /^(\d+):(\d\d)$/.exec(txt);
   if (m) { const tot = +m[1] * 60 + +m[2], s = Math.round(tot * k); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
-  const n = /^([^\d]*)([\d\s.,]+)(.*)$/.exec(txt);
+  const n = /^([^\d]*)(\d[\d\s.,]*\d|\d)(.*)$/.exec(txt);
   if (n) {
     const raw = n[2].replace(/\s/g, ''), dec = raw.includes(',') ? raw.split(',')[1].length : 0;
-    const v = parseFloat(raw.replace(',', '.')) * k;
+    const fin = parseFloat(raw.replace(',', '.'));
+    if (fin < 20 || k >= 1) return txt;                       // petit nombre : jamais une valeur fausse à l'écran (« 0 ans »)
+    const v = fin * lerp(0.6, 1, k);
     return n[1] + v.toFixed(dec).replace('.', ',') + n[3];
   }
   return txt;
@@ -196,11 +199,22 @@ function render(t) {
   const gcol = H ? col(H.couleur) : COL.menthe;
   const glow = 0.22 * (0.85 + 0.15 * Math.sin(t * 2 * Math.PI * 18 / TL.dur));
   $('heroGlow').setAttribute('transform', `translate(0 ${by.toFixed(2)})`);
+  const choc = TL.choc ?? 1e9, dk = t - choc;
+  if (TL.scene && !TL.eclate) {                              // décor animé + personnage ; l'objet suit la scène
+    const S = scene(t, { type: TL.scene, choc, fin0: TL.fin0, etat: H && H.couleur });
+    $('fond').innerHTML = S.fond; $('avant').innerHTML = S.avant;
+    const q = S.objet, z = q.s / 2.5 * (dk >= 0 && dk < 0.6 ? 1 + 0.28 * Math.exp(-dk * 7) : 1);
+    const tr = `translate(${q.x.toFixed(2)} ${q.y.toFixed(2)}) rotate(${q.r.toFixed(2)}) scale(${z.toFixed(4)}) translate(-540 -880)`;
+    $('hero').setAttribute('transform', tr); $('heroGlow').setAttribute('transform', tr);
+    let r = '';
+    if (dk >= 0 && dk < 0.8) for (let i = 0; i < 2; i++) { const u = clamp((dk - i * 0.14) / 0.6); if (u > 0 && u < 1) r += `<circle cx="${q.x.toFixed(1)}" cy="${q.y.toFixed(1)}" r="${(140 + 330 * eOut(u)).toFixed(1)}" fill="none" stroke="#FF4B2B" stroke-width="${(16 * (1 - u)).toFixed(1)}"/>`; }
+    $('choc').innerHTML = r;
+  }
   if (TL.eclate) renderEclate(t, by);
   $('heroGlow').style.color = gcol; $('heroGlow').setAttribute('opacity', glow.toFixed(3));
   // accessoires
   TL.acc.forEach((a, k) => {
-    const o = win(t, a.a, a.b, 0.25, 0.35), x = a.cote === 'gauche' ? 250 : 830, y = 640 + Math.sin(t * 3 + k) * 6;
+    const o = win(t, a.a, a.b, 0.25, 0.35), x = a.cote === 'gauche' ? (TL.scene ? 500 : 250) : 870, y = 640 + Math.sin(t * 3 + k) * 6;
     const g = $('acc' + k); g.setAttribute('opacity', o.toFixed(3));
     g.setAttribute('transform', `translate(${x} ${y.toFixed(1)}) rotate(${a.cote === 'gauche' ? 8 : -8}) scale(${(1.25 * pop(t, a.a)).toFixed(3)})`);
     const xo = a.barre_t ? eOut(seg(t, a.barre_t, a.barre_t + 0.15)) : 0;
@@ -227,9 +241,9 @@ function render(t) {
       sg.setAttribute('opacity', k2.toFixed(2));
       sg.setAttribute('transform', `translate(560 360) scale(${(1.5 - 0.5 * k2).toFixed(3)}) translate(-560 -360)`);
     }
-    if (c.type === 'chiffre' && c.compteur) $('val' + k).textContent = countTo(c.valeur, eIO(seg(t, c.a + 0.2, c.a + 1.4)));
+    if (c.type === 'chiffre' && c.compteur) $('val' + k).textContent = countTo(c.valeur, eOut(seg(t, c.a, c.a + 0.55)));
     if (c.type === 'jauge') {
-      const kk = eIO(seg(t, c.a + 0.2, c.a + 1.4));
+      const kk = eOut(seg(t, c.a, c.a + 0.7));
       $('bar' + k).style.width = (parseFloat(String(c.valeur).replace(',', '.')) * kk).toFixed(1) + '%';
       $('val' + k).textContent = countTo(c.valeur, kk);
     }
@@ -248,7 +262,7 @@ function render(t) {
   const cuO = win(t, sub.a + 0.2, sub.b - 0.05, 0.15, 0.25), ck = eOut(seg(t, sub.a + 0.2, sub.clic - 0.05));
   const tap = t >= sub.clic - 0.05 && t < sub.clic + 0.15 ? 10 : 0;
   $('cursor').style.opacity = cuO.toFixed(3);
-  $('cursor').style.transform = `translate(${lerp(980, 560, ck).toFixed(1)}px, ${(lerp(1300, 905, ck) + tap).toFixed(1)}px) scale(${tap ? 0.94 : 1})`;
+  $('cursor').style.transform = `translate(${lerp(1000, 840, ck).toFixed(1)}px, ${(lerp(1000, 490, ck) + tap).toFixed(1)}px) scale(${tap ? 0.94 : 1})`;
   // HUD
   if (H) {
     const gv = H.niveau;
@@ -258,6 +272,13 @@ function render(t) {
       el.style.opacity = gv <= 1 && i <= gv ? (0.55 + 0.45 * Math.abs(Math.sin(t * 6))).toFixed(2) : 1;
     }
     $('state').textContent = H.texte; $('state').style.color = col(H.couleur);
+  }
+  // titre d'accroche : lisible en entier dès l'image 0 (la moitié des gens partent avant 3 s)
+  if (TL.accroche) {
+    const el = $('acr'), o = t < 0.02 ? 1 : 1 - seg(t, TL.acr_b - 0.15, TL.acr_b);
+    if (!el.dataset.ok) { el.querySelectorAll('.l span').forEach(s => { s.style.fontSize = Math.min(150, 150 * 960 / Math.max(1, s.offsetWidth)).toFixed(1) + 'px'; }); el.dataset.ok = 1; }
+    el.style.opacity = o.toFixed(3);
+    el.style.transform = `scale(${(1 + (dk >= 0 && dk < 0.6 ? 0.07 * Math.exp(-dk * 7) : 0)).toFixed(4)})`;
   }
   // sous-titres
   let ci = 0; for (let i = 0; i < TL.caps.length; i++) if (t >= TL.caps[i].t) ci = i;
