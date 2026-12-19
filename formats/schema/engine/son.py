@@ -47,5 +47,6 @@ def bande(duree, sons, graine, sortie, pixel=False):
             elif y == "eau": x = bruit(rng, d, 250, 2600)[:len(u)]; put(x * env[:len(x)] * (.7 + .3*np.sin(2*np.pi*7*u[:len(x)])), t, .3 * g)
             if y in ("moteur", "ding", "souffle", "eau"): break
     x = np.column_stack([L, np.roll(L, int(.011 * SR)) * .9])
-    for _ in range(2): x = np.tanh(pyln.normalize.loudness(x, pyln.Meter(SR).integrated_loudness(x), -14) / .9) * .9
+    for _ in range(4):                                                                # plafond .72 : l'AAC fait remonter les bruits secs (clac)
+        x = x * 10 ** ((-14 - pyln.Meter(SR).integrated_loudness(x)) / 20); x = np.tanh(x / .72) * .72
     sf.write(sortie, x, SR)
