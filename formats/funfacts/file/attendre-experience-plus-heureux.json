@@ -1,0 +1,34 @@
+{
+ "id": "attendre-experience-plus-heureux",
+ "categorie": "psycho",
+ "theme": "ARGENT",
+ "titre": "Attendre un concert rend plus heureux qu'attendre un objet",
+ "script": "Attendre un concert te rend plus heureux qu'attendre un nouvel objet. Des chercheurs de l'université Cornell l'ont mesuré : penser à une *expérience* qu'on va acheter, comme un forfait de ski ou des places de concert, rend plus *heureux* que penser à un achat *matériel*. Même dans les files d'attente racontées par la presse, ceux qui attendaient une expérience étaient de meilleure *humeur*. Le bon réflexe : pour ton prochain cadeau, _offre un moment_. Abonne-toi pour plus de tips. Et la prochaine fois que tu hésites entre deux achats, souviens-toi :",
+ "source_nom": "Cornell University (Kumar, Killingsworth & Gilovich, Psychological Science 2014) via Cornell Chronicle",
+ "source_url": "https://news.cornell.edu/node/283533",
+ "preuves": [
+  "people thinking about impending experiential purchases, such as ski passes or concert tickets, have higher levels of happiness than those who anticipate spending money on things",
+  "those waiting to purchase an experience were in better moods"
+ ],
+ "legende": "Attendre un concert rend plus heureux qu'attendre un objet 🎟️\nUniversité Cornell (Psychological Science) : anticiper une expérience (ski, concert) rend plus heureux qu'anticiper un achat matériel. Même dans les files d'attente, l'humeur est meilleure.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#argent #bonheur #psychologie #cadeau #lesaviezvous",
+ "accroche": "ATTENDRE UN CONCERT|RÉJOUIT *PLUS*",
+ "potentiel": 3,
+ "scene": "personne",
+ "hero": {"picto": "euro"},
+ "hud": {
+  "label": "JOIE",
+  "etats": [
+   {"phrase": 1, "quand": "matériel", "niveau": 2, "texte": "OBJET", "couleur": "blanc"},
+   {"phrase": 2, "quand": "humeur", "niveau": 5, "texte": "EXPÉRIENCE", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 1, "quand": "concert", "fin": 1, "picto": "soleil", "cote": "droite"},
+  {"phrase": 3, "fin": 3, "picto": "coeur", "cote": "gauche", "couleur": "menthe"}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 1, "quand": "Cornell", "titre": "UNIV. CORNELL", "coin": "4 ÉTUDES", "picto": "document", "texte": "EXPÉRIENCE VS OBJET", "tampon": "2014"},
+  {"type": "comparaison", "phrase": 2, "quand": "humeur", "gauche": {"picto": "soleil", "label": "EXPÉRIENCE", "couleur": "menthe"}, "droite": {"picto": "euro", "label": "OBJET", "couleur": "blanc"}},
+  {"type": "conseil", "phrase": 3, "quand": "offre un moment", "picto": "coeur", "texte": "OFFRE UN MOMENT", "couleur": "menthe"}
+ ]
+}

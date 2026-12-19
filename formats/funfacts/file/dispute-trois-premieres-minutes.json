@@ -1,0 +1,36 @@
+{
+ "id": "dispute-trois-premieres-minutes",
+ "categorie": "psycho",
+ "theme": "COUPLE",
+ "titre": "Les 3 premières minutes d'une dispute prédisent sa fin",
+ "script": "Les trois premières minutes d'une dispute annoncent déjà sa fin. Le chercheur John Gottman a filmé des couples qui tentaient de régler un désaccord. Dans *quatre-vingt-seize pour cent* des cas, on peut prédire l'issue grâce aux *trois premières minutes*. Une discussion qui démarre par une *critique* ou du *sarcasme* finit forcément mal. Le bon réflexe : commence _sans attaquer_, parle de ce que tu ressens. Abonne-toi pour plus de tips. Et la prochaine fois que tu abordes un sujet qui fâche, souviens-toi :",
+ "source_nom": "The Gottman Institute",
+ "source_url": "https://www.gottman.com/blog/the-6-things-that-predict-divorce/",
+ "preuves": [
+  "96% of the time, you can predict the outcome of a conversation based on the first three minutes of the interaction",
+  "begins with a harsh startup, it will inevitably end on a negative note",
+  "criticism and/or sarcasm"
+ ],
+ "legende": "Une dispute se joue dans ses 3 premières minutes ⏱️\nSelon John Gottman, 96 % du temps, on peut prédire l'issue d'une discussion d'après ses 3 premières minutes. Un démarrage par la critique ou le sarcasme finit mal.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#couple #dispute #psychologie #amour #lesaviezvous",
+ "accroche": "TA DISPUTE SE JOUE|EN *3 MINUTES*",
+ "potentiel": 4,
+ "scene": "couple",
+ "hero": {"picto": "couple"},
+ "hud": {
+  "label": "DISPUTE",
+  "etats": [
+   {"phrase": 0, "niveau": 3, "texte": "DÉBUT", "couleur": "blanc"},
+   {"phrase": 3, "quand": "sarcasme", "niveau": 5, "texte": "ATTAQUE", "couleur": "rouge"},
+   {"phrase": 4, "niveau": 1, "texte": "APAISÉ", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 1, "quand": "filmé", "fin": 1, "picto": "oeil", "cote": "droite"},
+  {"phrase": 2, "fin": 2, "picto": "sablier", "cote": "gauche"}
+ ],
+ "cartes": [
+  {"type": "chiffre", "phrase": 2, "quand": "quatre-vingt-seize", "valeur": "96 %", "compteur": true, "titre": "PRÉDICTION", "texte": "DÈS 3 MINUTES", "couleur": "rouge"},
+  {"type": "bulle", "phrase": 3, "quand": "critique", "picto": "alerte", "texte": "CRITIQUE = ÉCHEC", "couleur": "rouge"},
+  {"type": "conseil", "phrase": 4, "quand": "sans attaquer", "picto": "coeur", "texte": "DIS CE QUE TU RESSENS", "couleur": "menthe"}
+ ]
+}

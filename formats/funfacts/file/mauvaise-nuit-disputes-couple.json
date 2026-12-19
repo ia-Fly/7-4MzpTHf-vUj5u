@@ -1,0 +1,36 @@
+{
+ "id": "mauvaise-nuit-disputes-couple",
+ "categorie": "psycho",
+ "theme": "COUPLE",
+ "titre": "Après une mauvaise nuit, ton couple se dispute plus",
+ "script": "Après une mauvaise nuit, tu t'en prends plus facilement à ton partenaire. Des psychologues de l'université de Berkeley ont suivi plus de *cent couples*. Après une nuit *agitée*, les disputes étaient plus *fréquentes* et plus *graves*. Et on arrivait moins bien à les régler. C'est un lien, pas encore une preuve, mais le bon réflexe est simple : un sujet qui fâche, _garde-le pour après une bonne nuit_. Abonne-toi pour plus de tips. Et la prochaine fois que tu as mal dormi, souviens-toi :",
+ "source_nom": "UC Berkeley (Gordon & Chen, Social Psychological and Personality Science 2013)",
+ "source_url": "https://news.berkeley.edu/2013/07/08/sleep-fights/",
+ "preuves": [
+  "much more likely to lash out at their romantic partners",
+  "couples experience more frequent and severe conflicts after sleepless nights",
+  "more than 100 couples"
+ ],
+ "legende": "Mal dormi ? Ton couple risque de le sentir 😴\nUniversité de Berkeley (plus de 100 couples) : après une mauvaise nuit, les disputes sont plus fréquentes et plus graves, et plus dures à régler.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#couple #sommeil #psychologie #amour #lesaviezvous",
+ "accroche": "MAL DORMI ?|TON COUPLE *TRINQUE*",
+ "potentiel": 4,
+ "scene": "couple",
+ "hero": {"picto": "couple"},
+ "hud": {
+  "label": "TENSION",
+  "etats": [
+   {"phrase": 0, "niveau": 3, "texte": "FATIGUE", "couleur": "blanc"},
+   {"phrase": 2, "quand": "graves", "niveau": 5, "texte": "DISPUTE", "couleur": "rouge"},
+   {"phrase": 4, "quand": "bonne nuit", "niveau": 1, "texte": "REPOSÉ", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 1, "quand": "couples", "fin": 1, "picto": "lit", "cote": "droite"},
+  {"phrase": 2, "fin": 3, "picto": "coeur_brise", "cote": "gauche", "couleur": "rouge"}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 1, "titre": "UC BERKELEY", "coin": "2013", "picto": "lune", "texte": "100+ COUPLES SUIVIS", "tampon": "SOMMEIL"},
+  {"type": "bulle", "phrase": 2, "quand": "fréquentes", "picto": "alerte", "texte": "PLUS DE DISPUTES", "couleur": "rouge"},
+  {"type": "conseil", "phrase": 4, "quand": "bonne nuit", "picto": "lit", "texte": "ATTENDS DEMAIN", "couleur": "menthe"}
+ ]
+}

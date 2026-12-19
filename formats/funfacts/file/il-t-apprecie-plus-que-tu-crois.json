@@ -1,0 +1,35 @@
+{
+ "id": "il-t-apprecie-plus-que-tu-crois",
+ "categorie": "psycho",
+ "theme": "CERVEAU",
+ "titre": "Après une discussion, l'autre t'apprécie plus que tu penses",
+ "script": "Après une discussion, l'autre t'apprécie plus que tu ne le penses. Des chercheurs de l'université Cornell ont fait discuter des inconnus, de deux à quarante-cinq minutes. À chaque fois, les gens *sous-estimaient* à quel point l'autre les avait appréciés. Et à quel point il avait *aimé* la conversation. Pendant l'échange, on se juge plus *durement* qu'on ne juge l'autre. Le bon réflexe : _arrête de rejouer la scène_, ça s'est mieux passé que tu crois. Abonne-toi pour plus de tips. Et la prochaine fois que tu quittes quelqu'un, souviens-toi :",
+ "source_nom": "Cornell University (Boothby et al., Psychological Science 2018) via British Psychological Society",
+ "source_url": "https://www.bps.org.uk/research-digest/liking-gap",
+ "preuves": [
+  "significantly under-estimated how much their partner liked them",
+  "Whether the conversation lasted 2 or 45 minutes, the liking gap remained",
+  "under-estimated how much their partner enjoyed it"
+ ],
+ "legende": "Après une discussion, l'autre t'apprécie plus que tu ne le crois 🙂\nÉtude de Cornell (Psychological Science) : qu'on parle 2 ou 45 minutes, on sous-estime à quel point l'autre nous a appréciés et a aimé la conversation.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#psychologie #confiance #relations #cerveau #lesaviezvous",
+ "accroche": "IL T'APPRÉCIE|*PLUS* QUE TU CROIS",
+ "potentiel": 5,
+ "scene": "groupe",
+ "hero": {"picto": "bulle"},
+ "hud": {
+  "label": "TU CROIS",
+  "etats": [
+   {"phrase": 2, "quand": "sous-estimaient", "niveau": 2, "texte": "BOF", "couleur": "rouge"},
+   {"phrase": 5, "quand": "mieux passé", "niveau": 5, "texte": "APPRÉCIÉ", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 1, "quand": "inconnus", "fin": 1, "picto": "bulle", "cote": "droite"},
+  {"phrase": 4, "fin": 4, "picto": "loupe", "cote": "gauche", "couleur": "rouge"}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 1, "titre": "UNIV. CORNELL", "coin": "2 À 45 MIN", "picto": "bulle", "texte": "DES INCONNUS PARLENT", "tampon": "2018"},
+  {"type": "comparaison", "phrase": 2, "quand": "appréciés", "gauche": {"picto": "personne", "label": "TU CROIS : BOF", "couleur": "rouge"}, "droite": {"picto": "coeur", "label": "EN VRAI : CONQUIS", "couleur": "menthe"}},
+  {"type": "conseil", "phrase": 5, "quand": "rejouer la scène", "picto": "check", "texte": "ÇA S'EST BIEN PASSÉ", "couleur": "menthe"}
+ ]
+}

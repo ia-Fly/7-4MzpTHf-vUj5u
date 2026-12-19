@@ -1,0 +1,35 @@
+{
+ "id": "acheter-du-temps-plus-heureux",
+ "categorie": "psycho",
+ "theme": "ARGENT",
+ "titre": "Payer pour gagner du temps rend plus heureux qu'un objet",
+ "script": "Payer pour gagner du temps rend plus heureux qu'acheter un objet. L'université de Colombie-Britannique a interrogé plus de *six mille* adultes : ceux qui payaient pour se libérer du temps étaient plus *satisfaits* de leur vie, quel que soit leur revenu. Puis soixante adultes ont dépensé *quarante dollars* pour gagner du temps, et *quarante* pour un objet. Le temps les rendait plus *heureux*. Le bon réflexe : _délègue une corvée_. Abonne-toi pour plus de tips. Et la prochaine fois que tu hésites à dépenser, souviens-toi :",
+ "source_nom": "University of British Columbia (Whillans et al., PNAS 2017)",
+ "source_url": "https://psych.ubc.ca/news/new-research-using-money-to-buy-time-linked-to-increased-happiness/",
+ "preuves": [
+  "surveyed more than 6,000 adults in the United States, Denmark, Canada and the Netherlands",
+  "Sixty adults were randomly assigned to spend $40 on a time saving purchase",
+  "people felt happier when they spent money on a time-saving purchase than on a material purchase"
+ ],
+ "legende": "Ton argent rend plus heureux s'il t'achète du temps 💸\nUniversité de Colombie-Britannique (PNAS) : plus de 6 000 adultes interrogés, puis une expérience à 40 $ : dépenser pour gagner du temps rend plus heureux qu'acheter un objet, quel que soit le revenu.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#argent #bonheur #psychologie #finances #lesaviezvous",
+ "accroche": "ACHÈTE DU *TEMPS*,|PAS DES OBJETS",
+ "potentiel": 4,
+ "scene": "personne",
+ "hero": {"picto": "argent_billet"},
+ "hud": {
+  "label": "BONHEUR",
+  "etats": [
+   {"phrase": 2, "quand": "objet", "niveau": 2, "texte": "OBJET", "couleur": "blanc"},
+   {"phrase": 3, "niveau": 5, "texte": "TEMPS LIBRE", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 1, "quand": "temps", "fin": 1, "picto": "horloge", "cote": "droite"},
+  {"phrase": 4, "fin": 4, "picto": "check", "cote": "gauche", "couleur": "menthe"}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 1, "titre": "UNIV. COLOMBIE-BRIT.", "coin": "PNAS", "picto": "document", "texte": "6 000 ADULTES", "tampon": "2017"},
+  {"type": "comparaison", "phrase": 2, "quand": "objet", "gauche": {"picto": "horloge", "label": "40 $ DE TEMPS", "couleur": "menthe"}, "droite": {"picto": "argent_billet", "label": "40 $ D'OBJET", "couleur": "blanc"}},
+  {"type": "conseil", "phrase": 4, "quand": "délègue", "picto": "horloge", "texte": "DÉLÈGUE UNE CORVÉE", "couleur": "menthe"}
+ ]
+}

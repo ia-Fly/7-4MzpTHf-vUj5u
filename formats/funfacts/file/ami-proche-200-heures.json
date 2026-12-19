@@ -1,0 +1,36 @@
+{
+ "id": "ami-proche-200-heures",
+ "categorie": "psycho",
+ "theme": "AMITIÉ",
+ "titre": "Un ami proche, c'est plus de 200 heures ensemble",
+ "script": "Ton meilleur ami t'a coûté plus de *deux cents heures*. L'université du Kansas a fait le calcul. Environ *cinquante heures* pour devenir copains, *quatre-vingt-dix* pour devenir amis, et plus de *deux cents* pour devenir amis proches. Et les heures passées à travailler ensemble comptent *moins*. Le bon réflexe : _passe du temps_ avec tes amis, hors boulot. Abonne-toi pour plus de tips. Et la prochaine fois que tu penses à ton meilleur ami, souviens-toi :",
+ "source_nom": "University of Kansas (Hall, Journal of Social and Personal Relationships 2018)",
+ "source_url": "https://news.ku.edu/2018/03/06/study-reveals-number-hours-it-takes-make-friend",
+ "preuves": [
+  "it takes roughly 50 hours of time together to move from mere acquaintance to casual friend",
+  "more than 200 hours before you can consider someone your close friend",
+  "Hours spent working together just don’t count as much"
+ ],
+ "legende": "Un ami proche, ça se construit en plus de 200 heures ⏳\nUniversité du Kansas : environ 50 h pour devenir copains, 90 h pour devenir amis, plus de 200 h pour devenir amis proches. Les heures de boulot comptent moins.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#amitie #amis #psychologie #relations #lesaviezvous",
+ "accroche": "UN AMI PROCHE|= *200 HEURES*",
+ "potentiel": 5,
+ "scene": "groupe",
+ "hero": {"picto": "groupe"},
+ "hud": {
+  "label": "AMITIÉ",
+  "etats": [
+   {"phrase": 2, "quand": "copains", "niveau": 2, "texte": "COPAINS", "couleur": "blanc"},
+   {"phrase": 2, "quand": "devenir amis,", "niveau": 3, "texte": "AMIS", "couleur": "blanc"},
+   {"phrase": 2, "quand": "amis proches", "niveau": 5, "texte": "PROCHES", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 1, "quand": "calcul", "fin": 1, "picto": "horloge", "cote": "droite"},
+  {"phrase": 4, "fin": 4, "picto": "coeur", "cote": "gauche", "couleur": "menthe"}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 1, "titre": "UNIV. DU KANSAS", "coin": "2018", "picto": "document", "texte": "HEURES ENSEMBLE", "tampon": "200 H"},
+  {"type": "chiffre", "phrase": 2, "quand": "amis proches", "valeur": "200", "compteur": true, "titre": "HEURES", "texte": "POUR UN AMI PROCHE", "couleur": "rouge"},
+  {"type": "conseil", "phrase": 4, "quand": "passe du temps", "picto": "horloge", "texte": "PASSE DU TEMPS", "couleur": "menthe"}
+ ]
+}

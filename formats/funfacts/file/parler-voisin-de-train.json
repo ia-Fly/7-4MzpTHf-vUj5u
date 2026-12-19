@@ -1,0 +1,35 @@
+{
+ "id": "parler-voisin-de-train",
+ "categorie": "psycho",
+ "theme": "CERVEAU",
+ "titre": "Parler à ton voisin de train rend le trajet plus heureux",
+ "script": "Parler à ton voisin de train te rend plus heureux, pas moins. Des chercheurs de l'université de Chicago ont demandé à des voyageurs de parler à un *inconnu*, de rester seuls, ou de faire comme d'habitude. Ceux qui ont discuté ont eu le trajet le plus *heureux*. Pourtant, un autre groupe de voyageurs avait prédit *l'inverse*. Le bon réflexe : _dis bonjour_, lance une petite phrase. Abonne-toi pour plus de tips. Et la prochaine fois que tu montes dans le train, souviens-toi :",
+ "source_nom": "University of Chicago Booth (Epley & Schroeder, Journal of Experimental Psychology 2014) via Chicago Booth Review",
+ "source_url": "https://www.chicagobooth.edu/review/talk-to-a-stranger-itll-make-you-happier",
+ "preuves": [
+  "strike up a conversation with a person next to them, sit quietly in solitude, or continue their normal routine",
+  "Those who talked to strangers reported a significantly happier ride than those who kept to themselves",
+  "predicted the opposite"
+ ],
+ "legende": "Parler à un inconnu dans le train rend plus heureux 🚆\nUniversité de Chicago : les voyageurs qui ont discuté avec leur voisin ont eu un trajet nettement plus heureux que ceux restés seuls, alors qu'on prédisait l'inverse.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#psychologie #bonheur #transport #sociabilite #lesaviezvous",
+ "accroche": "TON VOISIN DE TRAIN|*TE REND HEUREUX*",
+ "potentiel": 3,
+ "scene": "groupe",
+ "hero": {"picto": "groupe"},
+ "hud": {
+  "label": "HUMEUR",
+  "etats": [
+   {"phrase": 1, "quand": "seuls", "niveau": 2, "texte": "SEUL", "couleur": "blanc"},
+   {"phrase": 2, "quand": "heureux", "niveau": 5, "texte": "HEUREUX", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 1, "quand": "inconnu", "fin": 1, "picto": "bulle", "cote": "droite"},
+  {"phrase": 3, "fin": 3, "picto": "croix", "cote": "gauche", "couleur": "rouge"}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 1, "titre": "UNIV. DE CHICAGO", "coin": "BUS / TRAIN", "picto": "groupe", "texte": "PARLER OU SE TAIRE", "tampon": "2014"},
+  {"type": "comparaison", "phrase": 3, "gauche": {"picto": "personne", "label": "PRÉVU : PÉNIBLE", "couleur": "rouge"}, "droite": {"picto": "bulle", "label": "RÉEL : HEUREUX", "couleur": "menthe"}},
+  {"type": "conseil", "phrase": 4, "quand": "dis bonjour", "picto": "bulle", "texte": "DIS BONJOUR", "couleur": "menthe"}
+ ]
+}

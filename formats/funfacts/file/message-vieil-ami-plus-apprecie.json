@@ -1,0 +1,35 @@
+{
+ "id": "message-vieil-ami-plus-apprecie",
+ "categorie": "psycho",
+ "theme": "AMITIÉ",
+ "titre": "Ton message à un vieil ami fait plus plaisir que tu crois",
+ "script": "Ton message à un vieil ami fait plus plaisir que tu crois. Une étude publiée par l'Association américaine de psychologie a testé plus de *cinq mille neuf cents* personnes. Ceux qui envoyaient un appel, un texto ou un mail *sous-estimaient* nettement le plaisir de celui qui le recevait. Et plus le message est *inattendu*, plus il est apprécié. Le bon réflexe : pense à quelqu'un, _écris-lui_ aujourd'hui. Abonne-toi pour plus de tips. Et la prochaine fois que tu hésites à écrire, souviens-toi :",
+ "source_nom": "American Psychological Association (Liu et al., Journal of Personality and Social Psychology 2022) via ScienceDaily",
+ "source_url": "https://www.sciencedaily.com/releases/2022/07/220711095206.htm",
+ "preuves": [
+  "more than 5,900 participants",
+  "significantly underestimated the extent to which recipients would appreciate the act of reaching out",
+  "the more surprising the connection, the greater the appreciation"
+ ],
+ "legende": "Ce petit message que tu n'oses pas envoyer fait plus plaisir que tu crois 📱\nÉtude publiée par l'APA (plus de 5 900 participants) : on sous-estime nettement à quel point un appel, un texto ou un mail fait plaisir. Plus c'est inattendu, plus c'est apprécié.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#amitie #psychologie #relations #amis #lesaviezvous",
+ "accroche": "TON PETIT MESSAGE|VAUT *PLUS* QUE TU CROIS",
+ "potentiel": 4,
+ "scene": "personne",
+ "hero": {"picto": "telephone"},
+ "hud": {
+  "label": "PLAISIR",
+  "etats": [
+   {"phrase": 2, "quand": "sous-estimaient", "niveau": 2, "texte": "PRÉVU", "couleur": "blanc"},
+   {"phrase": 3, "quand": "apprécié", "niveau": 5, "texte": "RÉEL", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 2, "quand": "texto", "fin": 2, "picto": "bulle", "cote": "droite"},
+  {"phrase": 4, "fin": 4, "picto": "coeur", "cote": "gauche", "couleur": "menthe"}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 1, "titre": "APA", "coin": "2022", "picto": "document", "texte": "5 900 PARTICIPANTS", "tampon": "SOUS-ESTIMÉ"},
+  {"type": "comparaison", "phrase": 2, "quand": "recevait", "gauche": {"picto": "personne", "label": "TU PENSES : BOF", "couleur": "blanc"}, "droite": {"picto": "coeur", "label": "IL ADORE", "couleur": "menthe"}},
+  {"type": "conseil", "phrase": 4, "quand": "écris-lui", "picto": "telephone", "texte": "ÉCRIS-LUI", "couleur": "menthe"}
+ ]
+}

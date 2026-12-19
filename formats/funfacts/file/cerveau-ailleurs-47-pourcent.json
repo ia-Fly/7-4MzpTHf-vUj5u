@@ -1,0 +1,35 @@
+{
+ "id": "cerveau-ailleurs-47-pourcent",
+ "categorie": "psycho",
+ "theme": "CERVEAU",
+ "titre": "Ton esprit est ailleurs presque la moitié du temps",
+ "script": "Ton cerveau passe presque la moitié de ta journée ailleurs. Des chercheurs de Harvard ont questionné deux mille deux cent cinquante volontaires au hasard, via une appli. Leur esprit vagabondait environ *quarante-sept pour cent* du temps éveillé. Et ce vagabondage était en général la *cause* de leur baisse de moral, pas sa conséquence. Le bon réflexe : _reviens à ce que tu fais_, ici et maintenant. Abonne-toi pour plus de tips. Et la prochaine fois que ton esprit s'évade, souviens-toi :",
+ "source_nom": "Harvard University (Killingsworth & Gilbert, Science 2010) via Harvard Gazette",
+ "source_url": "https://news.harvard.edu/gazette/story/2010/11/wandering-mind-not-a-happy-mind/",
+ "preuves": [
+  "About 47% of waking hours spent thinking about what isn’t going on",
+  "contacted 2,250 volunteers at random intervals",
+  "mind-wandering was generally the cause, not the consequence, of their unhappiness"
+ ],
+ "legende": "Ton esprit est ailleurs presque la moitié du temps 🧠\nÉtude de Harvard (2 250 volontaires, revue Science) : environ 47 % du temps éveillé passé à penser à autre chose que ce qu'on fait. Et ce vagabondage rend en général moins heureux.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#cerveau #psychologie #bonheur #concentration #lesaviezvous",
+ "accroche": "TON CERVEAU|EST *AILLEURS*",
+ "potentiel": 4,
+ "scene": "personne",
+ "hero": {"picto": "cerveau"},
+ "hud": {
+  "label": "PRÉSENT",
+  "etats": [
+   {"phrase": 2, "quand": "vagabondait", "niveau": 2, "texte": "AILLEURS", "couleur": "rouge"},
+   {"phrase": 4, "niveau": 5, "texte": "ICI", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 1, "quand": "appli", "fin": 1, "picto": "telephone", "cote": "droite"},
+  {"phrase": 3, "fin": 3, "picto": "graphe_baisse", "cote": "gauche", "couleur": "rouge"}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 1, "titre": "HARVARD", "coin": "SCIENCE", "picto": "cerveau", "texte": "2 250 VOLONTAIRES", "tampon": "2010"},
+  {"type": "jauge", "phrase": 2, "quand": "quarante-sept", "valeur": "47 %", "texte": "DU TEMPS AILLEURS"},
+  {"type": "conseil", "phrase": 4, "quand": "reviens", "picto": "cible", "texte": "ICI ET MAINTENANT", "couleur": "menthe"}
+ ]
+}

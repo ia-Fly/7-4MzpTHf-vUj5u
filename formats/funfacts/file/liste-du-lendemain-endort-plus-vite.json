@@ -1,0 +1,35 @@
+{
+ "id": "liste-du-lendemain-endort-plus-vite",
+ "categorie": "psycho",
+ "theme": "SOMMEIL",
+ "titre": "Écrire ta liste de demain t'endort plus vite",
+ "script": "Écrire ta liste de demain t'aide à t'endormir plus vite. Des chercheurs de l'université Baylor ont observé des étudiants au laboratoire du sommeil. Avant de dormir, pendant cinq minutes, certains écrivaient ce qu'ils avaient *déjà fait*, d'autres leurs tâches à venir. Ceux qui faisaient leur liste s'endormaient *neuf minutes* plus vite. Et plus la liste était *précise*, plus ça marchait. Le bon réflexe : _vide ta tête sur papier_. Abonne-toi pour plus de tips. Et la prochaine fois que tu cogites au lit, souviens-toi :",
+ "source_nom": "Baylor University (Scullin et al., Journal of Experimental Psychology: General 2018)",
+ "source_url": "https://www2.baylor.edu/baylorproud/2018/02/trouble-falling-asleep-baylor-profs-research-identifies-a-simple-trick-that-can-help/",
+ "preuves": [
+  "fell asleep an average of nine minutes faster than the others",
+  "people who wrote very specific lists fell asleep even faster",
+  "Take five minutes before bed and write your to-do list for the next day"
+ ],
+ "legende": "Ta liste de demain t'aide à t'endormir 📝\nUniversité Baylor (mesures en labo du sommeil) : 5 minutes à écrire ses tâches à venir, et on s'endort en moyenne 9 minutes plus vite. Plus la liste est précise, mieux c'est.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#sommeil #cerveau #psychologie #astuce #lesaviezvous",
+ "accroche": "TA LISTE DE DEMAIN|T'ENDORT *PLUS VITE*",
+ "potentiel": 5,
+ "scene": "personne",
+ "hero": {"picto": "stylo"},
+ "hud": {
+  "label": "SOMMEIL",
+  "etats": [
+   {"phrase": 0, "niveau": 2, "texte": "ÉVEILLÉ", "couleur": "blanc"},
+   {"phrase": 3, "quand": "neuf minutes", "niveau": 5, "texte": "ENDORMI", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 1, "quand": "laboratoire", "fin": 1, "picto": "lit", "cote": "droite"},
+  {"phrase": 2, "fin": 2, "picto": "document", "cote": "gauche"}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 1, "titre": "UNIV. BAYLOR", "coin": "LABO SOMMEIL", "picto": "lune", "texte": "5 MIN D'ÉCRITURE", "tampon": "2018"},
+  {"type": "chiffre", "phrase": 3, "quand": "neuf minutes", "valeur": "9", "compteur": true, "titre": "MINUTES", "texte": "GAGNÉES POUR DORMIR", "couleur": "menthe"},
+  {"type": "conseil", "phrase": 5, "quand": "vide ta tête", "picto": "stylo", "texte": "ÉCRIS TA LISTE", "couleur": "menthe"}
+ ]
+}

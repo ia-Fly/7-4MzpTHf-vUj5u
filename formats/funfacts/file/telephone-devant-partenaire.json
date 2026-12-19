@@ -1,0 +1,36 @@
+{
+ "id": "telephone-devant-partenaire",
+ "categorie": "psycho",
+ "theme": "COUPLE",
+ "titre": "Ton téléphone devant ton partenaire pèse sur ton couple",
+ "script": "Ton téléphone devant ton partenaire peut coûter cher à ton couple. L'université Baylor a interrogé quatre cent cinquante-trois adultes. *Quarante-six virgule trois pour cent* se disaient snobés par leur partenaire au profit de son téléphone. Et *vingt-deux virgule six pour cent* disaient que ça créait des *conflits*. Ce n'est qu'un sondage, mais le bon réflexe ne coûte rien : à table, _pose ton téléphone_. Abonne-toi pour plus de tips. Et la prochaine fois que tu dégaines ton téléphone, souviens-toi :",
+ "source_nom": "Baylor University (Roberts & David, Computers in Human Behavior 2015)",
+ "source_url": "https://news.web.baylor.edu/news/story/2015/baylor-study-cellphones-can-damage-romantic-relationships-lead-depression",
+ "preuves": [
+  "46.3 percent of the respondents reported being phubbed by their partner",
+  "22.6 percent said this phubbing caused conflict in their relationships",
+  "a total of 453 adults"
+ ],
+ "legende": "Ton téléphone à table, ton couple le sent 📵\nUniversité Baylor (453 adultes) : 46,3 % se disent snobés par leur partenaire au profit de son téléphone, et 22,6 % disent que ça crée des conflits.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#couple #telephone #psychologie #amour #lesaviezvous",
+ "accroche": "LE TÉLÉPHONE À TABLE|*ABÎME* LE COUPLE ?",
+ "potentiel": 4,
+ "scene": "couple",
+ "hero": {"picto": "telephone"},
+ "hud": {
+  "label": "LIEN",
+  "etats": [
+   {"phrase": 2, "quand": "snobés", "niveau": 3, "texte": "IGNORÉ", "couleur": "blanc"},
+   {"phrase": 3, "quand": "conflits", "niveau": 1, "texte": "CONFLIT", "couleur": "rouge"},
+   {"phrase": 4, "quand": "pose ton téléphone", "niveau": 5, "texte": "PRÉSENT", "couleur": "menthe"}
+  ]
+ },
+ "accessoires": [
+  {"phrase": 1, "quand": "adultes", "fin": 1, "picto": "couple", "cote": "droite"},
+  {"phrase": 3, "fin": 3, "picto": "coeur_brise", "cote": "gauche", "couleur": "rouge"}
+ ],
+ "cartes": [
+  {"type": "etude", "phrase": 1, "titre": "UNIV. BAYLOR", "coin": "2015", "picto": "document", "texte": "453 ADULTES", "tampon": "SONDAGE"},
+  {"type": "jauge", "phrase": 2, "quand": "snobés", "valeur": "46 %", "texte": "SE DISENT SNOBÉS"},
+  {"type": "conseil", "phrase": 4, "quand": "pose ton téléphone", "picto": "telephone", "texte": "POSE TON TÉLÉPHONE", "couleur": "menthe"}
+ ]
+}
