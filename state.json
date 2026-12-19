@@ -391,6 +391,19 @@
       "url": "https://www.instagram.com/reel/DhH97aIia0J/",
       "media_id": "18192623341417818",
       "auto": true
+    },
+    {
+      "date": "2026-12-19",
+      "network": "instagram",
+      "id": "audition-un-milliard-jeunes",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "13",
+      "duration_s": 29.9,
+      "time": "15:57 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhImAXSCxYg/",
+      "media_id": "17981749674170017",
+      "auto": true
     }
   ],
   "votes": {
@@ -968,13 +981,6 @@
   "funfacts_auto": {
     "par_jour": 5,
     "pret": [
-      {
-        "id": "audition-un-milliard-jeunes",
-        "ep": "13",
-        "categorie": "probleme",
-        "duree_s": 29.9,
-        "pret_le": "2026-12-18T12:25:52+01:00"
-      },
       {
         "id": "aide-domicile-accidents",
         "ep": "14",

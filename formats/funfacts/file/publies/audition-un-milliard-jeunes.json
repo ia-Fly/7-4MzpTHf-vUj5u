@@ -1,0 +1,76 @@
+{
+ "id": "audition-un-milliard-jeunes",
+ "categorie": "probleme",
+ "theme": "AUDITION",
+ "titre": "Plus d'un milliard de jeunes risquent leur audition",
+ "script": "Plus d'*un milliard* de jeunes adultes risquent de perdre de l'audition, pour de bon. Pas à cause de l'âge : à cause de leurs habitudes d'écoute *trop risquées*. C'est l'Organisation mondiale de la santé qui le dit. Cette perte est *permanente*, mais elle est évitable. Chez l'adulte, l'exposition aux sons forts fait partie des causes les plus courantes. Et d'ici deux mille cinquante, plus de sept cents millions de personnes en seront atteintes. Le réflexe : _baisse le volume_ et fais des _pauses_. Abonne-toi pour plus de tips. Et la prochaine fois que tu mets tes écouteurs, souviens-toi :",
+ "source_nom": "OMS (Organisation mondiale de la santé)",
+ "source_url": "https://www.who.int/fr/news-room/fact-sheets/detail/deafness-and-hearing-loss",
+ "preuves": [
+  "Plus de 1 milliard de jeunes adultes risquent une déficience auditive permanente évitable",
+  "pratiques d'écoute non sûres",
+  "plus de 700 millions de personnes"
+ ],
+ "legende": "Plus d'1 milliard de jeunes adultes risquent une perte d'audition permanente 🎧\nCause : des habitudes d'écoute non sûres (OMS). C'est évitable.\nD'ici 2050, plus de 700 millions de personnes seront touchées.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#santé #audition #musique #écouteurs #lesaviezvous",
+ "hero": {
+  "picto": "personne"
+ },
+ "hud": {
+  "label": "VOLUME",
+  "etats": [
+   {
+    "phrase": 0,
+    "niveau": 5,
+    "texte": "TROP FORT",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 6,
+    "niveau": 2,
+    "texte": "SANS RISQUE",
+    "couleur": "menthe"
+   }
+  ]
+ },
+ "accessoires": [
+  {
+   "phrase": 1,
+   "fin": 1,
+   "picto": "telephone",
+   "cote": "droite",
+   "couleur": "rouge"
+  }
+ ],
+ "cartes": [
+  {
+   "type": "etude",
+   "phrase": 2,
+   "titre": "OMS",
+   "coin": "MONDE",
+   "picto": "personne",
+   "texte": "1 MILLIARD DE JEUNES",
+   "tampon": "À RISQUE"
+  },
+  {
+   "type": "chiffre",
+   "phrase": 5,
+   "quand": "sept cents millions",
+   "valeur": "700 M",
+   "compteur": true,
+   "titre": "D'ICI 2050",
+   "texte": "PERSONNES TOUCHÉES",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 6,
+   "quand": "baisse",
+   "picto": "telephone",
+   "texte": "BAISSE LE VOLUME",
+   "couleur": "menthe"
+  }
+ ],
+ "num": 13,
+ "publie_le": "2026-12-19T15:57:21+01:00",
+ "url": "https://www.instagram.com/reel/DhImAXSCxYg/"
+}
