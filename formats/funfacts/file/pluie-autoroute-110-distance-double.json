@@ -3,7 +3,7 @@
  "categorie": "voiture",
  "theme": "ROUTE",
  "titre": "Sous la pluie, l'autoroute passe à 110",
- "script": "Sous la pluie, rouler à cent trente sur l'autoroute, c'est *interdit*. Dès qu'il pleut, la limite descend à _cent dix_. Selon VINCI Autoroutes, sur chaussée mouillée, la distance d'arrêt est *multipliée par deux*. L'eau fait perdre de l'adhérence, et tu risques l'*aquaplaning*. Le bon réflexe : _allonge tes distances_, allume tes feux de croisement, et ne freine pas brusquement. Abonne-toi pour plus de tips. Et la prochaine fois qu'il pleut sur l'autoroute, souviens-toi :",
+ "script": "Sous la pluie, sur autoroute, le panneau cent trente *ne compte plus*. Dès qu'il pleut, la limite descend à _cent dix_. Selon VINCI Autoroutes, sur chaussée mouillée, la distance d'arrêt est *multipliée par deux*. L'eau fait perdre de l'adhérence, et tu risques l'*aquaplaning*. Le bon réflexe : _allonge tes distances_, allume tes feux de croisement, et ne freine pas brusquement. Abonne-toi pour plus de tips. Et la prochaine fois qu'il pleut sur l'autoroute, souviens-toi :",
  "source_nom": "VINCI Autoroutes · conduite sous la pluie",
  "source_url": "https://www.vinci-autoroutes.com/fr/conseils-bien-voyager/pluie-meteo-autoroute",
  "preuves": [
@@ -83,7 +83,7 @@
    "couleur": "menthe"
   }
  ],
- "accroche": "SOUS LA PLUIE :|*110* MAX",
+ "accroche": "SOUS LA PLUIE,|*130* NE COMPTE PLUS",
  "potentiel": 2,
  "scene": "route"
 }

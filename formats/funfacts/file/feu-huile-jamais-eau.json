@@ -3,7 +3,7 @@
  "categorie": "quotidien",
  "theme": "CUISINE",
  "titre": "Feu d'huile : jamais d'eau, un couvercle",
- "script": "Si ta casserole d'huile prend feu, surtout *pas d'eau*. Le gouvernement du Québec est clair : l'eau *alimente et propage* le feu. Et ne déplace jamais une casserole en flammes. Le bon geste : pose vite un _couvercle_ de la bonne taille sur le récipient. Le feu s'étouffe, faute d'air. Avant d'en arriver là, ne laisse jamais chauffer une huile qui *fume*. L'huile de tournesol fume dès deux cent dix degrés. Garde toujours _le couvercle_ à portée de main. Abonne-toi pour plus de tips. Et la prochaine fois que tu fais des frites, souviens-toi :",
+ "script": "Si ta casserole d'huile prend feu, ton premier réflexe peut *tout aggraver*. Le gouvernement du Québec est clair : l'eau *alimente et propage* le feu. Et ne déplace jamais une casserole en flammes. Le bon geste : pose vite un _couvercle_ de la bonne taille sur le récipient. Le feu s'étouffe, faute d'air. Avant d'en arriver là, ne laisse jamais chauffer une huile qui *fume*. L'huile de tournesol fume dès deux cent dix degrés. Garde toujours _le couvercle_ à portée de main. Abonne-toi pour plus de tips. Et la prochaine fois que tu fais des frites, souviens-toi :",
  "source_nom": "Gouvernement du Québec · sécurité incendie",
  "source_url": "https://www.quebec.ca/securite-situations-urgence/securite-incendie/prevenir-incendie/cuisine",
  "preuves": [
@@ -76,7 +76,7 @@
    "couleur": "rouge"
   }
  ],
- "accroche": "HUILE EN FEU :|*JAMAIS D'EAU*",
+ "accroche": "HUILE EN FEU :|LE *PIRE RÉFLEXE*",
  "potentiel": 3,
  "scene": "personne"
 }

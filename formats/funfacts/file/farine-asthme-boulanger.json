@@ -3,7 +3,7 @@
  "categorie": "metiers",
  "theme": "MÉTIERS",
  "titre": "La farine, 1re cause d'asthme professionnel",
- "script": "Au travail, la première cause d'asthme en France, c'est la *farine*. Selon l'INRS, les farines sont la *première cause* d'asthme professionnel. Boulangers et pâtissiers en respirent la poussière fine toute la journée, au fournil. Et elle peut aussi provoquer des *rhinites*. Nez qui coule ou souffle court au fournil ? _Parles-en_ à la médecine du travail. Abonne-toi pour plus de tips. Et la prochaine fois que tu achètes ta baguette, souviens-toi :",
+ "script": "Ta baguette du matin peut rendre *malade* celui qui la fabrique. Selon l'INRS, les farines sont la *première cause* d'asthme professionnel. Boulangers et pâtissiers en respirent la poussière fine toute la journée, au fournil. Et elle peut aussi provoquer des *rhinites*. Nez qui coule ou souffle court au fournil ? _Parles-en_ à la médecine du travail. Abonne-toi pour plus de tips. Et la prochaine fois que tu achètes ta baguette, souviens-toi :",
  "source_nom": "INRS (santé et sécurité au travail)",
  "source_url": "https://www.inrs.fr/metiers/commerce-service/boulangerie-patisserie/boulangerie-patisserie-risques.html",
  "preuves": [
@@ -63,7 +63,7 @@
    "couleur": "menthe"
   }
  ],
- "accroche": "*ASTHME* AU TRAVAIL :|LA FARINE",
+ "accroche": "TA BAGUETTE PEUT|RENDRE *MALADE*",
  "potentiel": 4,
  "scene": "personne"
 }

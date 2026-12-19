@@ -13,7 +13,8 @@ REPO = Path(__file__).resolve().parents[1]
 FF = REPO / "formats/funfacts"
 ECOUTE = Path.home() / "studio-local/voix/ecoute"
 PARIS = ZoneInfo("Europe/Paris")
-CRENEAUX = (0, 5, 10, 15, 20)
+CRENEAUX = (9, 19)
+BILANS = Path.home() / "studio-local/stats/bilans"
 CSS = ("body{background:#111;color:#eee;font:16px sans-serif;max-width:480px;margin:auto;padding:16px}video,audio{width:100%;border-radius:8px}"
        "p{white-space:pre-line}a{color:#5df2b0}h2{margin:40px 0 4px}.h{color:#ff6b4b;margin:0 0 10px}")
 
@@ -32,7 +33,7 @@ def heures(n):
     out, c = [f"{t:%d/%m} vers {t:%Hh%M}"], t.replace(minute=0)
     while len(out) < n:
         c += dt.timedelta(hours=1)
-        if c.hour in CRENEAUX and c - t > dt.timedelta(hours=1): out.append(f"{c:%d/%m} entre {c.hour}h et {c.hour + 1}h")
+        if c.hour in CRENEAUX and c - t > dt.timedelta(hours=2): out.append(f"{c:%d/%m} entre {c.hour}h et {c.hour + 1}h")
     return out[:n]
 
 
@@ -46,6 +47,8 @@ def page():
     if not P: o.append("<p>Aucune vidéo prête pour l'instant.</p>")
     V = sorted(ECOUTE.glob("*.mp3"))
     if V: o.append("<h2>Essais de voix</h2>" + "".join(f'<p>{html.escape(f.stem.replace("_", " "))}</p><audio controls preload=none src="/voix/{f.name}"></audio>' for f in V))
+    B = sorted(BILANS.glob("*.md"))
+    if B: o.append(f'<h2>Bilan de la semaine</h2><p>{html.escape(re.sub(r"[#*]+ ?", "", B[-1].read_text()).strip())}</p>')
     pub = [h for h in S.get("history", []) if h.get("auto") and h.get("url")][-5:][::-1]
     if pub: o.append("<h2>Dernières publiées</h2>" + "".join(f'<p><a href="{html.escape(h["url"])}">Ép. {h["ep"]} · {h["date"]} {h["time"][:5]}</a></p>' for h in pub))
     return (f'<!doctype html><html lang=fr><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">'
