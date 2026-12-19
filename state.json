@@ -1080,5 +1080,19 @@
         "pret_le": "2026-12-19T23:22:24+01:00"
       }
     ]
+  },
+  "pixel_auto": {
+    "debut": "2027-01-05",
+    "intervalle_jours": 7,
+    "jour": 1,
+    "pret": [
+      {
+        "id": "cle-ouvre-serrure-goupilles",
+        "ep": "p01",
+        "theme": "maison",
+        "duree_s": 14,
+        "pret_le": "2026-12-19T23:27:31+01:00"
+      }
+    ]
   }
 }
