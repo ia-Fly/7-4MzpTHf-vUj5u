@@ -13,6 +13,10 @@ Lis d'abord le modèle `formats/pixel/p01/` (sujet.js + episode.json), `formats/
 - Un objet que tout le monde a eu en main, dont le mécanisme **caché** est malin et se voit bien en coupe (pièces qui bougent, 3 à 6 pièces). Reconnaissable en une seconde, vu de l'extérieur ou en coupe.
 - Interdit : arme, danger à reproduire, contournement de sécurité, marque ou logo. Aucun sujet de la liste en bas.
 
+## Pistes (facultatif)
+Objets qui ont percé ailleurs (`NICHE.md`), à prendre seulement s'ils vont avec le thème imposé et ne sont pas déjà faits. Reprends l'idée, jamais le dessin, le titre ou le texte d'un autre compte : cuisine = machine à capsules, lave-vaisselle ; maison = bouilloire qui s'arrête seule ; bureau = agrafeuse, ôte-agrafes ; voiture = ceinture qui se bloque ; loisirs = billard de bar qui rend la boule blanche ; outils = marteau-piqueur, collier de serrage.
+Les bruits collent exactement à l'action : c'est ce qui remplace la voix.
+
 ## La source
 Page officielle, universitaire, d'un fabricant ou d'une encyclopédie, lisible sans navigateur. Vérifie-la : `tools/source_grab.sh URL "mot1|mot2"`.
 `preuves` : 1 à 3 extraits **copiés** de la page (12 caractères min) qui prouvent le mécanisme.

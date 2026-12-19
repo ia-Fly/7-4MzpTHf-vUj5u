@@ -14,6 +14,9 @@ Lis d'abord le modèle `formats/schema/s01/` (sujet.js + episode.json), la boît
 - Le phénomène doit se voir bouger et se mesurer (force, pression, température, débit, vitesse, énergie…). Sujets variés : pas toujours de la mécanique.
 - Interdit : danger à reproduire, médicament, diagnostic, politique, religion, marque dénigrée, personne réelle. Aucun sujet de la liste en bas.
 
+## Pistes (facultatif)
+Sujets qui ont percé ailleurs (`NICHE.md`), à prendre seulement s'ils vont avec le thème imposé et ne sont pas déjà faits. Reprends l'idée, jamais le dessin, le titre ou le texte d'un autre compte : transport = à vélo, on braque un instant à gauche pour tourner à droite ; aiguillage de train ; objet = languette de canette (levier) ; pourquoi 5 pieds à une chaise de bureau ; ville = rideau d'air à l'entrée des magasins ; maison = palan et poulies ; loisirs = corde rallongée d'un mètre.
+
 ## La source
 Page officielle, universitaire, d'un fabricant ou d'une encyclopédie sérieuse, lisible sans navigateur. Vérifie-la : `tools/source_grab.sh URL "mot1|mot2"`.
 `preuves` : 2 ou 3 extraits **copiés** de la page (12 caractères min) qui prouvent le mécanisme ou la réponse. Les valeurs choisies par toi sont réalistes et annoncées dans `hypotheses` et `infos`.
