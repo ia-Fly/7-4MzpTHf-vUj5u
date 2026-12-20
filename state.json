@@ -446,6 +446,20 @@
       "media_id": "18132460859486225",
       "auto": true,
       "voix": "femme"
+    },
+    {
+      "date": "2026-12-20",
+      "network": "instagram",
+      "id": "ecouteurs-volant-interdits",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "17",
+      "duration_s": 27.1,
+      "time": "16:49 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhLQu-gCpog/",
+      "media_id": "17950500021383097",
+      "auto": true,
+      "voix": "homme"
     }
   ],
   "votes": {
@@ -1023,14 +1037,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "ecouteurs-volant-interdits",
-        "ep": "17",
-        "categorie": "voiture",
-        "duree_s": 27.1,
-        "pret_le": "2026-12-19T10:45:36+01:00",
-        "voix": "homme"
-      },
       {
         "id": "aide-domicile-accidents",
         "ep": "14",

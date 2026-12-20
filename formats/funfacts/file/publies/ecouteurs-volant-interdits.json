@@ -1,0 +1,79 @@
+{
+ "id": "ecouteurs-volant-interdits",
+ "categorie": "voiture",
+ "theme": "VOLANT",
+ "titre": "Les écouteurs au volant sont interdits",
+ "script": "Conduire avec tes écouteurs dans les oreilles, c'est *interdit*. Oreillette, casque ou écouteurs : tout ce qui envoie du son dans l'oreille est banni. Et ça vaut aussi à vélo et en trottinette. L'amende : *cent trente-cinq euros*. Selon la Sécurité routière, téléphoner au volant multiplie par *trois* le risque d'accident, même en kit mains libres. Seuls les kits intégrés à la voiture restent autorisés. Le mieux : _range_ ton téléphone pendant le trajet. Abonne-toi pour plus de tips. Et la prochaine fois que tu montes en voiture, souviens-toi :",
+ "source_nom": "Sécurité routière (dépliant officiel smartphone)",
+ "source_url": "https://www.securite-routiere.gouv.fr/sites/default/files/2021-07/dsr_depliant_smartphone_2021.pdf",
+ "preuves": [
+  "oreillette casque ecouteur cette interdiction concerne tous les usagers",
+  "y compris les cyclistes et les personnes a trottinette",
+  "multiplie par 3 le risque d accident"
+ ],
+ "legende": "Écouteurs, oreillette ou casque au volant : c'est interdit 🎧🚗\nAmende de 135 €, et ça vaut aussi à vélo et en trottinette.\nTéléphoner multiplie par 3 le risque d'accident, même en kit mains libres (Sécurité routière).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#voiture #sécuritéroutière #codedelaroute #lesaviezvous #permis",
+ "hero": {
+  "picto": "voiture"
+ },
+ "hud": {
+  "label": "RISQUE",
+  "etats": [
+   {
+    "phrase": 0,
+    "niveau": 4,
+    "texte": "INTERDIT",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 6,
+    "niveau": 1,
+    "texte": "SÉCURISÉ",
+    "couleur": "menthe"
+   }
+  ]
+ },
+ "accessoires": [
+  {
+   "phrase": 0,
+   "fin": 1,
+   "picto": "telephone",
+   "cote": "gauche",
+   "barre": true
+  }
+ ],
+ "cartes": [
+  {
+   "type": "chiffre",
+   "phrase": 3,
+   "valeur": "135 €",
+   "compteur": true,
+   "texte": "D'AMENDE",
+   "couleur": "rouge"
+  },
+  {
+   "type": "etude",
+   "phrase": 4,
+   "titre": "SÉCURITÉ ROUTIÈRE",
+   "coin": "FR",
+   "picto": "telephone",
+   "texte": "RISQUE D'ACCIDENT ×3",
+   "tampon": "MÊME EN KIT"
+  },
+  {
+   "type": "conseil",
+   "phrase": 6,
+   "quand": "range",
+   "picto": "telephone",
+   "texte": "RANGE TON TÉLÉPHONE",
+   "couleur": "menthe"
+  }
+ ],
+ "num": 17,
+ "accroche": "ÉCOUTEURS AU VOLANT :|*135 €*",
+ "scene": "route",
+ "potentiel": 4,
+ "voix": "homme",
+ "montage": "papier",
+ "publie_le": "2026-12-20T16:49:10+01:00",
+ "url": "https://www.instagram.com/reel/DhLQu-gCpog/"
+}
