@@ -3,7 +3,7 @@
  "categorie": "voiture",
  "theme": "PNEUS",
  "titre": "En montagne, seul le logo 3 pics et flocon compte",
- "script": "Tes pneus quatre saisons ne suffisent peut-être *pas* en montagne. Du premier novembre au trente et un mars, des communes de *trente-quatre* départements imposent pneus hiver ou chaînes. Selon Service Public, seuls les pneus avec le logo _montagne à trois pics_ et un flocon sont admis. Les pneus quatre saisons sans ce logo ne comptent *pas* comme pneus hiver. Avant de partir au ski, _vérifie le flanc_ de tes pneus, ou prends des chaînes. Abonne-toi pour plus de tips. Et la prochaine fois que tu pars à la montagne, souviens-toi :",
+ "script": "Juste pour rappel, jusqu'au trente et un mars, les règles *changent* en montagne. Du premier novembre au trente et un mars, des communes de *trente-quatre* départements imposent pneus hiver ou chaînes. Selon Service Public, seuls les pneus avec le logo _montagne à trois pics_ et un flocon sont admis. Les pneus quatre saisons sans ce logo ne comptent *pas* comme pneus hiver. Avant de partir au ski, _vérifie le flanc_ de tes pneus, ou prends des chaînes. Abonne-toi pour plus de tips. Et la prochaine fois que tu pars à la montagne, souviens-toi :",
  "source_nom": "Service-Public.fr",
  "source_url": "https://www.service-public.gouv.fr/particuliers/actualites/A14389",
  "preuves": [
@@ -68,7 +68,8 @@
    "couleur": "menthe"
   }
  ],
- "accroche": "TES 4 SAISONS NE|*SUFFISENT PAS* ?",
+ "accroche": "JUSQU'AU 31 MARS,|LES RÈGLES *CHANGENT*",
  "potentiel": 3,
- "scene": "route"
+ "scene": "route",
+ "gabarit": "rappel"
 }

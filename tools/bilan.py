@@ -30,16 +30,25 @@ def categories():
     return C
 
 
+def gabarits():
+    """Type d'accroche par sujet : chez-toi, un-bon, rappel, ou « libre »."""
+    G = {}
+    for p in [*FF.glob("file/publies/*.json"), *FF.glob("ep*/episode.json")]:
+        try: e = json.load(open(p)); G[e["id"]] = e.get("gabarit") or "libre"
+        except (ValueError, KeyError): pass
+    return G
+
+
 def med(L, k):
     v = [x[k] for x in L if x.get(k) is not None]
     return st.median(v) if v else 0
 
 
 def reels():
-    C, R = categories(), []
+    C, A, R = categories(), gabarits(), []
     for x in ig_stats.fetch():
         t = dt.datetime.strptime(x["le"], "%Y-%m-%dT%H:%M:%S%z").astimezone(PARIS)
-        x.update(t=t, categorie=C.get(x["sujet"]), creneau="matin" if t.hour < 14 else "soir")
+        x.update(t=t, categorie=C.get(x["sujet"]), gabarit=A.get(x["sujet"]), creneau="matin" if t.hour < 14 else "soir")
         R.append(x)
     return R
 
@@ -79,7 +88,7 @@ def main():
     autres = {n: [x for x in tous if x["format"] == f and x["skip"] and now - x["t"] > MUR] for n, f in (("Schémas animés", "schema-auto"), ("8-bit", "pixel-auto"))}
     tous = [x for x in tous if x["format"] not in ("schema-auto", "pixel-auto")]   # séries à part : ne faussent pas la comparaison des fun facts
     R = [x for x in tous if x["t"] >= DEPUIS and now - x["t"] > MUR and x["skip"]]
-    C = {t: compare(R, k) for t, k in (("Voix", "voix"), ("Créneau", "creneau"), ("Catégorie", "categorie"))}
+    C = {t: compare(R, k) for t, k in (("Voix", "voix"), ("Créneau", "creneau"), ("Catégorie", "categorie"), ("Accroche", "gabarit"))}
     if "--consigne" in sys.argv:
         for t, (_, c, _) in C.items():
             if c and t == "Catégorie": print(f"- {t} : {c}. Penche vers la première, sans abandonner les autres.")

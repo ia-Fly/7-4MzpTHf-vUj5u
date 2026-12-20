@@ -3,7 +3,7 @@
  "categorie": "psycho",
  "theme": "COUPLE",
  "titre": "Le ratio magique du couple : 5 pour 1",
- "script": "Dans ton couple, un seul reproche *pèse plus lourd* que tu crois. C'est le ratio magique mis en évidence par le chercheur John Gottman. Pendant une dispute, les couples stables ont _cinq interactions positives_, ou plus, pour chaque négative. À un pour un, ou moins, le couple est au bord du *divorce*. Même un simple roulement d'yeux pèse lourd dans la balance. Le bon réflexe : pendant un conflit, glisse un _sourire_, une blague, un geste tendre. Abonne-toi pour plus de tips. Et la prochaine fois que vous vous disputez, souviens-toi :",
+ "script": "Un bon couple, c'est pas celui qui ne se *dispute* jamais. C'est le ratio magique mis en évidence par le chercheur John Gottman. Pendant une dispute, les couples stables ont _cinq interactions positives_, ou plus, pour chaque négative. À un pour un, ou moins, le couple est au bord du *divorce*. Même un simple roulement d'yeux pèse lourd dans la balance. Le bon réflexe : pendant un conflit, glisse un _sourire_, une blague, un geste tendre. Abonne-toi pour plus de tips. Et la prochaine fois que vous vous disputez, souviens-toi :",
  "source_nom": "The Gottman Institute",
  "source_url": "https://www.gottman.com/blog/the-magic-relationship-ratio-according-science/",
  "preuves": [
@@ -83,7 +83,8 @@
    "couleur": "menthe"
   }
  ],
- "accroche": "1 REPROCHE =|*5* GESTES TENDRES",
+ "accroche": "UN BON COUPLE|SE *DISPUTE* AUSSI",
  "potentiel": 5,
- "scene": "couple"
+ "scene": "couple",
+ "gabarit": "un-bon"
 }

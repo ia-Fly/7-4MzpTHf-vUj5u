@@ -3,7 +3,7 @@
  "categorie": "quotidien",
  "theme": "MAISON",
  "titre": "Les veilles cachées pèsent jusqu'à 15 % de la facture",
- "script": "Ta télé éteinte continue de te *coûter* de l'argent. Ce sont les veilles *cachées* : des appareils éteints, mais toujours branchés. Selon l'Ademe, elles pèsent jusqu'à *quinze pour cent* de ta facture d'électricité, hors chauffage et eau chaude. Informatique, multimédia, électroménager : tout ça consomme en silence. Le bon réflexe : _débranche_, ou coupe la multiprise. Abonne-toi pour plus de tips. Et la prochaine fois que tu éteins ta télé, souviens-toi :",
+ "script": "Quelqu'un chez toi éteint juste *la télé* avant d'aller dormir ? Ce sont les veilles *cachées* : des appareils éteints, mais toujours branchés. Selon l'Ademe, elles pèsent jusqu'à *quinze pour cent* de ta facture d'électricité, hors chauffage et eau chaude. Informatique, multimédia, électroménager : tout ça consomme en silence. Le bon réflexe : _débranche_, ou coupe la multiprise. Abonne-toi pour plus de tips. Et ce soir, en éteignant ta télé, demande-toi :",
  "source_nom": "UFC-Que Choisir · d'après l'ADEME",
  "source_url": "https://www.quechoisir.org/conseils-economies-d-energie-la-consommation-cachee-des-appareils-en-veille-n6967/",
  "preuves": [
@@ -67,7 +67,8 @@
    "couleur": "menthe"
   }
  ],
- "accroche": "TA TÉLÉ ÉTEINTE|*TE COÛTE*",
+ "accroche": "QUELQU'UN CHEZ TOI|ÉTEINT JUSTE *LA TÉLÉ* ?",
  "potentiel": 4,
- "scene": "personne"
+ "scene": "personne",
+ "gabarit": "chez-toi"
 }

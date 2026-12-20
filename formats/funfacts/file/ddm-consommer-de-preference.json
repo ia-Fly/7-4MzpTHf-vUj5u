@@ -3,7 +3,7 @@
  "categorie": "quotidien",
  "theme": "CUISINE",
  "titre": "« De préférence avant » ne veut pas dire périmé",
- "script": "Ce paquet de biscuits que tu jettes est peut-être encore *bon*. « À consommer jusqu'au », c'est la DLC : une date limite à respecter. Mais « à consommer _de préférence_ avant », c'est la DDM. Selon le ministère de l'Agriculture, une fois cette date passée, le produit ne présente _pas de danger_, il peut juste perdre en goût ou en texture. C'est le cas des gâteaux secs ou des boîtes de conserve. Le réflexe : avant de jeter, _lis_ la mention. Abonne-toi pour plus de tips. Et la prochaine fois que tu vides tes placards, souviens-toi :",
+ "script": "Quelqu'un chez toi regarde juste la *date* avant de jeter ? « À consommer jusqu'au », c'est la DLC : une date limite à respecter. Mais « à consommer _de préférence_ avant », c'est la DDM. Selon le ministère de l'Agriculture, une fois cette date passée, le produit ne présente _pas de danger_, il peut juste perdre en goût ou en texture. C'est le cas des gâteaux secs ou des boîtes de conserve. Le réflexe : avant de jeter, _lis_ la mention. Abonne-toi pour plus de tips. Et la prochaine fois que tu vides tes placards, demande-toi :",
  "source_nom": "Ministère de l'Agriculture",
  "source_url": "https://agriculture.gouv.fr/comment-conserver-les-aliments-dlc-ddm-quelle-difference",
  "preuves": [
@@ -50,7 +50,8 @@
    "couleur": "menthe"
   }
  ],
- "accroche": "NE LE *JETTE PAS*|TROP VITE",
+ "accroche": "QUELQU'UN CHEZ TOI|*JETTE* TROP VITE ?",
  "potentiel": 4,
- "scene": "personne"
+ "scene": "personne",
+ "gabarit": "chez-toi"
 }

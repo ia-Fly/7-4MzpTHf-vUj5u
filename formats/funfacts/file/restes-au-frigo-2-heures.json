@@ -3,7 +3,7 @@
  "categorie": "quotidien",
  "theme": "CUISINE",
  "titre": "Ton plat cuisiné : au frigo dans les 2 heures",
- "script": "Ton plat qui refroidit toute la soirée devient un *nid à bactéries*. Le ministère de l'Agriculture est clair : mets tes plats cuisinés au frigo _au plus tard deux heures_ après leur préparation. Plus ils restent à température ambiante, plus les *bactéries* se développent. Et avec elles, le risque d'*intoxication alimentaire*. L'astuce : répartis les grosses quantités dans _plusieurs petites boîtes_, elles refroidissent plus vite. Abonne-toi pour plus de tips. Et la prochaine fois que tu finis de cuisiner, souviens-toi :",
+ "script": "Quelqu'un chez toi laisse *refroidir* les plats toute la soirée avant de les mettre au frigo ? Le ministère de l'Agriculture est clair : mets tes plats cuisinés au frigo _au plus tard deux heures_ après leur préparation. Plus ils restent à température ambiante, plus les *bactéries* se développent. Et avec elles, le risque d'*intoxication alimentaire*. L'astuce : répartis les grosses quantités dans _plusieurs petites boîtes_, elles refroidissent plus vite. Abonne-toi pour plus de tips. Et la prochaine fois que tu finis de cuisiner, demande-toi :",
  "source_nom": "Ministère de l'Agriculture",
  "source_url": "https://agriculture.gouv.fr/cuisine-domicile-les-bons-gestes-dhygiene",
  "preuves": [
@@ -72,7 +72,8 @@
    "couleur": "menthe"
   }
  ],
- "accroche": "TES RESTES :|*2 HEURES* MAX",
+ "accroche": "QUELQU'UN CHEZ TOI|LAISSE *REFROIDIR* ?",
  "potentiel": 4,
- "scene": "personne"
+ "scene": "personne",
+ "gabarit": "chez-toi"
 }

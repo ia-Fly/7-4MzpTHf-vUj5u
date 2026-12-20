@@ -30,7 +30,7 @@ Champs : `id`, `categorie`, `theme` (1–2 mots en MAJUSCULES, affiché en haut)
 - **script** : français parlé, tutoiement, **55–75 mots** (≈ 20–25 s ; au-delà, les gens partent). Structure qui marche :
   accroche choc (phrase 0) → révélation → preuve chiffrée avec la source citée → détail concret → le bon réflexe →
   `Abonne-toi pour plus de tips.` (mot pour mot) → relance `Et la prochaine fois que …, souviens-toi :`
-  qui doit **reboucler grammaticalement sur la phrase 0** (la vidéo tourne en boucle).
+  (ou `demande-toi :` si la phrase 0 est une question) qui doit **reboucler grammaticalement sur la phrase 0** (la vidéo tourne en boucle).
   Mots en rouge : `*mot*` (danger, erreur, chiffre choc). Mots en vert : `_mot_` (le bon geste). Peu, mais bien choisis.
   Nombres **en lettres** dans le script (la voix les lit mieux) ; ils s'affichent en chiffres tout seuls.
   Attention : chaque « . », « ? » ou « ! » termine une phrase. Les index de phrase (0, 1, 2…) en dépendent.
@@ -43,6 +43,12 @@ Champs : `id`, `categorie`, `theme` (1–2 mots en MAJUSCULES, affiché en haut)
   **À viser** (27–41 % de départs) : un mécanisme caché de ton cerveau, de ton argent, de ton couple, de ton corps ou d'un objet,
   avec la réponse gardée pour la phrase 1 ou 2. Ex. « Les billets que tu as déjà retirés, ton cerveau les croit dépensés. »
   Au moins la moitié du lot sur psychologie, argent, couple, sommeil ou objet à secret ; une règle de sécurité seulement si elle surprend.
+- **gabarit** (facultatif) : trois débuts de phrase qui marchent ailleurs (demande de Matis, 19/12/2026). **Un scénario sur trois au plus**, seulement si la phrase reste
+  naturelle et vraie ; varie les trois, et change les mots à chaque fois. Écris alors le champ `gabarit` :
+  `chez-toi` : « Quelqu'un chez toi [geste banal] avant de [autre geste] ? » Le geste est l'erreur que la vidéo explique.
+  `un-bon` : « Un bon [couple, ami, patron…], c'est pas celui qui [idée reçue]. » La bonne réponse arrive plus loin dans le script, prouvée par la source.
+  `rappel` : « Juste pour rappel, [quand ou où], les règles changent [où]. » Uniquement pour une vraie règle, en vigueur, sur une page officielle. Jamais de fausse urgence
+  ni de « demain » : la vidéo peut sortir plusieurs semaines après.
 - **accroche** : titre géant affiché dès la première image, lu sans le son. 1 ou 2 lignes séparées par `|`, 22 caractères max par
   ligne (viser 10–16), un mot fort entre `*…*`. Il donne envie de savoir la suite sans répéter mot à mot la voix, et **reste vrai**
   au regard de la source (pas d'exagération). Ex. `TON CONGÉLO|CONSOMME *+30 %*`.

@@ -6,7 +6,7 @@
   options : --offline (ne télécharge pas les sources)  --count (affiche seulement la taille de la file)
 
 Contrôles : champs obligatoires, catégorie connue, longueur (50–100 mots ; viser 55–75), accroche et potentiel, phrase d'abonnement, relance finale
-« souviens-toi : », pictos et objets éclatés existants, repères (phrase / quand) présents dans le script, doublons
+« souviens-toi : » (« demande-toi : » si l'accroche est une question), pictos et objets éclatés existants, repères (phrase / quand) présents dans le script, doublons
 (id, titre, titres ou scripts trop proches, même source + même preuve) avec tout ce qui a déjà existé, et SOURCE : la page répond et contient chaque mot-preuve (`preuves`).
 Code retour 0 si tout est bon, 1 sinon. Les pages téléchargées sont gardées en cache (~/studio-local/cache/sources).
 """
@@ -115,8 +115,11 @@ def check(path, ep, seen, offline=False):
         E.append("balisage * ou _ non fermé")
     if not any("abonne-toi pour plus de tips" in p.lower() for p in ph):
         E.append("phrase « Abonne-toi pour plus de tips. » absente")
-    if not ph or not norm(ph[-1]).endswith("souviens toi"):
-        E.append("la dernière phrase doit finir par « souviens-toi : » (relance de la boucle)")
+    fin = "demande toi" if ph and ph[0].endswith("?") else "souviens toi"     # une accroche en question reboucle sur « demande-toi : »
+    if not ph or not norm(ph[-1]).endswith(fin):
+        E.append(f"la dernière phrase doit finir par « {fin.replace(' ', '-')} : » (relance de la boucle)")
+    if ep.get("gabarit") not in (None, "chez-toi", "un-bon", "rappel"):
+        E.append(f"gabarit inconnu : {ep.get('gabarit')}")
     if len(ep["legende"]) > 2200 or "#" not in ep["legende"]:
         E.append("légende trop longue ou sans hashtag")
     if "IA" not in ep["legende"]:

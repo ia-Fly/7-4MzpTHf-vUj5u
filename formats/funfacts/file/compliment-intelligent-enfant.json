@@ -3,7 +3,7 @@
  "categorie": "famille",
  "theme": "ENFANTS",
  "titre": "« Tu es intelligent » peut freiner ton enfant",
- "script": "Dire à ton enfant qu'il est intelligent peut le *freiner*. Des psychologues ont félicité des écoliers après une série de problèmes. À certains : *tu dois être intelligent*. À d'autres : _tu as dû beaucoup travailler_. Ensuite, ceux félicités pour leur intelligence choisissaient bien plus souvent les problèmes *faciles*. Le bon réflexe : félicite _l'effort_, pas le talent. Abonne-toi pour plus de tips. Et la prochaine fois que tu complimentes ton enfant, souviens-toi :",
+ "script": "Un bon compliment, c'est pas celui qui dit à ton enfant qu'il est *intelligent*. Des psychologues ont félicité des écoliers après une série de problèmes. À certains : *tu dois être intelligent*. À d'autres : _tu as dû beaucoup travailler_. Ensuite, ceux félicités pour leur intelligence choisissaient bien plus souvent les problèmes *faciles*. Le bon réflexe : félicite _l'effort_, pas le talent. Abonne-toi pour plus de tips. Et la prochaine fois que tu complimentes ton enfant, souviens-toi :",
  "source_nom": "Lumen Learning (manuel de psychologie) · Mueller & Dweck (1998)",
  "source_url": "https://courses.lumenlearning.com/waymaker-psychology/chapter/psychology-in-real-life-growth-mindsets/",
  "preuves": [
@@ -12,7 +12,7 @@
   "far more likely to choose easy problems"
  ],
  "legende": "Le compliment « tu es intelligent » n'aide pas forcément ton enfant 🧠\nÉtude Mueller & Dweck (1998) : les enfants félicités pour leur intelligence choisissaient bien plus souvent les problèmes faciles que ceux félicités pour leurs efforts.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#parentalité #enfants #éducation #psychologie #lesaviezvous",
- "accroche": "LE COMPLIMENT|QUI *FREINE*",
+ "accroche": "UN BON COMPLIMENT,|C'EST *PAS ÇA*",
  "potentiel": 5,
  "scene": "personne",
  "hero": {
@@ -21,18 +21,74 @@
  "hud": {
   "label": "AUDACE",
   "etats": [
-   {"phrase": 0, "niveau": 3, "texte": "?", "couleur": "blanc"},
-   {"phrase": 4, "quand": "faciles", "niveau": 1, "texte": "FREINÉE", "couleur": "rouge"},
-   {"phrase": 5, "niveau": 5, "texte": "LIBRE", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 3,
+    "texte": "?",
+    "couleur": "blanc"
+   },
+   {
+    "phrase": 4,
+    "quand": "faciles",
+    "niveau": 1,
+    "texte": "FREINÉE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 5,
+    "niveau": 5,
+    "texte": "LIBRE",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 2, "fin": 2, "picto": "bulle", "cote": "gauche"},
-  {"phrase": 3, "fin": 3, "picto": "bulle", "cote": "droite"}
+  {
+   "phrase": 2,
+   "fin": 2,
+   "picto": "bulle",
+   "cote": "gauche"
+  },
+  {
+   "phrase": 3,
+   "fin": 3,
+   "picto": "bulle",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "comparaison", "phrase": 3, "gauche": {"picto": "cerveau", "label": "« INTELLIGENT »", "couleur": "rouge"}, "droite": {"picto": "muscle", "label": "« TRAVAILLÉ »", "couleur": "menthe"}},
-  {"type": "etude", "phrase": 4, "quand": "faciles", "titre": "MUELLER & DWECK", "coin": "1998", "picto": "document", "texte": "CHOIX DES PROBLÈMES", "tampon": "FACILES"},
-  {"type": "conseil", "phrase": 5, "quand": "l'effort", "picto": "check", "texte": "FÉLICITE L'EFFORT", "couleur": "menthe"}
- ]
+  {
+   "type": "comparaison",
+   "phrase": 3,
+   "gauche": {
+    "picto": "cerveau",
+    "label": "« INTELLIGENT »",
+    "couleur": "rouge"
+   },
+   "droite": {
+    "picto": "muscle",
+    "label": "« TRAVAILLÉ »",
+    "couleur": "menthe"
+   }
+  },
+  {
+   "type": "etude",
+   "phrase": 4,
+   "quand": "faciles",
+   "titre": "MUELLER & DWECK",
+   "coin": "1998",
+   "picto": "document",
+   "texte": "CHOIX DES PROBLÈMES",
+   "tampon": "FACILES"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "l'effort",
+   "picto": "check",
+   "texte": "FÉLICITE L'EFFORT",
+   "couleur": "menthe"
+  }
+ ],
+ "gabarit": "un-bon"
 }
