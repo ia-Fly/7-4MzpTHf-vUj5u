@@ -15,22 +15,81 @@
  "accroche": "UN AMI PROCHE|= *200 HEURES*",
  "potentiel": 5,
  "scene": "groupe",
- "hero": {"picto": "groupe"},
+ "hero": {
+  "picto": "groupe"
+ },
  "hud": {
   "label": "AMITIÉ",
   "etats": [
-   {"phrase": 2, "quand": "copains", "niveau": 2, "texte": "COPAINS", "couleur": "blanc"},
-   {"phrase": 2, "quand": "devenir amis,", "niveau": 3, "texte": "AMIS", "couleur": "blanc"},
-   {"phrase": 2, "quand": "amis proches", "niveau": 5, "texte": "PROCHES", "couleur": "menthe"}
+   {
+    "phrase": 2,
+    "quand": "copains",
+    "niveau": 2,
+    "texte": "COPAINS",
+    "couleur": "blanc"
+   },
+   {
+    "phrase": 2,
+    "quand": "devenir amis,",
+    "niveau": 3,
+    "texte": "AMIS",
+    "couleur": "blanc"
+   },
+   {
+    "phrase": 2,
+    "quand": "amis proches",
+    "niveau": 5,
+    "texte": "PROCHES",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 1, "quand": "calcul", "fin": 1, "picto": "horloge", "cote": "droite"},
-  {"phrase": 4, "fin": 4, "picto": "coeur", "cote": "gauche", "couleur": "menthe"}
+  {
+   "phrase": 1,
+   "quand": "calcul",
+   "fin": 1,
+   "picto": "horloge",
+   "cote": "droite"
+  },
+  {
+   "phrase": 4,
+   "fin": 4,
+   "picto": "coeur",
+   "cote": "gauche",
+   "couleur": "menthe"
+  }
  ],
  "cartes": [
-  {"type": "etude", "phrase": 1, "titre": "UNIV. DU KANSAS", "coin": "2018", "picto": "document", "texte": "HEURES ENSEMBLE", "tampon": "200 H"},
-  {"type": "chiffre", "phrase": 2, "quand": "amis proches", "valeur": "200", "compteur": true, "titre": "HEURES", "texte": "POUR UN AMI PROCHE", "couleur": "rouge"},
-  {"type": "conseil", "phrase": 4, "quand": "passe du temps", "picto": "horloge", "texte": "PASSE DU TEMPS", "couleur": "menthe"}
- ]
+  {
+   "type": "etude",
+   "phrase": 1,
+   "titre": "UNIV. DU KANSAS",
+   "coin": "2018",
+   "picto": "document",
+   "texte": "HEURES ENSEMBLE",
+   "tampon": "200 H"
+  },
+  {
+   "type": "chiffre",
+   "phrase": 2,
+   "quand": "amis proches",
+   "valeur": "200",
+   "compteur": true,
+   "titre": "HEURES",
+   "texte": "POUR UN AMI PROCHE",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "quand": "passe du temps",
+   "picto": "horloge",
+   "texte": "PASSE DU TEMPS",
+   "couleur": "menthe"
+  }
+ ],
+ "num": 22,
+ "voix": "femme",
+ "montage": "affiche"
 }

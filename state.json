@@ -1065,6 +1065,13 @@
         "categorie": "voiture",
         "duree_s": 20.9,
         "pret_le": "2026-12-20T10:12:21+01:00"
+      },
+      {
+        "id": "ami-proche-200-heures",
+        "ep": "22",
+        "categorie": "psycho",
+        "duree_s": 22.6,
+        "pret_le": "2026-12-20T18:12:30+01:00"
       }
     ],
     "echecs": [
