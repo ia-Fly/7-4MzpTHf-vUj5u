@@ -432,6 +432,20 @@
       "media_id": "18020908889969291",
       "auto": true,
       "voix": "femme"
+    },
+    {
+      "date": "2026-12-20",
+      "network": "instagram",
+      "id": "bebe-pleure-2-a-3-heures",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "18",
+      "duration_s": 27.7,
+      "time": "09:36 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhKfO5Aiif-/",
+      "media_id": "18132460859486225",
+      "auto": true,
+      "voix": "femme"
     }
   ],
   "votes": {
@@ -1009,14 +1023,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "bebe-pleure-2-a-3-heures",
-        "ep": "18",
-        "categorie": "famille",
-        "duree_s": 27.7,
-        "pret_le": "2026-12-19T16:43:39+01:00",
-        "voix": "femme"
-      },
       {
         "id": "ecouteurs-volant-interdits",
         "ep": "17",

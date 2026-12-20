@@ -1,0 +1,85 @@
+{
+ "id": "bebe-pleure-2-a-3-heures",
+ "categorie": "famille",
+ "theme": "BÉBÉ",
+ "titre": "Un bébé peut pleurer 2 à 3 heures par jour",
+ "script": "Un bébé en bonne santé peut pleurer jusqu'à *trois heures* par jour. Selon l'Assurance maladie, deux à trois heures de pleurs par jour, c'est _normal_. Faim, couche humide, inconfort, besoin d'un câlin, fatigue : les raisons sont nombreuses. Pour le calmer, prends-le dans tes bras, frotte doucement son ventre, baisse la lumière. Si tu sens la colère monter, _fais-toi aider_. On ne doit *jamais* secouer un bébé : ça abîme son *cerveau*. Abonne-toi pour plus de tips. Et la prochaine fois que ton bébé pleure sans s'arrêter, souviens-toi :",
+ "source_nom": "ameli.fr (Assurance maladie)",
+ "source_url": "https://www.ameli.fr/assure/sante/urgence/bebe-enfant/syndrome-bebe-secoue",
+ "preuves": [
+  "peut pleurer 2 à 3 heures par jour",
+  "Secouer fortement un bébé abime le cerveau",
+  "frottez-lui doucement le ventre"
+ ],
+ "legende": "Un bébé en bonne santé peut pleurer 2 à 3 heures par jour 👶\nC'est normal. Si tu sens la colère monter, fais-toi aider : on ne secoue jamais un bébé (Assurance maladie).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#parents #bébé #famille #parentalité #lesaviezvous",
+ "hero": {
+  "picto": "coeur"
+ },
+ "hud": {
+  "label": "TENSION",
+  "etats": [
+   {
+    "phrase": 0,
+    "niveau": 4,
+    "texte": "PLEURS",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 1,
+    "niveau": 2,
+    "texte": "NORMAL",
+    "couleur": "menthe"
+   },
+   {
+    "phrase": 4,
+    "niveau": 1,
+    "texte": "SOUTIEN",
+    "couleur": "menthe"
+   }
+  ]
+ },
+ "accessoires": [
+  {
+   "phrase": 3,
+   "quand": "lumière",
+   "fin": 3,
+   "picto": "lune",
+   "cote": "droite"
+  }
+ ],
+ "cartes": [
+  {
+   "type": "chiffre",
+   "phrase": 1,
+   "quand": "normal",
+   "valeur": "3 h",
+   "compteur": true,
+   "titre": "ASSURANCE MALADIE",
+   "texte": "PLEURS/JOUR : NORMAL",
+   "couleur": "menthe"
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "quand": "aider",
+   "picto": "groupe",
+   "texte": "FAIS-TOI AIDER",
+   "couleur": "menthe"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "jamais",
+   "picto": "alerte",
+   "texte": "NE JAMAIS SECOUER",
+   "couleur": "rouge"
+  }
+ ],
+ "num": 18,
+ "accroche": "BÉBÉ PLEURE *3 H* ?|C'EST _NORMAL_",
+ "scene": "personne",
+ "potentiel": 4,
+ "voix": "femme",
+ "publie_le": "2026-12-20T09:36:34+01:00",
+ "url": "https://www.instagram.com/reel/DhKfO5Aiif-/"
+}
