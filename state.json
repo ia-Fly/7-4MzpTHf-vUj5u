@@ -1052,6 +1052,13 @@
         "categorie": "quotidien",
         "duree_s": 29.7,
         "pret_le": "2026-12-19T22:12:48+01:00"
+      },
+      {
+        "id": "fleche-jauge-cote-reservoir",
+        "ep": "21",
+        "categorie": "voiture",
+        "duree_s": 20.9,
+        "pret_le": "2026-12-20T10:12:21+01:00"
       }
     ],
     "echecs": [

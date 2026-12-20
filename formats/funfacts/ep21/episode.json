@@ -21,17 +21,67 @@
  "hud": {
   "label": "TRAPPE",
   "etats": [
-   {"phrase": 0, "niveau": 1, "texte": "OÙ ?", "couleur": "blanc"},
-   {"phrase": 2, "niveau": 5, "texte": "TROUVÉE", "couleur": "menthe"},
-   {"phrase": 4, "quand": "mentir", "niveau": 2, "texte": "PIÈGE", "couleur": "rouge"},
-   {"phrase": 5, "niveau": 5, "texte": "FLÈCHE", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 1,
+    "texte": "OÙ ?",
+    "couleur": "blanc"
+   },
+   {
+    "phrase": 2,
+    "niveau": 5,
+    "texte": "TROUVÉE",
+    "couleur": "menthe"
+   },
+   {
+    "phrase": 4,
+    "quand": "mentir",
+    "niveau": 2,
+    "texte": "PIÈGE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 5,
+    "niveau": 5,
+    "texte": "FLÈCHE",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 1, "quand": "flèche", "fin": 2, "picto": "cible", "cote": "droite"}
+  {
+   "phrase": 1,
+   "quand": "flèche",
+   "fin": 2,
+   "picto": "cible",
+   "cote": "droite"
+  }
  ],
  "cartes": [
-  {"type": "chiffre", "phrase": 3, "quand": "un conducteur sur dix", "valeur": "1 SUR 10", "titre": "AAA", "texte": "LA CONNAÎT", "couleur": "rouge"},
-  {"type": "comparaison", "phrase": 5, "gauche": {"picto": "check", "label": "FLÈCHE", "couleur": "menthe"}, "droite": {"picto": "croix", "label": "TUYAU", "couleur": "rouge"}}
- ]
+  {
+   "type": "chiffre",
+   "phrase": 3,
+   "quand": "un conducteur sur dix",
+   "valeur": "1 SUR 10",
+   "titre": "AAA",
+   "texte": "LA CONNAÎT",
+   "couleur": "rouge"
+  },
+  {
+   "type": "comparaison",
+   "phrase": 5,
+   "gauche": {
+    "picto": "check",
+    "label": "FLÈCHE",
+    "couleur": "menthe"
+   },
+   "droite": {
+    "picto": "croix",
+    "label": "TUYAU",
+    "couleur": "rouge"
+   }
+  }
+ ],
+ "num": 21,
+ "voix": "homme"
 }
