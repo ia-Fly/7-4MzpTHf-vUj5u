@@ -46,7 +46,7 @@ import contextlib
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from voix_choix import choisir  # noqa: E402
-import rotation
+import montage, rotation
 
 
 @contextlib.contextmanager
@@ -129,12 +129,13 @@ def prepare():
         r = sh([sys.executable, "tools/queue_check.py", str(p)], check=False, timeout=300)
         if r.returncode:
             reject(p, r.stdout); git_push([FILE], f"Fun facts auto : rejet de {p.stem} (contrôle du scénario)"); continue
-        n = max([k for k, _ in ep_dirs()] + [0]) + 1
+        n = max([k for k, _ in ep_dirs()] + [0]) + 1; passe = montage.recents()
         N = f"{n:02d}"; d = FF / f"ep{N}"; d.mkdir()
         ep = json.load(open(p)); ep["num"] = n
         ep["voix"], why = choisir(ep)              # homme ou femme selon le sujet
+        ep["montage"] = montage.choisir(ep, passe)  # jamais deux fois le même habillage à la suite
         json.dump(ep, open(d / "episode.json", "w"), ensure_ascii=False, indent=1)
-        log(f"prepare : {p.stem} -> ep{N} ({ep['categorie']}, voix {ep['voix']} : {why})")
+        log(f"prepare : {p.stem} -> ep{N} ({ep['categorie']}, voix {ep['voix']} : {why}, montage {ep['montage']})")
         try:
             t0 = time.time()
             sh(["make", "-C", str(FF), f"N={N}", f"ep{N}/build/final.mp4"], timeout=3 * 3600)

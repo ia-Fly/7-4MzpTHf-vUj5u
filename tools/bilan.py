@@ -4,7 +4,7 @@
   python3 tools/bilan.py              écrit ~/studio-local/stats/bilans/AAAA-MM-JJ.md et l'affiche (timer funfacts-bilan, dimanche 18 h)
   python3 tools/bilan.py --consigne   conclusions fiables seulement, ajoutées à la consigne de recharge (refill.sh)
 
-Compare voix, créneau et catégorie sur les Reels de plus de 48 h sortis depuis DEPUIS (nouvelle formule). Une différence n'est
+Compare voix, créneau, catégorie, accroche et montage sur les Reels de plus de 48 h sortis depuis DEPUIS (nouvelle formule). Une différence n'est
 annoncée qu'avec au moins MINI vidéos de chaque côté ET un écart d'au moins ECART points de départs avant 3 s ; même alors, c'est
 une tendance, pas une preuve. Rien n'est écrit dans le dépôt (il est public).
 """
@@ -39,16 +39,25 @@ def gabarits():
     return G
 
 
+def montages():
+    """Habillage par sujet (tools/montage.py)."""
+    M = {}
+    for p in [*FF.glob("file/publies/*.json"), *FF.glob("ep*/episode.json")]:
+        try: e = json.load(open(p)); M[e["id"]] = e.get("montage") or "nuit"
+        except (ValueError, KeyError): pass
+    return M
+
+
 def med(L, k):
     v = [x[k] for x in L if x.get(k) is not None]
     return st.median(v) if v else 0
 
 
 def reels():
-    C, A, R = categories(), gabarits(), []
+    C, A, M, R = categories(), gabarits(), montages(), []
     for x in ig_stats.fetch():
         t = dt.datetime.strptime(x["le"], "%Y-%m-%dT%H:%M:%S%z").astimezone(PARIS)
-        x.update(t=t, categorie=C.get(x["sujet"]), gabarit=A.get(x["sujet"]), creneau="matin" if t.hour < 14 else "soir")
+        x.update(t=t, categorie=C.get(x["sujet"]), gabarit=A.get(x["sujet"]), montage=M.get(x["sujet"]), creneau="matin" if t.hour < 14 else "soir")
         R.append(x)
     return R
 
@@ -88,7 +97,7 @@ def main():
     autres = {n: [x for x in tous if x["format"] == f and x["skip"] and now - x["t"] > MUR] for n, f in (("Schémas animés", "schema-auto"), ("8-bit", "pixel-auto"))}
     tous = [x for x in tous if x["format"] not in ("schema-auto", "pixel-auto")]   # séries à part : ne faussent pas la comparaison des fun facts
     R = [x for x in tous if x["t"] >= DEPUIS and now - x["t"] > MUR and x["skip"]]
-    C = {t: compare(R, k) for t, k in (("Voix", "voix"), ("Créneau", "creneau"), ("Catégorie", "categorie"), ("Accroche", "gabarit"))}
+    C = {t: compare(R, k) for t, k in (("Voix", "voix"), ("Créneau", "creneau"), ("Catégorie", "categorie"), ("Accroche", "gabarit"), ("Montage", "montage"))}
     if "--consigne" in sys.argv:
         for t, (_, c, _) in C.items():
             if c and t == "Catégorie": print(f"- {t} : {c}. Penche vers la première, sans abandonner les autres.")

@@ -50,6 +50,11 @@ Ancienne règle : Cadence cible via API : 5 vidéos/jour au départ (Matis, 18/1
 - Carte d'abonnement compacte : la scène reste visible. Scripts de 55–75 mots.
 - `potentiel` (1–5) : dans chaque catégorie, le meilleur sujet sort en premier. `tools/ig_stats.py --resume` alimente chaque recharge.
 
+## Montages (Matis, 20/12/2026 : « toujours le même montage »)
+Cinq habillages complets qui tournent tout seuls, le moins récent passe : `nuit` (origine), `papier`, `plan`, `affiche`, `bd`. Choix : `tools/montage.py` ;
+couleurs : `engine/montages.css` ; mise en page : `MONTAGES` dans `engine/scene.js`. Le bilan du dimanche compare les montages.
+Nouveau code de dessin : toujours `var(--papier)`, `var(--signal)`…, jamais une couleur en dur. Regarder les 5 montages après chaque changement du moteur.
+
 ## Structure qui marche (ép. 01)
 Accroche choc 0-3 s (« Le signe n°1… ce n'est pas X ») → révélation (carte rouge) → preuve/chiffre (carte étude) → exemples concrets animés
 (gros plan) → message caché → antidote (menthe) → relance qui reboucle (« Alors la prochaine fois… souviens-toi : »).

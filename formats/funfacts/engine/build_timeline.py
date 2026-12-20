@@ -310,7 +310,8 @@ def main():
 
     tl = {"num": ep["num"], "theme": ep["theme"], "dur": DUR, "loop_t": LOOP_T, "fps": 30,
           "hero": ep.get("hero", {}), "caps": caps, "cards": cards, "acc": acc, "hud": hud, "cam": cam, "fx": fx, "trans": trans, "eclate": ecl,
-          "phrases": ph, "choc": choc, "fin0": fin0, "accroche": acr, "acr_b": acr_b, "scene": scene_de(ep)}
+          "phrases": ph, "choc": choc, "fin0": fin0, "accroche": acr, "acr_b": acr_b, "scene": scene_de(ep),
+          "montage": ep.get("montage", "nuit"), "variante": ep["num"] if ep.get("montage") else 0}
     json.dump(tl, open(out, "w"), ensure_ascii=False, indent=1)
     print(f"timeline : {DUR}s, {len(caps)} sous-titres, {len(cards)} cartes, {len(acc)} accessoires, {len(fx)} bruitages")
 

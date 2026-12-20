@@ -28,11 +28,11 @@ $(B)/timing.json: $(B)/voix.wav $(EP)/episode.json
 $(B)/timeline.json: $(EP)/episode.json $(B)/timing.json $(ENG)/build_timeline.py
 	$(PY) $(ENG)/build_timeline.py $(EP)/episode.json $(B)/timing.json $@
 
-$(B)/video.mp4: $(B)/timeline.json $(ENG)/scene.js $(ENG)/scenes.js $(ENG)/scene.html $(ENG)/style.css
+$(B)/video.mp4: $(B)/timeline.json $(ENG)/scene.js $(ENG)/scenes.js $(ENG)/scene.html $(ENG)/style.css $(ENG)/montages.css
 	$(PY) $(ENG)/render.py $< $@
 
 $(B)/mix.wav: $(B)/timeline.json $(B)/voix.wav $(MUSIC)
-	$(PY) $(ENG)/mix.py $(B)/timeline.json $(B)/voix.wav $@ --music $(MUSIC) --voice-only $(B)/voix_seule.wav
+	OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 $(PY) $(ENG)/mix.py $(B)/timeline.json $(B)/voix.wav $@ --music $(MUSIC) --voice-only $(B)/voix_seule.wav
 
 $(B)/final.mp4: $(B)/video.mp4 $(B)/mix.wav
 	ffmpeg -v error -y -i $(B)/video.mp4 -i $(B)/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -ar 48000 -movflags +faststart $@

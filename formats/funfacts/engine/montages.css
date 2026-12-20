@@ -1,0 +1,63 @@
+/* Montages (20/12/2026) : un habillage complet par vidéo, choisi par tools/montage.py. « nuit » = style.css seul.
+   Couleurs : --papier = trait et texte, --nuit = fond, --signal = alerte, --menthe = positif. */
+.frame { color: var(--papier); }
+
+/* ---------- papier : cahier d'écolier, sous-titres en HAUT, titre et cartes en BAS ---------- */
+.m-papier { --nuit: #F6F0E1; --nr: 246,240,225; --carte: #FFFDF6; --papier: #1D2433; --pr: 29,36,51; --graphite: #6B7080; --signal: #D92B1C; --menthe: #0B8457; --remp: #FFFDF6;
+  --corps: #BFD0EA; --corpsr: #F3B6A8; --tete: #FBE6CF; --chev: #4A342A; --trou: #1D2433; --lampe: #FFD866; --sol: #DDD5C0; --fen: #E4EEF7; --pup: #FFFDF6; --ombre: 0 0 22px #F6F0E1, 0 0 22px #F6F0E1; --ombre2: 0 0 26px #F6F0E1, 0 0 26px #F6F0E1; }
+.m-papier .band { top: 0; height: 1920px; -webkit-mask-image: none; background: linear-gradient(90deg, transparent 58px, rgba(217,43,28,0.35) 58px 61px, transparent 61px), repeating-linear-gradient(180deg, transparent 0 62px, rgba(70,110,190,0.22) 62px 64px); }
+.m-papier #fadeT, .m-papier #fadeB, .m-papier .vig { display: none; }
+.m-papier .mini .l { color: var(--papier); }
+.m-papier #cap { top: 345px; font-size: 120px; }
+.m-papier #cap .r, .m-papier #acr .r { background: linear-gradient(180deg, transparent 52%, #FFE25A 52% 92%, transparent 92%); }
+.m-papier #cap .g, .m-papier #acr .g { background: linear-gradient(180deg, transparent 52%, #BDF3D6 52% 92%, transparent 92%); }
+.m-papier #acr { top: 1275px; }
+.m-papier .card { top: auto; bottom: 400px; transform-origin: 50% 100%; }
+.m-papier .box, .m-papier .chip .in, .m-papier .bul { box-shadow: 10px 12px 0 rgba(29,36,51,0.16); border-color: var(--papier); }
+.m-papier #trans { top: 0; height: 1920px; }
+.m-papier #trans i:nth-child(1) { width: 1150px; margin-left: -575px; background: #FFFDF6; border-left: 5px solid var(--papier); border-right: 5px solid var(--papier); }
+
+/* ---------- plan : dessin technique bleu, objet seul en très grand ---------- */
+.m-plan { --nuit: #0A2C66; --nr: 10,44,102; --carte: #0D3579; --papier: #EAF2FF; --pr: 234,242,255; --graphite: #9DB8E6; --signal: #FFB12E; --menthe: #7CF7C9; --remp: #15458F; --trou: #0A2C66; --sol: #0D3579;
+  --ombre: 0 4px 0 rgba(3,16,44,0.7); --ombre2: 0 5px 0 rgba(3,16,44,0.8), 0 0 30px #0A2C66; }
+.m-plan .band { top: 0; height: 1920px; -webkit-mask-image: none; background: repeating-linear-gradient(0deg, rgba(234,242,255,0.16) 0 2px, transparent 2px 120px), repeating-linear-gradient(90deg, rgba(234,242,255,0.16) 0 2px, transparent 2px 120px),
+  repeating-linear-gradient(0deg, rgba(234,242,255,0.06) 0 1px, transparent 1px 24px), repeating-linear-gradient(90deg, rgba(234,242,255,0.06) 0 1px, transparent 1px 24px); }
+.m-plan #fadeT, .m-plan #fadeB, .m-plan .vig, .m-plan #sol, .m-plan #ombre { display: none; }
+.m-plan #cap { top: 1350px; font-family: 'JB Mono'; font-weight: 800; font-size: 84px; letter-spacing: -0.02em; }
+.m-plan #capIn { background: var(--papier); color: #0A2C66; padding: 14px 30px 18px; text-shadow: none; }
+.m-plan #cap .r { color: #C43A00; } .m-plan #cap .g { color: #00734A; }
+.m-plan .box, .m-plan .chip .in { border-style: dashed; border-width: 4px; }
+.m-plan #btn { color: #0A2C66; } .m-plan #btn.done { color: var(--menthe); }
+.m-plan #trans { top: 330px; height: 980px; }
+.m-plan #trans i { top: 0; bottom: auto; left: 0; margin: 0 !important; width: 1080px !important; }
+.m-plan #trans i:nth-child(1) { height: 8px; background: var(--menthe); box-shadow: 0 0 40px 10px rgba(124,247,201,0.7); }
+.m-plan #trans i:nth-child(2) { height: 0; }
+
+/* ---------- affiche : texte géant empilé, le fond change de couleur à chaque phrase ---------- */
+.m-affiche #fadeT, .m-affiche #fadeB, .m-affiche .vig, .m-affiche .band, .m-affiche #sol, .m-affiche #ombre { display: none; }
+.m-affiche { --ombre: none; --ombre2: none; background: var(--nuit); }
+.m-affiche.a-creme { --nuit: #EFE9DA; --nr: 239,233,218; --carte: #FFFDF6; --papier: #14151A; --pr: 20,21,26; --graphite: #63646C; --signal: #DB2F14; --menthe: #08794D; --remp: #FFFDF6; --sol: #E2DAC6; }
+.m-affiche.a-rouge { --nuit: #C92A12; --nr: 201,42,18; --carte: #17181C; --signal: #FFE04F; --menthe: #FFE04F; --graphite: #FFD9CF; --remp: #A51F0B; }
+.m-affiche.a-bleu { --nuit: #1B3FC4; --nr: 27,63,196; --carte: #10131F; --signal: #FFE04F; --menthe: #FFE04F; --graphite: #C9D4FF; --remp: #1531A0; }
+.m-affiche.a-vert { --nuit: #0A6446; --nr: 10,100,70; --carte: #101915; --signal: #FFE04F; --menthe: #FFE04F; --graphite: #BFE8D8; --remp: #084F37; }
+.m-affiche #cap { top: 1000px; height: 500px; display: flex; align-items: center; justify-content: center; font-family: 'Anton'; font-weight: 400; font-size: 100px; letter-spacing: 0; }
+.m-affiche #capIn > div { line-height: 1.2; } .m-affiche #capIn span { display: inline-block; } .m-affiche #cap b { font-weight: 400; }
+.m-affiche .card { transform-origin: 50% 0; }
+.m-affiche.a-rouge #btn, .m-affiche.a-bleu #btn, .m-affiche.a-vert #btn { color: #14151A; }
+.m-affiche #btn.done { color: var(--menthe); }
+
+/* ---------- bd : case de bande dessinée, jaune à pois, bulles blanches, cadre qui bascule ---------- */
+.m-bd { --nuit: #FFC92E; --nr: 255,201,46; --carte: #FFFDF4; --papier: #16130E; --pr: 22,19,14; --graphite: #3A2F10; --signal: #D4161C; --menthe: #0A7A45; --remp: #FFFDF4;
+  --corps: #3C7BEA; --corpsr: #F0574A; --tete: #FFDDBB; --chev: #4B2A17; --trou: #16130E; --lampe: #F0574A; --sol: #E39B12; --fen: #BFE6FF; --ombre: none; --pup: #FFFDF4;
+  --ombre2: 7px 0 0 #FFFDF4, -7px 0 0 #FFFDF4, 0 7px 0 #FFFDF4, 0 -7px 0 #FFFDF4, 5px 5px 0 #FFFDF4, -5px 5px 0 #FFFDF4, 5px -5px 0 #FFFDF4, -5px -5px 0 #FFFDF4, 12px 14px 0 #16130E; }
+.m-bd .band { top: 0; height: 1920px; -webkit-mask-image: none; background: radial-gradient(circle at 50% 50%, rgba(240,120,20,0.42) 0 9px, transparent 10px) 0 0 / 42px 42px; }
+.m-bd #fadeT, .m-bd #fadeB, .m-bd .vig { display: none; }
+.m-bd .dot { background: var(--signal); box-shadow: none; }
+.m-bd #cap { top: 1335px; font-size: 108px; }
+.m-bd #capIn { background: #FFFDF4; border: 7px solid var(--papier); border-radius: 22px; padding: 14px 34px 18px; box-shadow: 10px 10px 0 var(--papier); }
+.m-bd .box, .m-bd .chip .in, .m-bd .bul { border: 7px solid var(--papier); border-radius: 18px; box-shadow: 10px 10px 0 var(--papier); }
+.m-bd .bul:after { bottom: -51px; border-top-color: var(--papier); }
+.m-bd #trans { top: 0; height: 1920px; }
+.m-bd #trans i:nth-child(1) { width: 300px; margin-left: -150px; background: var(--papier); }
+.m-bd #trans i:nth-child(2) { width: 420px; margin-left: -210px; background: var(--signal); }
+.m-bd #trans i:nth-child(3) { width: 180px; margin-left: -90px; background: #FFFDF4; }
