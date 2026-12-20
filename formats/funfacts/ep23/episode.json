@@ -68,5 +68,8 @@
  ],
  "accroche": "*30 CM* D'EAU|T'EMPORTENT",
  "potentiel": 5,
- "scene": "route"
+ "scene": "route",
+ "num": 23,
+ "voix": "homme",
+ "montage": "papier"
 }
