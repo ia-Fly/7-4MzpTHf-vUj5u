@@ -460,6 +460,20 @@
       "media_id": "17950500021383097",
       "auto": true,
       "voix": "homme"
+    },
+    {
+      "date": "2026-12-20",
+      "network": "instagram",
+      "id": "aide-domicile-accidents",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "14",
+      "duration_s": 26.7,
+      "time": "20:05 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhLnOJOC6Zv/",
+      "media_id": "18028802669708455",
+      "auto": true,
+      "voix": "femme"
     }
   ],
   "votes": {
@@ -1037,14 +1051,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "aide-domicile-accidents",
-        "ep": "14",
-        "categorie": "metiers",
-        "duree_s": 26.7,
-        "pret_le": "2026-12-18T20:44:36+01:00",
-        "voix": "femme"
-      },
       {
         "id": "code-oeuf-premier-chiffre",
         "ep": "19",

@@ -1,0 +1,90 @@
+{
+ "id": "aide-domicile-accidents",
+ "categorie": "metiers",
+ "theme": "MÉTIER",
+ "titre": "Aide à domicile : 3 fois plus d'accidents du travail",
+ "script": "Le métier qui fait le plus mal au corps, ce n'est pas celui que tu crois. C'est aide à domicile. Selon l'INRS, en deux mille vingt et un, ce secteur comptait *quatre-vingt-dix-sept virgule sept* accidents du travail pour mille salariés. Tous secteurs confondus, c'est *trente et un*. Plus de trois fois plus. En France, un accident du travail sur deux est lié aux _manutentions_ manuelles. Le réflexe des pros : se former aux _aides techniques_ de transfert. Abonne-toi pour plus de tips. Et la prochaine fois que tu croises une aide à domicile, souviens-toi :",
+ "source_nom": "INRS · Travail & Sécurité",
+ "source_url": "https://www.inrs.fr/dam/inrs/CataloguePapier/TS/TI-TS851page12.pdf",
+ "preuves": [
+  "aide à domicile était de 97,7 accidents pour 1 000 salariés au niveau national contre 31 tous secteurs confondus",
+  "un AT sur deux est lié aux manutentions manuelles",
+  "aides techniques"
+ ],
+ "legende": "Aide à domicile : 97,7 accidents du travail pour 1 000 salariés en 2021, contre 31 tous secteurs confondus 🏠\nPlus de 3 fois plus (INRS).\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#métier #aideàdomicile #travail #santé #lesaviezvous",
+ "hero": {
+  "picto": "personne"
+ },
+ "hud": {
+  "label": "RISQUE",
+  "etats": [
+   {
+    "phrase": 0,
+    "niveau": 2,
+    "texte": "CACHÉ",
+    "couleur": "blanc"
+   },
+   {
+    "phrase": 2,
+    "niveau": 5,
+    "texte": "ÉLEVÉ",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 6,
+    "niveau": 2,
+    "texte": "RÉDUIT",
+    "couleur": "menthe"
+   }
+  ]
+ },
+ "accessoires": [
+  {
+   "phrase": 1,
+   "fin": 1,
+   "picto": "maison",
+   "cote": "droite"
+  }
+ ],
+ "cartes": [
+  {
+   "type": "etude",
+   "phrase": 2,
+   "titre": "INRS",
+   "coin": "2021",
+   "picto": "document",
+   "texte": "ACCIDENTS/1000",
+   "tampon": "97,7"
+  },
+  {
+   "type": "comparaison",
+   "phrase": 3,
+   "gauche": {
+    "picto": "personne",
+    "label": "AIDE : 97,7",
+    "couleur": "rouge"
+   },
+   "droite": {
+    "picto": "groupe",
+    "label": "MOYENNE : 31",
+    "couleur": "blanc"
+   }
+  },
+  {
+   "type": "conseil",
+   "phrase": 6,
+   "quand": "aides",
+   "picto": "muscle",
+   "texte": "AIDES TECHNIQUES",
+   "couleur": "menthe"
+  }
+ ],
+ "num": 14,
+ "accroche": "CE MÉTIER : *3 FOIS*|PLUS D'ACCIDENTS",
+ "scene": "personne",
+ "potentiel": 3,
+ "voix": "femme",
+ "montage": "affiche",
+ "publie_le": "2026-12-20T20:05:38+01:00",
+ "url": "https://www.instagram.com/reel/DhLnOJOC6Zv/"
+}
