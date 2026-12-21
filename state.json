@@ -1092,6 +1092,13 @@
         "categorie": "probleme",
         "duree_s": 26.9,
         "pret_le": "2026-12-20T20:12:42+01:00"
+      },
+      {
+        "id": "pompiers-paris-feux-2-pourcent",
+        "ep": "24",
+        "categorie": "metiers",
+        "duree_s": 29.3,
+        "pret_le": "2026-12-21T10:12:46+01:00"
       }
     ],
     "echecs": [

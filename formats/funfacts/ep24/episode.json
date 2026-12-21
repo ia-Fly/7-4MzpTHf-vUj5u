@@ -55,5 +55,8 @@
  ],
  "accroche": "POMPIERS : LE FEU,|C'EST *2 %*",
  "potentiel": 5,
- "scene": "personne"
+ "scene": "personne",
+ "num": 24,
+ "voix": "homme",
+ "montage": "bd"
 }
