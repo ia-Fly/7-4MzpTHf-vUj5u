@@ -1,0 +1,103 @@
+{
+ "id": "code-oeuf-premier-chiffre",
+ "categorie": "objet",
+ "theme": "ŒUFS",
+ "titre": "Le 1er chiffre sur la coquille d'œuf",
+ "script": "Le petit chiffre tamponné sur ta coquille d'œuf te dit comment la poule a *vécu*. C'est le premier chiffre du code producteur, imprimé sur chaque œuf. Zéro, c'est _bio_. Un, c'est _plein air_. Deux, c'est au sol. Trois, c'est *en cage*. Juste après, FR indique que l'œuf a été produit en France. Ce code est sur l'œuf lui-même, pas seulement sur la boîte. Le réflexe : regarde _le premier chiffre_ avant d'acheter. Abonne-toi pour plus de tips. Et la prochaine fois que tu casses un œuf, souviens-toi :",
+ "source_nom": "DREETS Occitanie (DGCCRF) · étiquetage des œufs",
+ "source_url": "https://occitanie.dreets.gouv.fr/sites/occitanie.dreets.gouv.fr/IMG/pdf/direccte-oeuf.pdf",
+ "preuves": [
+  "premier chiffre du code 0 bio 1 plein air 2 au sol 3 en cage",
+  "le code du pays de production fr france",
+  "doivent etre individuellement"
+ ],
+ "legende": "Le 1er chiffre tamponné sur l'œuf = le mode d'élevage de la poule 🥚\n0 bio · 1 plein air · 2 au sol · 3 en cage. Ensuite FR = produit en France.\nRegarde-le avant d'acheter.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#courses #alimentation #astuce #lesaviezvous #consommation",
+ "hero": {
+  "picto": "loupe"
+ },
+ "hud": {
+  "label": "ÉLEVAGE",
+  "etats": [
+   {
+    "phrase": 2,
+    "niveau": 5,
+    "texte": "BIO",
+    "couleur": "menthe"
+   },
+   {
+    "phrase": 3,
+    "niveau": 4,
+    "texte": "PLEIN AIR",
+    "couleur": "menthe"
+   },
+   {
+    "phrase": 4,
+    "niveau": 2,
+    "texte": "AU SOL",
+    "couleur": "blanc"
+   },
+   {
+    "phrase": 5,
+    "niveau": 1,
+    "texte": "EN CAGE",
+    "couleur": "rouge"
+   }
+  ]
+ },
+ "accessoires": [
+  {
+   "phrase": 2,
+   "fin": 3,
+   "picto": "soleil",
+   "cote": "droite",
+   "couleur": "menthe"
+  },
+  {
+   "phrase": 5,
+   "fin": 5,
+   "picto": "cadenas",
+   "cote": "droite",
+   "couleur": "rouge"
+  }
+ ],
+ "cartes": [
+  {
+   "type": "etude",
+   "phrase": 1,
+   "titre": "DGCCRF · DREETS",
+   "coin": "FR",
+   "picto": "loupe",
+   "texte": "CODE PRODUCTEUR",
+   "tampon": "OBLIGATOIRE"
+  },
+  {
+   "type": "comparaison",
+   "phrase": 6,
+   "gauche": {
+    "picto": "soleil",
+    "label": "0-1 : DEHORS",
+    "couleur": "menthe"
+   },
+   "droite": {
+    "picto": "cadenas",
+    "label": "3 : EN CAGE",
+    "couleur": "rouge"
+   }
+  },
+  {
+   "type": "conseil",
+   "phrase": 8,
+   "picto": "loupe",
+   "texte": "LIS LE 1ER CHIFFRE",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "LE *CODE CACHÉ*|SUR TES ŒUFS",
+ "potentiel": 5,
+ "scene": "personne",
+ "num": 19,
+ "voix": "femme",
+ "montage": "bd",
+ "publie_le": "2026-12-21T09:32:48+01:00",
+ "url": "https://www.instagram.com/reel/DhNDl91iwzj/"
+}
