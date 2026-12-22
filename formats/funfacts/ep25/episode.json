@@ -1,0 +1,134 @@
+{
+ "id": "dede-porte-avion",
+ "titre": "Dédé ouvre la porte de l'avion en plein vol",
+ "voix": "homme",
+ "script": "Dédé ouvre la *porte* de l'avion en plein vol. Il va être aspiré ? Non ! Là-haut, l'air de la cabine pousse la porte contre l'avion, comme un _bouchon_. Pour l'ouvrir, il faudrait tirer près de _dix tonnes_. Personne n'a cette force. La porte reste *fermée*. Abonne-toi : au prochain épisode, Dédé fonce dans un *mur* !",
+ "source_nom": "Pilotes cités par Fortune et Live Science",
+ "source_url": "https://www.livescience.com/59750-can-you-open-plane-door-midflight.html",
+ "source_url_2": "https://fortune.com/2017/07/25/can-airplane-doors-open-mid-flight/",
+ "scene": "avion_reel.py",
+ "reperes": {
+  "porte": [
+   "porte",
+   0,
+   0
+  ],
+  "aspire": [
+   "aspiré",
+   0,
+   0
+  ],
+  "bouchon": [
+   "là-haut",
+   0,
+   0
+  ],
+  "tonnes": [
+   "dix",
+   0,
+   -0.1
+  ],
+  "force": [
+   "force",
+   0,
+   0
+  ],
+  "fermee": [
+   "fermée",
+   0,
+   0
+  ]
+ },
+ "etiquettes": [
+  [
+   "pression",
+   "L'AIR POUSSE",
+   "bouchon",
+   0.2,
+   "tonnes",
+   -0.35,
+   [
+    540,
+    300
+   ],
+   1
+  ],
+  [
+   "tonnes",
+   "≈ 10 TONNES",
+   "tonnes",
+   0.25,
+   "fermee",
+   -0.2,
+   [
+    540,
+    300
+   ],
+   1
+  ],
+  [
+   "porte",
+   "",
+   "fermee",
+   0.1,
+   "fin",
+   -0.1,
+   [
+    540,
+    300
+   ],
+   0
+  ]
+ ],
+ "sons": [
+  {
+   "type": "moteur",
+   "a": "debut",
+   "b": "dur",
+   "db": -0.05,
+   "g": 0.09,
+   "f": 1.4
+  },
+  {
+   "type": "vent",
+   "a": "debut",
+   "b": "dur",
+   "db": -0.05,
+   "g": 0.05,
+   "f": 2
+  },
+  {
+   "type": "choc",
+   "a": "porte",
+   "da": -0.2,
+   "g": 0.12,
+   "f": 2.5
+  },
+  {
+   "type": "cliquetis",
+   "a": "porte",
+   "b": "aspire",
+   "g": 0.06
+  },
+  {
+   "type": "cliquetis",
+   "a": "tonnes",
+   "b": "fermee",
+   "g": 0.07
+  },
+  {
+   "type": "choc",
+   "a": "fermee",
+   "g": 0.2,
+   "f": 1.5
+  }
+ ],
+ "y_soustitre": 1480,
+ "categorie": "voiture",
+ "theme": "DÉDÉ",
+ "legende": "Dédé tire sur la porte de l'avion en plein vol ✈️ Il va être aspiré ?\nEn altitude, la pression de la cabine plaque la porte contre l'avion : impossible de l'ouvrir à la main.\nAbonne-toi pour la suite 👉\n🤖 Vidéo réalisée avec l'IA\n#avion #lesaviezvous #science #crashtest #dede",
+ "num": 1,
+ "serie": "dede",
+ "bandeau": "LES CRASH TESTS DE DÉDÉ · 1",
+ "maquette": "d01"
+}

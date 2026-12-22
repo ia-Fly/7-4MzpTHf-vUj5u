@@ -1080,6 +1080,13 @@
     "par_jour": 4,
     "pret": [
       {
+        "id": "dede-porte-avion",
+        "ep": "25",
+        "categorie": "voiture",
+        "duree_s": 18.9,
+        "pret_le": "2026-12-22T17:32:19+01:00"
+      },
+      {
         "id": "fleche-jauge-cote-reservoir",
         "ep": "21",
         "categorie": "voiture",
