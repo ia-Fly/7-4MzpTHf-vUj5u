@@ -488,6 +488,20 @@
       "media_id": "18219031768366531",
       "auto": true,
       "voix": "femme"
+    },
+    {
+      "date": "2026-12-22",
+      "network": "instagram",
+      "id": "poulet-cru-ne-pas-laver",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "20",
+      "duration_s": 29.7,
+      "time": "09:01 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhPk0d-CoH-/",
+      "media_id": "18136028956687740",
+      "auto": true,
+      "voix": "femme"
     }
   ],
   "votes": {
@@ -1065,13 +1079,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "poulet-cru-ne-pas-laver",
-        "ep": "20",
-        "categorie": "quotidien",
-        "duree_s": 29.7,
-        "pret_le": "2026-12-19T22:12:48+01:00"
-      },
       {
         "id": "fleche-jauge-cote-reservoir",
         "ep": "21",

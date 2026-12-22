@@ -1,0 +1,86 @@
+{
+ "id": "poulet-cru-ne-pas-laver",
+ "categorie": "quotidien",
+ "theme": "CUISINE",
+ "titre": "Ne lave jamais ton poulet cru",
+ "script": "Laver ton poulet cru avant de le cuire, c'est une *erreur*. L'eau ne tue pas les bactéries : elle les *projette*. Selon l'agence sanitaire britannique, rincer le poulet éclabousse le campylobacter sur tes mains, ton plan de travail, tes vêtements et tes ustensiles. Et c'est la *première cause* d'intoxication alimentaire bactérienne au Royaume-Uni. Il suffit de *très peu* de bactéries pour tomber malade. Le bon geste : ne le lave pas, _cuis-le bien_, et lave-toi _les mains_. Abonne-toi pour plus de tips. Et la prochaine fois que tu prépares du poulet, souviens-toi :",
+ "source_nom": "Food Standards Agency (GOV.UK)",
+ "source_url": "https://www.gov.uk/government/publications/campylobacter/campylobacter",
+ "preuves": [
+  "washing raw chicken can spread campylobacter by splashing it onto hands, work surfaces, clothing and cooking equipment",
+  "main cause of bacterial food poisoning in the UK",
+  "low infective dose"
+ ],
+ "legende": "Ne lave pas ton poulet cru 🍗\nL'eau projette les bactéries (campylobacter) sur tes mains, ton plan de travail et tes ustensiles.\nC'est la 1re cause d'intoxication alimentaire bactérienne au Royaume-Uni. La cuisson, elle, les détruit.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#cuisine #hygiène #astuce #lesaviezvous #santé",
+ "hero": {
+  "picto": "assiette"
+ },
+ "hud": {
+  "label": "BACTÉRIES",
+  "etats": [
+   {
+    "phrase": 1,
+    "quand": "projette",
+    "niveau": 5,
+    "texte": "PROJETÉES",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 5,
+    "quand": "cuis-le",
+    "niveau": 1,
+    "texte": "DÉTRUITES",
+    "couleur": "menthe"
+   }
+  ]
+ },
+ "accessoires": [
+  {
+   "phrase": 2,
+   "fin": 2,
+   "picto": "goutte",
+   "cote": "droite",
+   "couleur": "rouge"
+  }
+ ],
+ "cartes": [
+  {
+   "type": "comparaison",
+   "phrase": 1,
+   "gauche": {
+    "picto": "goutte",
+    "label": "RINCER",
+    "couleur": "blanc"
+   },
+   "droite": {
+    "picto": "alerte",
+    "label": "ÇA PROJETTE",
+    "couleur": "rouge"
+   }
+  },
+  {
+   "type": "etude",
+   "phrase": 3,
+   "titre": "FOOD STANDARDS AGENCY",
+   "coin": "UK",
+   "picto": "document",
+   "texte": "1RE CAUSE BACTÉRIENNE",
+   "tampon": "OFFICIEL"
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "cuis-le",
+   "picto": "thermometre",
+   "texte": "CUIS-LE BIEN",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "NE *LAVE JAMAIS*|TON POULET",
+ "potentiel": 5,
+ "scene": "personne",
+ "num": 20,
+ "voix": "femme",
+ "publie_le": "2026-12-22T09:01:35+01:00",
+ "url": "https://www.instagram.com/reel/DhPk0d-CoH-/"
+}
