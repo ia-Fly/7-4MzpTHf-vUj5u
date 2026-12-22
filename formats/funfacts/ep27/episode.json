@@ -1,0 +1,125 @@
+{
+ "id": "dede-micro-ondes",
+ "titre": "Dédé colle son nez au micro-ondes",
+ "voix": "homme",
+ "script": "Dédé colle son nez au *micro-ondes*. Les ondes le traversent ? Non ! Elles rebondissent sur le _métal_. Et sur la vitre, regarde : une _grille_ avec des trous minuscules. Les ondes mesurent douze centimètres : elles sont *trop grosses* pour passer. La lumière, elle, passe. Abonne-toi : au prochain épisode, la *foudre* tombe sur Dédé !",
+ "source_nom": "FDA et HyperPhysics (Georgia State University)",
+ "source_url": "https://www.fda.gov/radiation-emittingproducts/resourcesforyouradiationemittingproducts/ucm252762.htm",
+ "source_url_2": "https://hyperphysics.gsu.edu/hbase/waves/mwoven.html",
+ "scene": "microondes_reel.py",
+ "reperes": {
+  "micro": [
+   "micro-ondes",
+   0,
+   0
+  ],
+  "traversent": [
+   "traversent",
+   0,
+   0
+  ],
+  "metal": [
+   "métal",
+   0,
+   -0.1
+  ],
+  "grille": [
+   "grille",
+   0,
+   -0.1
+  ],
+  "douze": [
+   "douze",
+   0,
+   0
+  ],
+  "grosses": [
+   "grosses",
+   0,
+   -0.2
+  ],
+  "lumiere": [
+   "lumière",
+   0,
+   0
+  ]
+ },
+ "etiquettes": [
+  [
+   "metal",
+   "MÉTAL",
+   "metal",
+   0.1,
+   "grille",
+   -0.3,
+   [
+    540,
+    300
+   ],
+   1
+  ],
+  [
+   "grille",
+   "GRILLE",
+   "grille",
+   0.1,
+   "douze",
+   -0.3,
+   [
+    540,
+    300
+   ],
+   1
+  ],
+  [
+   "onde",
+   "12 CM",
+   "douze",
+   0.2,
+   "lumiere",
+   -0.3,
+   [
+    540,
+    300
+   ],
+   1
+  ]
+ ],
+ "sons": [
+  {
+   "type": "bourdon",
+   "a": "debut",
+   "b": "dur",
+   "db": -0.1,
+   "g": 0.07,
+   "f": 1
+  },
+  {
+   "type": "choc",
+   "a": "metal",
+   "g": 0.08,
+   "f": 3
+  },
+  {
+   "type": "choc",
+   "a": "grosses",
+   "da": 0.3,
+   "g": 0.12,
+   "f": 2.5
+  },
+  {
+   "type": "pop",
+   "a": "fin",
+   "da": 0.4,
+   "g": 0.08
+  }
+ ],
+ "y_soustitre": 1480,
+ "categorie": "quotidien",
+ "theme": "DÉDÉ",
+ "legende": "Dédé colle son nez au micro-ondes 🍲 Les ondes le traversent ?\nLa grille de la porte garde les ondes dedans et laisse passer la lumière. À condition que la porte ferme bien et ne soit pas abîmée.\nAbonne-toi pour la suite 👉\n🤖 Vidéo réalisée avec l'IA\n#microondes #science #lesaviezvous #cuisine #dede",
+ "num": 3,
+ "serie": "dede",
+ "bandeau": "LES CRASH TESTS DE DÉDÉ · 3",
+ "maquette": "d03"
+}
