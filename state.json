@@ -502,6 +502,20 @@
       "media_id": "18136028956687740",
       "auto": true,
       "voix": "femme"
+    },
+    {
+      "date": "2026-12-22",
+      "network": "instagram",
+      "id": "dede-porte-avion",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "25",
+      "duration_s": 18.9,
+      "time": "19:10 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhQqbbXiRVd/",
+      "media_id": "17901602307417476",
+      "auto": true,
+      "voix": "homme"
     }
   ],
   "votes": {
@@ -1079,13 +1093,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "dede-porte-avion",
-        "ep": "25",
-        "categorie": "voiture",
-        "duree_s": 18.9,
-        "pret_le": "2026-12-22T17:32:19+01:00"
-      },
       {
         "id": "fleche-jauge-cote-reservoir",
         "ep": "21",
