@@ -1,0 +1,152 @@
+{
+ "id": "dede-foudre",
+ "titre": "La foudre tombe sur la voiture de Dédé",
+ "voix": "homme",
+ "script": "La *foudre* tombe sur la voiture de Dédé. Il va griller ? Non ! Et ce ne sont pas les _pneus_ qui le sauvent. Le courant reste dans la _carrosserie_ en métal, il fait le tour de la cabine, puis saute vers le sol. Dédé, au milieu, ne sent rien. Il garde juste les mains sur ses _genoux_. Abonne-toi : au prochain épisode, Dédé s'évanouit aux commandes d'un *train* !",
+ "source_nom": "National Weather Service (NOAA)",
+ "source_url": "https://www.weather.gov/safety/lightning-cars",
+ "source_url_2": "https://www.noaa.gov/jetstream/lightning-safety",
+ "scene": "foudre_reel.py",
+ "reperes": {
+  "foudre": [
+   "foudre",
+   0,
+   0
+  ],
+  "griller": [
+   "griller",
+   0,
+   0
+  ],
+  "pneus": [
+   "pneus",
+   0,
+   -0.1
+  ],
+  "carrosserie": [
+   "carrosserie",
+   0,
+   -0.1
+  ],
+  "tour": [
+   "tour",
+   0,
+   0
+  ],
+  "sol": [
+   "sol",
+   0,
+   -0.1
+  ],
+  "rien": [
+   "rien",
+   0,
+   0
+  ],
+  "genoux": [
+   "genoux",
+   0,
+   -0.1
+  ],
+  "passe": [
+   "abonne",
+   0,
+   0
+  ]
+ },
+ "etiquettes": [
+  [
+   "pneu",
+   "PAS LES PNEUS",
+   "pneus",
+   0.1,
+   "carrosserie",
+   -0.3,
+   [
+    540,
+    300
+   ],
+   1
+  ],
+  [
+   "carro",
+   "CARROSSERIE",
+   "carrosserie",
+   0.2,
+   "rien",
+   -0.3,
+   [
+    540,
+    300
+   ],
+   1
+  ],
+  [
+   "genoux",
+   "MAINS SUR LES GENOUX",
+   "genoux",
+   0.1,
+   "passe",
+   -0.1,
+   [
+    540,
+    300
+   ],
+   1
+  ]
+ ],
+ "sons": [
+  {
+   "type": "vent",
+   "a": "debut",
+   "b": "dur",
+   "db": -0.05,
+   "g": 0.05,
+   "f": 1.6
+  },
+  {
+   "type": "gresil",
+   "a": "debut",
+   "b": "dur",
+   "db": -0.05,
+   "g": 0.04,
+   "f": 0
+  },
+  {
+   "type": "tonnerre",
+   "a": "foudre",
+   "da": -0.25,
+   "g": 0.5,
+   "f": 1.2
+  },
+  {
+   "type": "casse",
+   "a": "foudre",
+   "da": -0.25,
+   "g": 0.25,
+   "f": 2
+  },
+  {
+   "type": "gresil",
+   "a": "carrosserie",
+   "b": "rien",
+   "g": 0.12,
+   "f": 1
+  },
+  {
+   "type": "tonnerre",
+   "a": "tour",
+   "da": 0.1,
+   "g": 0.2,
+   "f": 0.8
+  }
+ ],
+ "y_soustitre": 1480,
+ "categorie": "voiture",
+ "theme": "DÉDÉ",
+ "legende": "La foudre tombe sur la voiture de Dédé ⚡ Il va griller ?\nUne voiture fermée à toit en métal conduit le courant autour de toi. Vitres fermées, mains sur les genoux, et on attend que l'orage passe.\nAbonne-toi pour la suite 👉\n🤖 Vidéo réalisée avec l'IA\n#foudre #orage #voiture #lesaviezvous #dede",
+ "num": 4,
+ "serie": "dede",
+ "bandeau": "LES CRASH TESTS DE DÉDÉ · 4",
+ "maquette": "d04"
+}

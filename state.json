@@ -1108,6 +1108,13 @@
         "pret_le": "2026-12-22T22:29:25+01:00"
       },
       {
+        "id": "dede-foudre",
+        "ep": "28",
+        "categorie": "voiture",
+        "duree_s": 19.4,
+        "pret_le": "2026-12-23T01:17:58+01:00"
+      },
+      {
         "id": "fleche-jauge-cote-reservoir",
         "ep": "21",
         "categorie": "voiture",
