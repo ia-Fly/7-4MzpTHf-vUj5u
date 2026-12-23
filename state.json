@@ -530,6 +530,20 @@
       "media_id": "18127234117942846",
       "auto": true,
       "voix": "homme"
+    },
+    {
+      "date": "2026-12-23",
+      "network": "instagram",
+      "id": "dede-micro-ondes",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "27",
+      "duration_s": 19.9,
+      "time": "19:08 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhTPFg9CJLc/",
+      "media_id": "17939694348423338",
+      "auto": true,
+      "voix": "homme"
     }
   ],
   "votes": {
@@ -1107,13 +1121,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "dede-micro-ondes",
-        "ep": "27",
-        "categorie": "quotidien",
-        "duree_s": 19.9,
-        "pret_le": "2026-12-22T22:29:25+01:00"
-      },
       {
         "id": "dede-foudre",
         "ep": "28",
