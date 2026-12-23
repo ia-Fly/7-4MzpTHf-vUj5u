@@ -1115,6 +1115,13 @@
         "pret_le": "2026-12-23T01:17:58+01:00"
       },
       {
+        "id": "dede-train",
+        "ep": "29",
+        "categorie": "metiers",
+        "duree_s": 17.5,
+        "pret_le": "2026-12-23T03:40:32+01:00"
+      },
+      {
         "id": "fleche-jauge-cote-reservoir",
         "ep": "21",
         "categorie": "voiture",

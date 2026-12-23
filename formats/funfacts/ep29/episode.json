@@ -1,0 +1,132 @@
+{
+ "id": "dede-train",
+ "titre": "Dédé s'évanouit aux commandes d'un train",
+ "voix": "homme",
+ "script": "Dédé conduit un train et fait un *malaise*. Plus personne ne conduit ? Pas de panique ! Régulièrement, il doit appuyer sur une _pédale_. S'il ne répond plus, une _alarme_ sonne. Quelques secondes sans réponse, et le train _freine tout seul_. Le train *s'arrête*. Abonne-toi, et dis-moi où j'envoie Dédé la prochaine *fois* !",
+ "source_nom": "EPSF, sécurité ferroviaire (SAM S 301, veille automatique)",
+ "source_url": "https://www.securite-ferroviaire.fr/sites/default/files/reglementations/pdf/2023-03/sam-s301-v2-mac.pdf",
+ "scene": "train_reel.py",
+ "reperes": {
+  "malaise": [
+   "malaise",
+   0,
+   -0.1
+  ],
+  "personne": [
+   "personne",
+   0,
+   0
+  ],
+  "pedale": [
+   "pédale",
+   0,
+   -0.1
+  ],
+  "alarme": [
+   "alarme",
+   0,
+   -0.1
+  ],
+  "secondes": [
+   "secondes",
+   0,
+   0
+  ],
+  "freine": [
+   "freine",
+   0,
+   -0.1
+  ],
+  "arrete": [
+   "s'arrête",
+   0,
+   0
+  ]
+ },
+ "etiquettes": [
+  [
+   "pedale",
+   "PÉDALE",
+   "pedale",
+   0.1,
+   "alarme",
+   -0.3,
+   [
+    540,
+    300
+   ],
+   1
+  ],
+  [
+   "alarme",
+   "ALARME",
+   "alarme",
+   0.1,
+   "freine",
+   -0.3,
+   [
+    540,
+    300
+   ],
+   1
+  ],
+  [
+   "freins",
+   "FREINS",
+   "freine",
+   0.2,
+   "fin",
+   -0.2,
+   [
+    540,
+    300
+   ],
+   1
+  ]
+ ],
+ "sons": [
+  {
+   "type": "moteur",
+   "a": "debut",
+   "b": "freine",
+   "g": 0.1,
+   "f": 1.0
+  },
+  {
+   "type": "cliquetis",
+   "a": "debut",
+   "b": "arrete",
+   "g": 0.05,
+   "f": 0.6
+  },
+  {
+   "type": "alarme",
+   "a": "alarme",
+   "b": "arrete",
+   "db": 0.4,
+   "g": 0.08,
+   "f": 1
+  },
+  {
+   "type": "crissement",
+   "a": "freine",
+   "b": "arrete",
+   "g": 0.1,
+   "f": 1
+  },
+  {
+   "type": "choc",
+   "a": "arrete",
+   "g": 0.25,
+   "f": 1
+  }
+ ],
+ "y_soustitre": 1480,
+ "categorie": "metiers",
+ "theme": "DÉDÉ",
+ "legende": "Dédé s'évanouit aux commandes d'un train 🚆 Qui freine ?\nLa veille automatique vérifie que le conducteur réagit. Sans réponse, elle arrête le train toute seule.\nOù j'envoie Dédé la prochaine fois ? Dis-le en commentaire 👇\nAbonne-toi pour la suite 👉\n🤖 Vidéo réalisée avec l'IA\n#train #securite #lesaviezvous #metiers #dede",
+ "num": 5,
+ "serie": "dede",
+ "bandeau": "LES CRASH TESTS DE DÉDÉ · 5",
+ "maquette": "d05"
+}
