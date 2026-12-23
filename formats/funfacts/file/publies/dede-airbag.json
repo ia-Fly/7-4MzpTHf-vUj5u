@@ -1,0 +1,127 @@
+{
+ "id": "dede-airbag",
+ "titre": "Dédé fonce dans un mur : l'airbag suffit ?",
+ "voix": "homme",
+ "script": "Dédé percute un *mur*. Sa tête va taper le volant ? Non ! Un _capteur_ sent le choc et allume une petite charge. Elle remplit le coussin de _gaz_ en quelques centièmes de seconde, plus vite qu'un _clin d'œil_. Sa tête s'enfonce dans le coussin, qui se dégonfle aussitôt. Abonne-toi : au prochain épisode, Dédé colle son nez au *micro-ondes* !",
+ "source_nom": "IIHS et AAA",
+ "source_url": "https://www.iihs.org/topics/airbags",
+ "source_url_2": "https://mwg.aaa.com/via/car/how-does-airbag-work",
+ "scene": "airbag_reel.py",
+ "reperes": {
+  "mur": [
+   "mur",
+   0,
+   -0.15
+  ],
+  "volant": [
+   "volant",
+   0,
+   0
+  ],
+  "capteur": [
+   "capteur",
+   0,
+   0
+  ],
+  "gaz": [
+   "gaz",
+   0,
+   -0.3
+  ],
+  "clin": [
+   "clin",
+   0,
+   0
+  ],
+  "coussin": [
+   "coussin",
+   1,
+   0
+  ],
+  "souffler": [
+   "abonne",
+   0,
+   0
+  ]
+ },
+ "etiquettes": [
+  [
+   "capteur",
+   "CAPTEUR",
+   "capteur",
+   0.1,
+   "gaz",
+   -0.3,
+   [
+    540,
+    300
+   ],
+   1
+  ],
+  [
+   "coussin",
+   "AU RALENTI",
+   "gaz",
+   0.1,
+   "coussin",
+   -0.2,
+   [
+    540,
+    300
+   ],
+   1
+  ]
+ ],
+ "sons": [
+  {
+   "type": "moteur",
+   "a": "debut",
+   "b": "mur",
+   "g": 0.12,
+   "f": 1.2
+  },
+  {
+   "type": "choc",
+   "a": "mur",
+   "g": 0.45,
+   "f": 0.8
+  },
+  {
+   "type": "casse",
+   "a": "mur",
+   "da": 0.02,
+   "g": 0.25,
+   "f": 0.7
+  },
+  {
+   "type": "pop",
+   "a": "capteur",
+   "g": 0.12,
+   "f": 1.5
+  },
+  {
+   "type": "pschit",
+   "a": "gaz",
+   "da": -0.2,
+   "g": 0.3,
+   "f": 0.8
+  },
+  {
+   "type": "vent",
+   "a": "gaz",
+   "b": "clin",
+   "g": 0.08,
+   "f": 1.5
+  }
+ ],
+ "y_soustitre": 1480,
+ "categorie": "voiture",
+ "theme": "DÉDÉ",
+ "legende": "Dédé fonce dans un mur 🚗💥 Sa tête va taper le volant ?\nL'airbag se gonfle en quelques centièmes de seconde. Il complète la ceinture, il ne la remplace pas : attache-toi toujours.\nAbonne-toi pour la suite 👉\n🤖 Vidéo réalisée avec l'IA\n#airbag #voiture #lesaviezvous #crashtest #dede",
+ "num": 2,
+ "serie": "dede",
+ "bandeau": "LES CRASH TESTS DE DÉDÉ · 2",
+ "maquette": "d02",
+ "publie_le": "2026-12-23T09:37:17+01:00",
+ "url": "https://www.instagram.com/reel/DhSNrnFi0qS/"
+}
