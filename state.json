@@ -544,6 +544,20 @@
       "media_id": "17939694348423338",
       "auto": true,
       "voix": "homme"
+    },
+    {
+      "date": "2026-12-24",
+      "network": "instagram",
+      "id": "dede-foudre",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "28",
+      "duration_s": 19.4,
+      "time": "09:19 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhUwfevCmrY/",
+      "media_id": "17982834321176799",
+      "auto": true,
+      "voix": "homme"
     }
   ],
   "votes": {
@@ -1121,13 +1135,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "dede-foudre",
-        "ep": "28",
-        "categorie": "voiture",
-        "duree_s": 19.4,
-        "pret_le": "2026-12-23T01:17:58+01:00"
-      },
       {
         "id": "dede-train",
         "ep": "29",
