@@ -558,6 +558,20 @@
       "media_id": "17982834321176799",
       "auto": true,
       "voix": "homme"
+    },
+    {
+      "date": "2026-12-24",
+      "network": "instagram",
+      "id": "dede-train",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "29",
+      "duration_s": 17.5,
+      "time": "19:49 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhV4gudissv/",
+      "media_id": "18143814388654481",
+      "auto": true,
+      "voix": "homme"
     }
   ],
   "votes": {
@@ -1135,13 +1149,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "dede-train",
-        "ep": "29",
-        "categorie": "metiers",
-        "duree_s": 17.5,
-        "pret_le": "2026-12-23T03:40:32+01:00"
-      },
       {
         "id": "fleche-jauge-cote-reservoir",
         "ep": "21",
