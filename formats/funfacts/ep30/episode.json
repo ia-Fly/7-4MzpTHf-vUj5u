@@ -72,5 +72,8 @@
  ],
  "accroche": "LA PASTILLE CACHÉE|DE TON *FRIGO*",
  "potentiel": 5,
- "scene": "personne"
+ "scene": "personne",
+ "num": 30,
+ "voix": "femme",
+ "montage": "plan"
 }

@@ -1176,6 +1176,13 @@
         "categorie": "metiers",
         "duree_s": 29.3,
         "pret_le": "2026-12-21T10:12:46+01:00"
+      },
+      {
+        "id": "pastille-frigo-4-degres",
+        "ep": "30",
+        "categorie": "objet",
+        "duree_s": 28.8,
+        "pret_le": "2026-12-25T02:01:50+01:00"
       }
     ],
     "echecs": [
