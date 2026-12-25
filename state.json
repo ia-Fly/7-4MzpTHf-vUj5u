@@ -586,6 +586,20 @@
       "media_id": "18020414951972605",
       "auto": true,
       "voix": "homme"
+    },
+    {
+      "date": "2026-12-25",
+      "network": "instagram",
+      "id": "ami-proche-200-heures",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "22",
+      "duration_s": 22.6,
+      "time": "19:11 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhYZB3wCCu5/",
+      "media_id": "18150312118592118",
+      "auto": true,
+      "voix": "femme"
     }
   ],
   "votes": {
@@ -1163,13 +1177,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "ami-proche-200-heures",
-        "ep": "22",
-        "categorie": "psycho",
-        "duree_s": 22.6,
-        "pret_le": "2026-12-20T18:12:30+01:00"
-      },
       {
         "id": "inondation-30-cm-voiture",
         "ep": "23",
