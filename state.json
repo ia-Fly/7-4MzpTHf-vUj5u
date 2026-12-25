@@ -572,6 +572,20 @@
       "media_id": "18143814388654481",
       "auto": true,
       "voix": "homme"
+    },
+    {
+      "date": "2026-12-25",
+      "network": "instagram",
+      "id": "fleche-jauge-cote-reservoir",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "21",
+      "duration_s": 20.9,
+      "time": "09:29 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhXWbAviZlm/",
+      "media_id": "18020414951972605",
+      "auto": true,
+      "voix": "homme"
     }
   ],
   "votes": {
@@ -1149,13 +1163,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "fleche-jauge-cote-reservoir",
-        "ep": "21",
-        "categorie": "voiture",
-        "duree_s": 20.9,
-        "pret_le": "2026-12-20T10:12:21+01:00"
-      },
       {
         "id": "ami-proche-200-heures",
         "ep": "22",
