@@ -600,6 +600,20 @@
       "media_id": "18150312118592118",
       "auto": true,
       "voix": "femme"
+    },
+    {
+      "date": "2026-12-26",
+      "network": "instagram",
+      "id": "inondation-30-cm-voiture",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "23",
+      "duration_s": 26.9,
+      "time": "09:05 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhZ4fGeCPAX/",
+      "media_id": "18122571458518078",
+      "auto": true,
+      "voix": "homme"
     }
   ],
   "votes": {
@@ -1177,13 +1191,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "inondation-30-cm-voiture",
-        "ep": "23",
-        "categorie": "probleme",
-        "duree_s": 26.9,
-        "pret_le": "2026-12-20T20:12:42+01:00"
-      },
       {
         "id": "personnel-navigant-rayonnement-cosmique",
         "ep": "31",

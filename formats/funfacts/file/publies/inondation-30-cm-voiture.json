@@ -1,0 +1,77 @@
+{
+ "id": "inondation-30-cm-voiture",
+ "categorie": "probleme",
+ "theme": "INONDATION",
+ "titre": "30 cm d'eau suffisent à emporter une voiture",
+ "script": "Trente centimètres d'eau, et ta voiture peut être *emportée*. C'est le site officiel Géorisques qui le dit : pendant une inondation, le courant est si puissant que *trente centimètres* d'eau peuvent suffire. Même pas la hauteur d'un genou. Alors pendant une inondation, la consigne est claire : ne prends *pas* ta voiture. _Reste à l'abri_, évite de téléphoner pour laisser le réseau aux secours, et écoute les consignes des autorités. Abonne-toi pour plus de tips. Et la prochaine fois que tu vois une route inondée, souviens-toi :",
+ "source_nom": "Géorisques (ministère de la Transition écologique)",
+ "source_url": "https://www.georisques.gouv.fr/minformer-sur-un-risque/inondation",
+ "preuves": [
+  "30 cm d'eau suffisent à emporter une voiture",
+  "ne pas prendre sa voiture",
+  "laisser les réseaux disponibles pour les secours"
+ ],
+ "legende": "🌊 30 cm d'eau peuvent suffire à emporter une voiture.\nPendant une inondation : pas de voiture, reste à l'abri, laisse le réseau aux secours.\nAbonne-toi pour plus de tips 👉\n🤖 Vidéo réalisée avec l'IA\n#inondation #sécurité #voiture #prévention #lesaviezvous",
+ "hero": {
+  "picto": "voiture"
+ },
+ "hud": {
+  "label": "RISQUE",
+  "etats": [
+   {
+    "phrase": 0,
+    "niveau": 5,
+    "texte": "EMPORTÉE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 1,
+    "texte": "À L'ABRI",
+    "couleur": "menthe"
+   }
+  ]
+ },
+ "accessoires": [
+  {
+   "phrase": 0,
+   "fin": 2,
+   "picto": "goutte",
+   "cote": "gauche"
+  }
+ ],
+ "cartes": [
+  {
+   "type": "chiffre",
+   "phrase": 1,
+   "quand": "trente",
+   "valeur": "30 cm",
+   "compteur": true,
+   "titre": "GÉORISQUES",
+   "texte": "D'EAU SUFFISENT",
+   "couleur": "rouge"
+  },
+  {
+   "type": "bulle",
+   "phrase": 3,
+   "picto": "voiture",
+   "texte": "PAS DE VOITURE",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "picto": "maison",
+   "texte": "RESTE À L'ABRI",
+   "couleur": "menthe"
+  }
+ ],
+ "accroche": "*30 CM* D'EAU|T'EMPORTENT",
+ "potentiel": 5,
+ "scene": "route",
+ "num": 23,
+ "voix": "homme",
+ "montage": "papier",
+ "publie_le": "2026-12-26T09:05:53+01:00",
+ "url": "https://www.instagram.com/reel/DhZ4fGeCPAX/"
+}
