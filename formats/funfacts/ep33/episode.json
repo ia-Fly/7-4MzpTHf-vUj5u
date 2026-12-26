@@ -78,5 +78,8 @@
  ],
  "accroche": "HUILE EN FEU :|LE *PIRE RÉFLEXE*",
  "potentiel": 3,
- "scene": "personne"
+ "scene": "personne",
+ "num": 33,
+ "voix": "homme",
+ "montage": "bd"
 }
