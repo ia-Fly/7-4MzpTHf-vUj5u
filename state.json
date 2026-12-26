@@ -1204,6 +1204,13 @@
         "categorie": "quotidien",
         "duree_s": 29.6,
         "pret_le": "2026-12-26T02:13:03+01:00"
+      },
+      {
+        "id": "somnolence-premiere-cause-autoroute",
+        "ep": "34",
+        "categorie": "voiture",
+        "duree_s": 26.2,
+        "pret_le": "2026-12-26T02:17:34+01:00"
       }
     ],
     "echecs": [

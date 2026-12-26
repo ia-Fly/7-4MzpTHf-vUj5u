@@ -69,5 +69,8 @@
  ],
  "accroche": "LE *TUEUR N°1*|DE L'AUTOROUTE",
  "potentiel": 5,
- "scene": "route"
+ "scene": "route",
+ "num": 34,
+ "voix": "homme",
+ "montage": "nuit"
 }
