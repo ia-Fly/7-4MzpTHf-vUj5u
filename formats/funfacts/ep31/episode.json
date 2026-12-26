@@ -72,5 +72,8 @@
  ],
  "accroche": "PILOTES : EXPOSÉS|AUX *RADIATIONS*",
  "potentiel": 4,
- "scene": "personne"
+ "scene": "personne",
+ "num": 31,
+ "voix": "homme",
+ "montage": "affiche"
 }

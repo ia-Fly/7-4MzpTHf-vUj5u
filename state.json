@@ -1185,18 +1185,11 @@
         "pret_le": "2026-12-20T20:12:42+01:00"
       },
       {
-        "id": "pompiers-paris-feux-2-pourcent",
-        "ep": "24",
+        "id": "personnel-navigant-rayonnement-cosmique",
+        "ep": "31",
         "categorie": "metiers",
-        "duree_s": 29.3,
-        "pret_le": "2026-12-21T10:12:46+01:00"
-      },
-      {
-        "id": "pastille-frigo-4-degres",
-        "ep": "30",
-        "categorie": "objet",
-        "duree_s": 28.8,
-        "pret_le": "2026-12-25T02:01:50+01:00"
+        "duree_s": 29.8,
+        "pret_le": "2026-12-26T02:04:10+01:00"
       }
     ],
     "echecs": [
@@ -1214,6 +1207,22 @@
         "ep": "20",
         "le": "2026-12-21T19:24:03+01:00",
         "erreur": "conteneur créé : 18057507608638857\nErreur API HTTP 400 : Request processing failed (code None/ProcessingFailedError)\n"
+      }
+    ],
+    "ecartes": [
+      {
+        "id": "pompiers-paris-feux-2-pourcent",
+        "ep": "24",
+        "categorie": "metiers",
+        "duree_s": 29.3,
+        "pret_le": "2026-12-21T10:12:46+01:00"
+      },
+      {
+        "id": "pastille-frigo-4-degres",
+        "ep": "30",
+        "categorie": "objet",
+        "duree_s": 28.8,
+        "pret_le": "2026-12-25T02:01:50+01:00"
       }
     ]
   },
