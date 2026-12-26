@@ -1190,6 +1190,13 @@
         "categorie": "metiers",
         "duree_s": 29.8,
         "pret_le": "2026-12-26T02:04:10+01:00"
+      },
+      {
+        "id": "defibrillateur-tout-le-monde",
+        "ep": "32",
+        "categorie": "objet",
+        "duree_s": 29.2,
+        "pret_le": "2026-12-26T02:08:34+01:00"
       }
     ],
     "echecs": [

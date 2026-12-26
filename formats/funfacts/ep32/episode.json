@@ -51,5 +51,8 @@
  ],
  "accroche": "TU AS LE DROIT|DE _L'UTILISER_",
  "potentiel": 3,
- "scene": "personne"
+ "scene": "personne",
+ "num": 32,
+ "voix": "homme",
+ "montage": "papier"
 }
