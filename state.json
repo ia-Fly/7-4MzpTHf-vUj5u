@@ -614,6 +614,20 @@
       "media_id": "18122571458518078",
       "auto": true,
       "voix": "homme"
+    },
+    {
+      "date": "2026-12-26",
+      "network": "instagram",
+      "id": "personnel-navigant-rayonnement-cosmique",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "31",
+      "duration_s": 29.8,
+      "time": "19:24 Europe/Paris",
+      "url": "https://www.instagram.com/reel/Dha_UiniSor/",
+      "media_id": "18126287567057379",
+      "auto": true,
+      "voix": "homme"
     }
   ],
   "votes": {
@@ -1191,13 +1205,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "personnel-navigant-rayonnement-cosmique",
-        "ep": "31",
-        "categorie": "metiers",
-        "duree_s": 29.8,
-        "pret_le": "2026-12-26T02:04:10+01:00"
-      },
       {
         "id": "defibrillateur-tout-le-monde",
         "ep": "32",
