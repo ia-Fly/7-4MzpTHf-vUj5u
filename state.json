@@ -1249,6 +1249,11 @@
         "ep": "20",
         "le": "2026-12-21T19:24:03+01:00",
         "erreur": "conteneur créé : 18057507608638857\nErreur API HTTP 400 : Request processing failed (code None/ProcessingFailedError)\n"
+      },
+      {
+        "ep": "33",
+        "le": "2026-12-27T19:31:21+01:00",
+        "erreur": "tps_open\n    return self.do_open(http.client.HTTPSConnection, req,\n           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n                        context=self._context)\n                        ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.13/urllib/request.py\", line 1322, in do_open\n    raise URLError(err)\nurllib.error.URLError: <urlopen error [Errno -3] Temporary failure in name resolution>\n"
       }
     ],
     "ecartes": [
