@@ -628,6 +628,20 @@
       "media_id": "18126287567057379",
       "auto": true,
       "voix": "homme"
+    },
+    {
+      "date": "2026-12-27",
+      "network": "instagram",
+      "id": "defibrillateur-tout-le-monde",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "32",
+      "duration_s": 29.2,
+      "time": "09:39 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhchIKxCDNA/",
+      "media_id": "18663719770004706",
+      "auto": true,
+      "voix": "homme"
     }
   ],
   "votes": {
@@ -1205,13 +1219,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "defibrillateur-tout-le-monde",
-        "ep": "32",
-        "categorie": "objet",
-        "duree_s": 29.2,
-        "pret_le": "2026-12-26T02:08:34+01:00"
-      },
       {
         "id": "feu-huile-jamais-eau",
         "ep": "33",
