@@ -642,6 +642,20 @@
       "media_id": "18663719770004706",
       "auto": true,
       "voix": "homme"
+    },
+    {
+      "date": "2026-12-28",
+      "network": "instagram",
+      "id": "feu-huile-jamais-eau",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "33",
+      "duration_s": 29.6,
+      "time": "09:15 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhfDIAACQCc/",
+      "media_id": "18012075302792513",
+      "auto": true,
+      "voix": "homme"
     }
   ],
   "votes": {
@@ -1219,13 +1233,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "feu-huile-jamais-eau",
-        "ep": "33",
-        "categorie": "quotidien",
-        "duree_s": 29.6,
-        "pret_le": "2026-12-26T02:13:03+01:00"
-      },
       {
         "id": "somnolence-premiere-cause-autoroute",
         "ep": "34",
