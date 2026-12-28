@@ -656,6 +656,20 @@
       "media_id": "18012075302792513",
       "auto": true,
       "voix": "homme"
+    },
+    {
+      "date": "2026-12-28",
+      "network": "instagram",
+      "id": "somnolence-premiere-cause-autoroute",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "34",
+      "duration_s": 26.2,
+      "time": "19:37 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhgKVO9KEZK/",
+      "media_id": "17925627981242780",
+      "auto": true,
+      "voix": "homme"
     }
   ],
   "votes": {
@@ -1232,15 +1246,7 @@
   },
   "funfacts_auto": {
     "par_jour": 4,
-    "pret": [
-      {
-        "id": "somnolence-premiere-cause-autoroute",
-        "ep": "34",
-        "categorie": "voiture",
-        "duree_s": 26.2,
-        "pret_le": "2026-12-26T02:17:34+01:00"
-      }
-    ],
+    "pret": [],
     "echecs": [
       {
         "ep": "09",
