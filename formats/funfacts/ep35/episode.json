@@ -15,21 +15,79 @@
  "accroche": "IL T'APPRÉCIE|*PLUS* QUE TU CROIS",
  "potentiel": 5,
  "scene": "groupe",
- "hero": {"picto": "bulle"},
+ "hero": {
+  "picto": "bulle"
+ },
  "hud": {
   "label": "TU CROIS",
   "etats": [
-   {"phrase": 2, "quand": "sous-estimaient", "niveau": 2, "texte": "BOF", "couleur": "rouge"},
-   {"phrase": 5, "quand": "mieux passé", "niveau": 5, "texte": "APPRÉCIÉ", "couleur": "menthe"}
+   {
+    "phrase": 2,
+    "quand": "sous-estimaient",
+    "niveau": 2,
+    "texte": "BOF",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 5,
+    "quand": "mieux passé",
+    "niveau": 5,
+    "texte": "APPRÉCIÉ",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 1, "quand": "inconnus", "fin": 1, "picto": "bulle", "cote": "droite"},
-  {"phrase": 4, "fin": 4, "picto": "loupe", "cote": "gauche", "couleur": "rouge"}
+  {
+   "phrase": 1,
+   "quand": "inconnus",
+   "fin": 1,
+   "picto": "bulle",
+   "cote": "droite"
+  },
+  {
+   "phrase": 4,
+   "fin": 4,
+   "picto": "loupe",
+   "cote": "gauche",
+   "couleur": "rouge"
+  }
  ],
  "cartes": [
-  {"type": "etude", "phrase": 1, "titre": "UNIV. CORNELL", "coin": "2 À 45 MIN", "picto": "bulle", "texte": "DES INCONNUS PARLENT", "tampon": "2018"},
-  {"type": "comparaison", "phrase": 2, "quand": "appréciés", "gauche": {"picto": "personne", "label": "TU CROIS : BOF", "couleur": "rouge"}, "droite": {"picto": "coeur", "label": "EN VRAI : CONQUIS", "couleur": "menthe"}},
-  {"type": "conseil", "phrase": 5, "quand": "rejouer la scène", "picto": "check", "texte": "ÇA S'EST BIEN PASSÉ", "couleur": "menthe"}
- ]
+  {
+   "type": "etude",
+   "phrase": 1,
+   "titre": "UNIV. CORNELL",
+   "coin": "2 À 45 MIN",
+   "picto": "bulle",
+   "texte": "DES INCONNUS PARLENT",
+   "tampon": "2018"
+  },
+  {
+   "type": "comparaison",
+   "phrase": 2,
+   "quand": "appréciés",
+   "gauche": {
+    "picto": "personne",
+    "label": "TU CROIS : BOF",
+    "couleur": "rouge"
+   },
+   "droite": {
+    "picto": "coeur",
+    "label": "EN VRAI : CONQUIS",
+    "couleur": "menthe"
+   }
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "rejouer la scène",
+   "picto": "check",
+   "texte": "ÇA S'EST BIEN PASSÉ",
+   "couleur": "menthe"
+  }
+ ],
+ "num": 35,
+ "voix": "femme",
+ "montage": "plan"
 }

@@ -1246,7 +1246,15 @@
   },
   "funfacts_auto": {
     "par_jour": 4,
-    "pret": [],
+    "pret": [
+      {
+        "id": "il-t-apprecie-plus-que-tu-crois",
+        "ep": "35",
+        "categorie": "psycho",
+        "duree_s": 28.0,
+        "pret_le": "2026-12-29T14:58:19+01:00"
+      }
+    ],
     "echecs": [
       {
         "ep": "09",
