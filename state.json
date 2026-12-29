@@ -670,6 +670,20 @@
       "media_id": "17925627981242780",
       "auto": true,
       "voix": "homme"
+    },
+    {
+      "date": "2026-12-29",
+      "network": "instagram",
+      "id": "il-t-apprecie-plus-que-tu-crois",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "35",
+      "duration_s": 28.0,
+      "time": "19:24 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhitrwMKXum/",
+      "media_id": "18117943094577040",
+      "auto": true,
+      "voix": "femme"
     }
   ],
   "votes": {
@@ -1246,15 +1260,7 @@
   },
   "funfacts_auto": {
     "par_jour": 4,
-    "pret": [
-      {
-        "id": "il-t-apprecie-plus-que-tu-crois",
-        "ep": "35",
-        "categorie": "psycho",
-        "duree_s": 28.0,
-        "pret_le": "2026-12-29T14:58:19+01:00"
-      }
-    ],
+    "pret": [],
     "echecs": [
       {
         "ep": "09",
