@@ -698,6 +698,20 @@
       "media_id": "18147771815496137",
       "auto": true,
       "voix": "femme"
+    },
+    {
+      "date": "2026-12-30",
+      "network": "instagram",
+      "id": "radon-gaz-radioactif-maison",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "37",
+      "duration_s": 28.9,
+      "time": "19:35 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhlTsY6qDJ7/",
+      "media_id": "18122240927462638",
+      "auto": true,
+      "voix": "homme"
     }
   ],
   "votes": {
@@ -1275,13 +1289,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "radon-gaz-radioactif-maison",
-        "ep": "37",
-        "categorie": "probleme",
-        "duree_s": 28.9,
-        "pret_le": "2026-12-30T02:06:04+01:00"
-      },
       {
         "id": "cerveau-ailleurs-47-pourcent",
         "ep": "38",
