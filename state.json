@@ -684,6 +684,20 @@
       "media_id": "18117943094577040",
       "auto": true,
       "voix": "femme"
+    },
+    {
+      "date": "2026-12-30",
+      "network": "instagram",
+      "id": "noyade-silencieuse-20-cm",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "36",
+      "duration_s": 23.5,
+      "time": "09:28 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhkOOkPqZfc/",
+      "media_id": "18147771815496137",
+      "auto": true,
+      "voix": "femme"
     }
   ],
   "votes": {
@@ -1261,13 +1275,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "noyade-silencieuse-20-cm",
-        "ep": "36",
-        "categorie": "famille",
-        "duree_s": 23.5,
-        "pret_le": "2026-12-30T02:02:47+01:00"
-      },
       {
         "id": "radon-gaz-radioactif-maison",
         "ep": "37",
