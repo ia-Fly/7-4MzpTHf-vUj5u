@@ -72,5 +72,8 @@
  ],
  "accroche": "UN GAZ *RADIOACTIF*|CHEZ TOI ?",
  "potentiel": 5,
- "scene": "personne"
+ "scene": "personne",
+ "num": 37,
+ "voix": "homme",
+ "montage": "papier"
 }
