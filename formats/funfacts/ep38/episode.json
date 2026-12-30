@@ -15,21 +15,70 @@
  "accroche": "TON CERVEAU|EST *AILLEURS*",
  "potentiel": 4,
  "scene": "personne",
- "hero": {"picto": "cerveau"},
+ "hero": {
+  "picto": "cerveau"
+ },
  "hud": {
   "label": "PRÉSENT",
   "etats": [
-   {"phrase": 2, "quand": "vagabondait", "niveau": 2, "texte": "AILLEURS", "couleur": "rouge"},
-   {"phrase": 4, "niveau": 5, "texte": "ICI", "couleur": "menthe"}
+   {
+    "phrase": 2,
+    "quand": "vagabondait",
+    "niveau": 2,
+    "texte": "AILLEURS",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 5,
+    "texte": "ICI",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 1, "quand": "appli", "fin": 1, "picto": "telephone", "cote": "droite"},
-  {"phrase": 3, "fin": 3, "picto": "graphe_baisse", "cote": "gauche", "couleur": "rouge"}
+  {
+   "phrase": 1,
+   "quand": "appli",
+   "fin": 1,
+   "picto": "telephone",
+   "cote": "droite"
+  },
+  {
+   "phrase": 3,
+   "fin": 3,
+   "picto": "graphe_baisse",
+   "cote": "gauche",
+   "couleur": "rouge"
+  }
  ],
  "cartes": [
-  {"type": "etude", "phrase": 1, "titre": "HARVARD", "coin": "SCIENCE", "picto": "cerveau", "texte": "2 250 VOLONTAIRES", "tampon": "2010"},
-  {"type": "jauge", "phrase": 2, "quand": "quarante-sept", "valeur": "47 %", "texte": "DU TEMPS AILLEURS"},
-  {"type": "conseil", "phrase": 4, "quand": "reviens", "picto": "cible", "texte": "ICI ET MAINTENANT", "couleur": "menthe"}
- ]
+  {
+   "type": "etude",
+   "phrase": 1,
+   "titre": "HARVARD",
+   "coin": "SCIENCE",
+   "picto": "cerveau",
+   "texte": "2 250 VOLONTAIRES",
+   "tampon": "2010"
+  },
+  {
+   "type": "jauge",
+   "phrase": 2,
+   "quand": "quarante-sept",
+   "valeur": "47 %",
+   "texte": "DU TEMPS AILLEURS"
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "quand": "reviens",
+   "picto": "cible",
+   "texte": "ICI ET MAINTENANT",
+   "couleur": "menthe"
+  }
+ ],
+ "num": 38,
+ "voix": "femme",
+ "montage": "bd"
 }

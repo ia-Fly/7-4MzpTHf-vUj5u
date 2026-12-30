@@ -1274,6 +1274,13 @@
         "categorie": "probleme",
         "duree_s": 28.9,
         "pret_le": "2026-12-30T02:06:04+01:00"
+      },
+      {
+        "id": "cerveau-ailleurs-47-pourcent",
+        "ep": "38",
+        "categorie": "psycho",
+        "duree_s": 25.6,
+        "pret_le": "2026-12-30T02:09:02+01:00"
       }
     ],
     "echecs": [
