@@ -75,5 +75,8 @@
  ],
  "accroche": "VOITURE EN FEU ?|*N'ÉTEINS PAS*",
  "potentiel": 4,
- "scene": "route"
+ "scene": "route",
+ "num": 40,
+ "voix": "homme",
+ "montage": "plan"
 }
