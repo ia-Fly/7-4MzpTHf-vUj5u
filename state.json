@@ -1281,6 +1281,13 @@
         "categorie": "psycho",
         "duree_s": 25.6,
         "pret_le": "2026-12-30T02:09:02+01:00"
+      },
+      {
+        "id": "patrouilleurs-autoroute-fourgons-heurtes",
+        "ep": "39",
+        "categorie": "metiers",
+        "duree_s": 28.3,
+        "pret_le": "2026-12-30T02:12:15+01:00"
       }
     ],
     "echecs": [

@@ -70,5 +70,8 @@
  ],
  "accroche": "CE FOURGON SE FAIT|*PERCUTER*",
  "potentiel": 2,
- "scene": "route"
+ "scene": "route",
+ "num": 39,
+ "voix": "homme",
+ "montage": "nuit"
 }
