@@ -1309,6 +1309,13 @@
         "categorie": "voiture",
         "duree_s": 29.9,
         "pret_le": "2026-12-30T02:15:57+01:00"
+      },
+      {
+        "id": "dispute-trois-premieres-minutes",
+        "ep": "41",
+        "categorie": "psycho",
+        "duree_s": 26.5,
+        "pret_le": "2026-12-31T02:01:37+01:00"
       }
     ],
     "echecs": [

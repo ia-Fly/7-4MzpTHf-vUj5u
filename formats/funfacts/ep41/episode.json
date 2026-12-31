@@ -15,22 +15,77 @@
  "accroche": "TA DISPUTE SE JOUE|EN *3 MINUTES*",
  "potentiel": 4,
  "scene": "couple",
- "hero": {"picto": "couple"},
+ "hero": {
+  "picto": "couple"
+ },
  "hud": {
   "label": "DISPUTE",
   "etats": [
-   {"phrase": 0, "niveau": 3, "texte": "DÉBUT", "couleur": "blanc"},
-   {"phrase": 3, "quand": "sarcasme", "niveau": 5, "texte": "ATTAQUE", "couleur": "rouge"},
-   {"phrase": 4, "niveau": 1, "texte": "APAISÉ", "couleur": "menthe"}
+   {
+    "phrase": 0,
+    "niveau": 3,
+    "texte": "DÉBUT",
+    "couleur": "blanc"
+   },
+   {
+    "phrase": 3,
+    "quand": "sarcasme",
+    "niveau": 5,
+    "texte": "ATTAQUE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 4,
+    "niveau": 1,
+    "texte": "APAISÉ",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 1, "quand": "filmé", "fin": 1, "picto": "oeil", "cote": "droite"},
-  {"phrase": 2, "fin": 2, "picto": "sablier", "cote": "gauche"}
+  {
+   "phrase": 1,
+   "quand": "filmé",
+   "fin": 1,
+   "picto": "oeil",
+   "cote": "droite"
+  },
+  {
+   "phrase": 2,
+   "fin": 2,
+   "picto": "sablier",
+   "cote": "gauche"
+  }
  ],
  "cartes": [
-  {"type": "chiffre", "phrase": 2, "quand": "quatre-vingt-seize", "valeur": "96 %", "compteur": true, "titre": "PRÉDICTION", "texte": "DÈS 3 MINUTES", "couleur": "rouge"},
-  {"type": "bulle", "phrase": 3, "quand": "critique", "picto": "alerte", "texte": "CRITIQUE = ÉCHEC", "couleur": "rouge"},
-  {"type": "conseil", "phrase": 4, "quand": "sans attaquer", "picto": "coeur", "texte": "DIS CE QUE TU RESSENS", "couleur": "menthe"}
- ]
+  {
+   "type": "chiffre",
+   "phrase": 2,
+   "quand": "quatre-vingt-seize",
+   "valeur": "96 %",
+   "compteur": true,
+   "titre": "PRÉDICTION",
+   "texte": "DÈS 3 MINUTES",
+   "couleur": "rouge"
+  },
+  {
+   "type": "bulle",
+   "phrase": 3,
+   "quand": "critique",
+   "picto": "alerte",
+   "texte": "CRITIQUE = ÉCHEC",
+   "couleur": "rouge"
+  },
+  {
+   "type": "conseil",
+   "phrase": 4,
+   "quand": "sans attaquer",
+   "picto": "coeur",
+   "texte": "DIS CE QUE TU RESSENS",
+   "couleur": "menthe"
+  }
+ ],
+ "num": 41,
+ "voix": "femme",
+ "montage": "affiche"
 }
