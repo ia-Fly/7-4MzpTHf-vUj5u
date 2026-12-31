@@ -77,5 +77,8 @@
  ],
  "accroche": "CE GAZ N'A|*AUCUNE ODEUR*",
  "potentiel": 4,
- "scene": "personne"
+ "scene": "personne",
+ "num": 42,
+ "voix": "homme",
+ "montage": "papier"
 }

@@ -1316,6 +1316,13 @@
         "categorie": "psycho",
         "duree_s": 26.5,
         "pret_le": "2026-12-31T02:01:37+01:00"
+      },
+      {
+        "id": "monoxyde-carbone-inodore",
+        "ep": "42",
+        "categorie": "probleme",
+        "duree_s": 25.0,
+        "pret_le": "2026-12-31T02:03:15+01:00"
       }
     ],
     "echecs": [
