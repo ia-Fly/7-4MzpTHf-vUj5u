@@ -726,6 +726,19 @@
       "media_id": "18113627492200783",
       "auto": true,
       "voix": "femme"
+    },
+    {
+      "date": "2026-12-31",
+      "network": "instagram",
+      "id": "ascenseur-descend-a-vide",
+      "format": "schema-auto",
+      "series": "SCHÉMAS",
+      "ep": "s01",
+      "duration_s": 12,
+      "time": "15:45 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhneOGrK5vP/",
+      "media_id": "17923432956539616",
+      "auto": true
     }
   ],
   "votes": {
@@ -1375,13 +1388,6 @@
     "debut": "2026-12-31",
     "intervalle_jours": 2,
     "pret": [
-      {
-        "id": "ascenseur-descend-a-vide",
-        "ep": "s01",
-        "theme": "ville",
-        "duree_s": 12,
-        "pret_le": "2026-12-19T23:15:16+01:00"
-      },
       {
         "id": "pates-feu-fort-cuisson",
         "ep": "s02",
