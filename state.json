@@ -712,6 +712,20 @@
       "media_id": "18122240927462638",
       "auto": true,
       "voix": "homme"
+    },
+    {
+      "date": "2026-12-31",
+      "network": "instagram",
+      "id": "cerveau-ailleurs-47-pourcent",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "38",
+      "duration_s": 25.6,
+      "time": "09:29 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhmzM7GKlhv/",
+      "media_id": "18113627492200783",
+      "auto": true,
+      "voix": "femme"
     }
   ],
   "votes": {
@@ -1289,13 +1303,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "cerveau-ailleurs-47-pourcent",
-        "ep": "38",
-        "categorie": "psycho",
-        "duree_s": 25.6,
-        "pret_le": "2026-12-30T02:09:02+01:00"
-      },
       {
         "id": "patrouilleurs-autoroute-fourgons-heurtes",
         "ep": "39",
