@@ -739,6 +739,20 @@
       "url": "https://www.instagram.com/reel/DhneOGrK5vP/",
       "media_id": "17923432956539616",
       "auto": true
+    },
+    {
+      "date": "2026-12-31",
+      "network": "instagram",
+      "id": "patrouilleurs-autoroute-fourgons-heurtes",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "39",
+      "duration_s": 28.3,
+      "time": "19:31 Europe/Paris",
+      "url": "https://www.instagram.com/reel/Dhn4C1Aqhqh/",
+      "media_id": "18121172504274161",
+      "auto": true,
+      "voix": "homme"
     }
   ],
   "votes": {
@@ -1316,13 +1330,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "patrouilleurs-autoroute-fourgons-heurtes",
-        "ep": "39",
-        "categorie": "metiers",
-        "duree_s": 28.3,
-        "pret_le": "2026-12-30T02:12:15+01:00"
-      },
       {
         "id": "voiture-en-feu-autoroute",
         "ep": "40",
