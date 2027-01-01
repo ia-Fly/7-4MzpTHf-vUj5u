@@ -1,0 +1,42 @@
+{
+ "id": "freinage-50-ou-60-kmh-choc",
+ "theme": "transport",
+ "titre": "À 50, elle s'arrête pile. À 60, tu tapes à 10 ou 42 km/h ?",
+ "reponse": "À 42 km/h : pendant la seconde et demie de réaction, la voiture à 60 parcourt 4 m de plus sans freiner, et la distance de freinage grandit avec le carré de la vitesse ; là où la voiture à 50 finit par s'arrêter, celle à 60 roule encore à 42 km/h.",
+ "hypotheses": "Temps de réaction 1,5 s et décélération 7 m/s² (page principale /stopping-distances du même site ; elles redonnent son tableau : 35 m à 50, 45 m à 60, route sèche) ; même voiture, même point de départ ; obstacle à 35 m, juste après l'arrêt de la voiture à 50 (34,6 m) ; ralenti 2×.",
+ "source_nom": "Gouvernement du Queensland (sécurité routière, distances d'arrêt)",
+ "source_url": "https://www.qld.gov.au/transport/safety/road-safety/driving-safely/stopping-distances/graph",
+ "preuves": [
+  "Stopping distances on a dry road",
+  "50km/h 21m 14m 35m",
+  "60km/h 25m 20m 45m"
+ ],
+ "verifs": [
+  {
+   "t": 4,
+   "mesure": "xb",
+   "calcul": "60/3.6*0.75"
+  },
+  {
+   "t": 6,
+   "mesure": "vb",
+   "calcul": "(60/3.6-7*0.25)*3.6"
+  },
+  {
+   "t": 9.9,
+   "mesure": "xa",
+   "calcul": "50/3.6*1.5+(50/3.6)**2/(2*7)"
+  },
+  {
+   "t": 10.8,
+   "mesure": "xb",
+   "calcul": "60/3.6*1.5+(60/3.6)**2/(2*7)"
+  },
+  {
+   "t": 8,
+   "mesure": "vchoc",
+   "calcul": "sqrt((60/3.6)**2-2*7*(35-60/3.6*1.5))*3.6"
+  }
+ ],
+ "legende": "À 50, elle s'arrête pile. À 60, tu tapes à 10 ou 42 km/h ? 🚗\nÀ 42 km/h ! Pendant la seconde et demie où l'on réagit, on roule sans freiner : à 60, on fait 4 m de plus. Et la distance de freinage grandit avec le carré de la vitesse. Là où la voiture à 50 finit par s'arrêter, celle à 60 passe encore à 42 km/h.\nTu aurais répondu combien ? Dis-le en commentaire 👇\nValeurs types : réaction 1,5 s, freinage 7 m/s², route sèche.\n🤖 Vidéo réalisée avec l'IA\n#lesaviezvous #physique #voiture #securiteroutiere #science"
+}
