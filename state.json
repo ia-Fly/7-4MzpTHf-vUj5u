@@ -767,6 +767,20 @@
       "media_id": "18031639955944814",
       "auto": true,
       "voix": "homme"
+    },
+    {
+      "date": "2027-01-01",
+      "network": "instagram",
+      "id": "dispute-trois-premieres-minutes",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "41",
+      "duration_s": 26.5,
+      "time": "19:57 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhqfyxdKhKo/",
+      "media_id": "17942624334411098",
+      "auto": true,
+      "voix": "femme"
     }
   ],
   "votes": {
@@ -1344,13 +1358,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "dispute-trois-premieres-minutes",
-        "ep": "41",
-        "categorie": "psycho",
-        "duree_s": 26.5,
-        "pret_le": "2026-12-31T02:01:37+01:00"
-      },
       {
         "id": "monoxyde-carbone-inodore",
         "ep": "42",
