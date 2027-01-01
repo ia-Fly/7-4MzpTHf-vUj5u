@@ -1357,6 +1357,13 @@
         "categorie": "voiture",
         "duree_s": 27.9,
         "pret_le": "2027-01-01T02:01:47+01:00"
+      },
+      {
+        "id": "main-partenaire-calme-cerveau",
+        "ep": "44",
+        "categorie": "psycho",
+        "duree_s": 25.6,
+        "pret_le": "2027-01-01T02:03:29+01:00"
       }
     ],
     "echecs": [

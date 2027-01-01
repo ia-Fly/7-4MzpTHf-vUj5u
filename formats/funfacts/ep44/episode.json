@@ -21,19 +21,84 @@
  "hud": {
   "label": "STRESS",
   "etats": [
-   {"phrase": 1, "quand": "décharge", "niveau": 5, "texte": "MENACE", "couleur": "rouge"},
-   {"phrase": 3, "niveau": 2, "texte": "APAISÉ", "couleur": "menthe"},
-   {"phrase": 4, "niveau": 4, "texte": "INCONNU", "couleur": "blanc"},
-   {"phrase": 5, "niveau": 1, "texte": "CALME", "couleur": "menthe"}
+   {
+    "phrase": 1,
+    "quand": "décharge",
+    "niveau": 5,
+    "texte": "MENACE",
+    "couleur": "rouge"
+   },
+   {
+    "phrase": 3,
+    "niveau": 2,
+    "texte": "APAISÉ",
+    "couleur": "menthe"
+   },
+   {
+    "phrase": 4,
+    "niveau": 4,
+    "texte": "INCONNU",
+    "couleur": "blanc"
+   },
+   {
+    "phrase": 5,
+    "niveau": 1,
+    "texte": "CALME",
+    "couleur": "menthe"
+   }
   ]
  },
  "accessoires": [
-  {"phrase": 1, "quand": "IRM", "fin": 1, "picto": "cerveau", "cote": "droite"},
-  {"phrase": 5, "fin": 5, "picto": "coeur", "cote": "gauche", "couleur": "menthe"}
+  {
+   "phrase": 1,
+   "quand": "IRM",
+   "fin": 1,
+   "picto": "cerveau",
+   "cote": "droite"
+  },
+  {
+   "phrase": 5,
+   "fin": 5,
+   "picto": "coeur",
+   "cote": "gauche",
+   "couleur": "menthe"
+  }
  ],
  "cartes": [
-  {"type": "etude", "phrase": 1, "quand": "IRM", "titre": "UNIV. DE VIRGINIE", "coin": "IRM", "picto": "cerveau", "texte": "16 FEMMES MARIÉES", "tampon": "2006"},
-  {"type": "comparaison", "phrase": 4, "gauche": {"picto": "coeur", "label": "MARI : FORT", "couleur": "menthe"}, "droite": {"picto": "personne", "label": "INCONNU : FAIBLE", "couleur": "blanc"}},
-  {"type": "conseil", "phrase": 5, "quand": "prends sa main", "picto": "coeur", "texte": "PRENDS SA MAIN", "couleur": "menthe"}
- ]
+  {
+   "type": "etude",
+   "phrase": 1,
+   "quand": "IRM",
+   "titre": "UNIV. DE VIRGINIE",
+   "coin": "IRM",
+   "picto": "cerveau",
+   "texte": "16 FEMMES MARIÉES",
+   "tampon": "2006"
+  },
+  {
+   "type": "comparaison",
+   "phrase": 4,
+   "gauche": {
+    "picto": "coeur",
+    "label": "MARI : FORT",
+    "couleur": "menthe"
+   },
+   "droite": {
+    "picto": "personne",
+    "label": "INCONNU : FAIBLE",
+    "couleur": "blanc"
+   }
+  },
+  {
+   "type": "conseil",
+   "phrase": 5,
+   "quand": "prends sa main",
+   "picto": "coeur",
+   "texte": "PRENDS SA MAIN",
+   "couleur": "menthe"
+  }
+ ],
+ "num": 44,
+ "voix": "femme",
+ "montage": "nuit"
 }
