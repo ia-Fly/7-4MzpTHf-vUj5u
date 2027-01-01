@@ -1350,6 +1350,13 @@
         "categorie": "probleme",
         "duree_s": 25.0,
         "pret_le": "2026-12-31T02:03:15+01:00"
+      },
+      {
+        "id": "sortie-ratee-jamais-marche-arriere",
+        "ep": "43",
+        "categorie": "voiture",
+        "duree_s": 27.9,
+        "pret_le": "2027-01-01T02:01:47+01:00"
       }
     ],
     "echecs": [

@@ -69,5 +69,8 @@
  ],
  "accroche": "SORTIE RATÉE ?|*NE RECULE PAS*",
  "potentiel": 3,
- "scene": "route"
+ "scene": "route",
+ "num": 43,
+ "voix": "homme",
+ "montage": "bd"
 }
