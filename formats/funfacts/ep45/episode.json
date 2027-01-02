@@ -77,5 +77,8 @@
  ],
  "accroche": "LA PILE LA PLUS|*DANGEREUSE*",
  "potentiel": 4,
- "scene": "personne"
+ "scene": "personne",
+ "num": 45,
+ "voix": "homme",
+ "montage": "plan"
 }
