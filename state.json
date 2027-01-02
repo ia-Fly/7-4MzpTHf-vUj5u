@@ -1373,6 +1373,20 @@
     "par_jour": 4,
     "pret": [
       {
+        "id": "tip3d-huile-en-feu-tablette",
+        "ep": "47",
+        "categorie": "quotidien",
+        "duree_s": 22.8,
+        "pret_le": "2027-01-02T12:53:00+01:00"
+      },
+      {
+        "id": "tip3d-freinage-50-ou-60",
+        "ep": "48",
+        "categorie": "voiture",
+        "duree_s": 13.4,
+        "pret_le": "2027-01-02T12:53:00+01:00"
+      },
+      {
         "id": "sortie-ratee-jamais-marche-arriere",
         "ep": "43",
         "categorie": "voiture",

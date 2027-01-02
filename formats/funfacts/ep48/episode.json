@@ -1,0 +1,15 @@
+{
+ "id": "tip3d-freinage-50-ou-60",
+ "numero": 39,
+ "categorie": "voiture",
+ "theme": "VOITURE",
+ "voix": "homme",
+ "vignette_ms": 0,
+ "titre": "À 50, elle s'arrête pile. À 60, tu cognes à combien ?",
+ "source_nom": "Gouvernement du Queensland (sécurité routière, distances d'arrêt)",
+ "source_url": "https://www.qld.gov.au/transport/safety/road-safety/driving-safely/stopping-distances/graph",
+ "legende": "À 50, elle s'arrête pile. À 60, tu cognes à combien ? 🚗\nÀ 42 km/h ! Pendant que tu réagis, tu ne freines pas encore, et la distance de freinage grandit avec le carré de la vitesse.\nTu aurais dit combien ? Dis-le en commentaire 👇\nAbonne-toi pour plus de tips 👉\nValeurs types : réaction 1,5 s, freinage 7 m/s², route sèche, obstacle à 35 m.\n🤖 Vidéo réalisée avec l'IA\n#voiture #securiteroutiere #permis #lesaviezvous #3d",
+ "num": 48,
+ "tip3d": "frein",
+ "script": "À soixante, tu cognes à combien ? Quarante-deux ! Tout ça pour dix de plus ?! Pas grave. Oui, t'es con. Mais pendant que tu réagis, tu freines pas encore. Donc en ville, cinquante, c'est cinquante. Et là, tout le monde rentre."
+}
