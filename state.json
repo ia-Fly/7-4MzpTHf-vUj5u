@@ -795,6 +795,19 @@
       "media_id": "18143889610663843",
       "auto": true,
       "voix": "homme"
+    },
+    {
+      "date": "2027-01-02",
+      "network": "instagram",
+      "id": "pates-feu-fort-cuisson",
+      "format": "schema-auto",
+      "series": "SCHÉMAS",
+      "ep": "s02",
+      "duration_s": 15,
+      "time": "15:49 Europe/Paris",
+      "url": "https://www.instagram.com/reel/DhsoWGRKB71/",
+      "media_id": "18005246625100504",
+      "auto": true
     }
   ],
   "votes": {
@@ -1458,13 +1471,6 @@
     "debut": "2026-12-31",
     "intervalle_jours": 2,
     "pret": [
-      {
-        "id": "pates-feu-fort-cuisson",
-        "ep": "s02",
-        "theme": "cuisine",
-        "duree_s": 15,
-        "pret_le": "2026-12-19T23:22:24+01:00"
-      },
       {
         "id": "biceps-levier-sac-5-kg",
         "ep": "s03",
