@@ -69,5 +69,8 @@
  ],
  "accroche": "UNE TIQUE ?|*CHAQUE HEURE* COMPTE",
  "potentiel": 4,
- "scene": "personne"
+ "scene": "personne",
+ "num": 46,
+ "voix": "homme",
+ "montage": "affiche"
 }

@@ -1385,6 +1385,13 @@
         "categorie": "probleme",
         "duree_s": 27.8,
         "pret_le": "2027-01-02T02:01:53+01:00"
+      },
+      {
+        "id": "tique-retirer-avant-24-heures",
+        "ep": "46",
+        "categorie": "probleme",
+        "duree_s": 28.0,
+        "pret_le": "2027-01-02T02:03:36+01:00"
       }
     ],
     "echecs": [
