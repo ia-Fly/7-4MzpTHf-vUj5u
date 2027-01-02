@@ -781,6 +781,20 @@
       "media_id": "17942624334411098",
       "auto": true,
       "voix": "femme"
+    },
+    {
+      "date": "2027-01-02",
+      "network": "instagram",
+      "id": "monoxyde-carbone-inodore",
+      "format": "funfacts-local-auto",
+      "series": "FUN FACTS",
+      "ep": "42",
+      "duration_s": 25.0,
+      "time": "09:20 Europe/Paris",
+      "url": "https://www.instagram.com/reel/Dhr7s4QK1u3/",
+      "media_id": "18143889610663843",
+      "auto": true,
+      "voix": "homme"
     }
   ],
   "votes": {
@@ -1358,13 +1372,6 @@
   "funfacts_auto": {
     "par_jour": 4,
     "pret": [
-      {
-        "id": "monoxyde-carbone-inodore",
-        "ep": "42",
-        "categorie": "probleme",
-        "duree_s": 25.0,
-        "pret_le": "2026-12-31T02:03:15+01:00"
-      },
       {
         "id": "sortie-ratee-jamais-marche-arriere",
         "ep": "43",
